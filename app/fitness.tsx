@@ -4,9 +4,9 @@ import {fmt,type Activity} from './data';
 import {phaseIds,programs} from './fitness-data';
 type Weights=Record<string,string>;
 const key='chief-of-staff-fitness-weights-v2';
-export default function Fitness({activities}:{activities:Activity[]}){
+export default function Fitness({activities,initialActivityId}:{activities:Activity[];initialActivityId?:string}){
  const phases=phaseIds.flatMap(id=>activities.filter(a=>a.id===id&&a.category==='Fitness'));
- const [selected,setSelected]=useState(phaseIds[0]);const [day,setDay]=useState(0);
+ const [selected,setSelected]=useState(initialActivityId || phaseIds[0]);const [day,setDay]=useState(0);
  const [weights,setWeights]=useState<Weights>({});const [ready,setReady]=useState(false);const [error,setError]=useState('');
  useEffect(()=>{try{const saved=localStorage.getItem(key);if(saved){setWeights(JSON.parse(saved))}else{ // Carry forward weights from the previous version when the phase, workout and exercise match.
  const previous=JSON.parse(localStorage.getItem('chief-of-staff-fitness-v1')||'{}');const migrated:Weights={};
