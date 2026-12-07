@@ -15,7 +15,7 @@ Open http://localhost:3000. `npm run build` creates a production build; `npm run
 
 ## Deploy to Vercel
 
-Push this folder to a GitHub repository, import it into Vercel as a Next.js project, and deploy. No environment variables are required for this starter.
+Push updates to `main` in [kj-1220/chief-of-staff](https://github.com/kj-1220/chief-of-staff) to deploy to production. Build logs and deployment history are available in the [Vercel project](https://vercel.com/kj-bf6f/chief-of-staff).
 
 ## Current scope
 
