@@ -4,7 +4,7 @@ import {dietPhases,totals} from './diet-data';
 const tabs=['Breakfast','Lunch','Dinner','Snacks','Grocery List'];
 const groups=['Protein & dairy','Produce','Grains & pantry','Seasonings'];
 const key='chief-of-staff-diet-groceries-v1';
-const format=(n:number)=>n.toLocaleString('en-US',{maximumFractionDigits:1});
+const format=(n:number)=>n.toLocaleString('en-US',{maximumFractionDigits:0});
 export default function Diet(){
  const [p,setP]=useState(0),[m,setM]=useState(0),[checked,setChecked]=useState<Record<string,boolean>>({}),[ready,setReady]=useState(false),[error,setError]=useState(''),[copyStatus,setCopyStatus]=useState('');
  useEffect(()=>{try{const raw=localStorage.getItem(key);if(raw){const data=JSON.parse(raw);if(data&&typeof data==='object'&&!Array.isArray(data))setChecked(data)}}catch{setError('Unable to read saved grocery checklist.')}setReady(true)},[]);

@@ -28,3 +28,7 @@
 .bass-v2 .topline{flex-wrap:wrap}.bass-v2 .newtabs{flex-wrap:wrap}.bass-v2 .lesson audio{max-width:100%}.bass-v2 .tools select{width:auto}.bass-v2 a{color:#4269ad}.bass-v2 .block-list{margin-top:12px}
 
 .activity-page-link{display:inline-block;margin-top:12px;color:#315d9b;font-size:14px;text-underline-offset:3px}
+
+.page-header{flex-wrap:wrap}
+.page-actions{display:flex;align-items:center;flex-wrap:wrap;gap:10px 16px}
+.completion-filter{display:inline-flex;align-items:center;gap:7px;cursor:pointer}
