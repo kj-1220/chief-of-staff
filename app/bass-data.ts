@@ -1,3 +1,4 @@
+import {periods} from './bass-curriculum';
 import rawSessions from '../bass-practice-module/data/daily_sessions.json';
 import rawBlocks from '../bass-practice-module/data/training_blocks.json';
 import exercises from '../bass-practice-module/data/exercises.json';
@@ -11,8 +12,9 @@ export type Block={id:string;title:string;start_date:string;end_date:string;exer
 export const sessions:SeedSession[]=rawSessions; export const blocks:Block[]=rawBlocks;
 export {exercises,songs,assessments,rhythms};
 export const bassKey='bass-practice:local:';
-export const bassSeed:Activity[]=sessions.map(s=>({id:bassKey+s.date,title:'Bass practice',category:'Bass',start:s.date,end:s.date,notes:`${blocks.find(b=>b.id===s.block_id)?.title} · ${s.focus} · 60 minutes`,completed:false}));
-export function mergeBass(activities:Activity[]){const ids=new Set(activities.map(a=>a.id));return [...activities,...bassSeed.filter(a=>!ids.has(a.id))]}
+const legacySeed:Activity[]=sessions.map(s=>({id:bassKey+s.date,title:'Bass practice',category:'Bass',start:s.date,end:s.date,notes:`${blocks.find(b=>b.id===s.block_id)?.title} · ${s.focus} · 60 minutes`,completed:false}));
+export const bassSeed:Activity[]=legacySeed.map(a=>({...a,notes:`${periods.find(b=>a.start>=b.start&&a.start<=b.end)?.title} · Guided practice · 60 minutes`}));
+export function mergeBass(activities:Activity[]){const ids=new Set(activities.map(a=>a.id));return [...activities.map(a=>{const old=legacySeed.find(x=>x.id===a.id),next=bassSeed.find(x=>x.id===a.id);return old&&next&&a.notes===old.notes?{...a,notes:next.notes}:a}),...bassSeed.filter(a=>!ids.has(a.id))]}
 export const pitches=['C','C#','D','D#','E','F','F#','G','G#','A','A#','B'];
 export const strings=[{name:'G',midi:43},{name:'D',midi:38},{name:'A',midi:33},{name:'E',midi:28}];
 export function pitch(midi:number){return pitches[((midi%12)+12)%12]}

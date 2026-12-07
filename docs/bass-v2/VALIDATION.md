@@ -1,0 +1,1 @@
+147 consecutive dates; ten 14-day blocks and seven assessment days; 60 minutes per routine; 30 technique tracks, 60 base/variation patterns, 10 musical applications and 10 ear examples; all event tokens parsed and bars contain 8 or 16 slots; 80 WAV files generated. No live UI or pedagogical validation performed.
