@@ -117,9 +117,15 @@ test('revised calendar import is repeatable and preserves edited notes', () => {
     notes: 'Recovering control · Establish clean working tempos and learn principal pattern. · 60 minutes',
     completed: true,
   };
-  const a = mergeBass([seed, oldSession]);
+  const v2Session = {
+    ...bassSeed[2],
+    notes: periods[0].title + ' · Guided practice · 60 minutes',
+    completed: true,
+  };
+  const a = mergeBass([seed, oldSession, v2Session]);
   assert.equal(a.length, 147);
   assert.deepEqual(a[0], seed);
   assert.deepEqual(mergeBass(a), a);
   assert.deepEqual(a[1], { ...oldSession, notes: bassSeed[1].notes });
+  assert.deepEqual(a[2], { ...v2Session, notes: bassSeed[2].notes });
 });
