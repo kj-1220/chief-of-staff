@@ -1,0 +1,3 @@
+# Prompt for existing coding session
+
+Read bass-practice-module/README.md and IMPLEMENTATION.md, then the specifications and data files. Implement the module in the existing Chief of Staff application. Inspect the repository first and follow its architecture and conventions. Preserve all supplied curriculum dates, exercises, daily sessions and song rationale. Use existing task/calendar infrastructure without duplicate records. Implement real interactive tools and persistent progress, not mockups. Work incrementally, run tests and report what is working and any limitations. Do not create a separate app.

@@ -1,0 +1,27 @@
+'use client';
+import {useEffect,useState} from 'react';
+import {fmt,type Activity} from './data';
+import {phaseIds,programs} from './fitness-data';
+type Weights=Record<string,string>;
+const key='chief-of-staff-fitness-weights-v2';
+export default function Fitness({activities}:{activities:Activity[]}){
+ const phases=phaseIds.flatMap(id=>activities.filter(a=>a.id===id&&a.category==='Fitness'));
+ const [selected,setSelected]=useState(phaseIds[0]);const [day,setDay]=useState(0);
+ const [weights,setWeights]=useState<Weights>({});const [ready,setReady]=useState(false);const [error,setError]=useState('');
+ useEffect(()=>{try{const saved=localStorage.getItem(key);if(saved){setWeights(JSON.parse(saved))}else{ // Carry forward weights from the previous version when the phase, workout and exercise match.
+ const previous=JSON.parse(localStorage.getItem('chief-of-staff-fitness-v1')||'{}');const migrated:Weights={};
+ for(const [id,workouts] of Object.entries(programs))workouts.forEach((workout,i)=>workout.exercises.forEach(row=>{const prior=previous.routines?.[`${id}:${i+1}`]?.find((r:{exercise:string;weight:string})=>r.exercise.trim().toLowerCase()===row.exercise.toLowerCase());if(prior?.weight)migrated[`${id}:${i}:${row.id}`]=prior.weight}));setWeights(migrated);
+ }}catch{setError('Unable to read saved fitness data.')}setReady(true)},[]);
+ useEffect(()=>{if(ready&&!error)try{localStorage.setItem(key,JSON.stringify(weights))}catch{setError('Unable to save fitness data.')}},[weights,ready,error]);
+ const phase=phases.find(p=>p.id===selected)??phases[0];
+ if(!phase)return <section className="panel category-panel"><p className="empty">No workout phases defined.</p></section>;
+ const workouts=programs[phase.id];const activeDay=Math.min(day,workouts.length-1);const workout=workouts[activeDay];
+ return <section className="panel fitness-panel">
+ <div className="phase-tabs" role="group" aria-label="Training phases">{phases.map(p=><button key={p.id} aria-pressed={phase.id===p.id} className={phase.id===p.id?'phase-tab selected-phase':'phase-tab'} onClick={()=>{setSelected(p.id);setDay(0)}}><strong>{p.title.replace(' — ',' · ')}</strong><small>{fmt(p.start)} – {fmt(p.end)}</small></button>)}</div>
+ <div className="fitness-day-tabs" role="group" aria-label="Workouts">{workouts.map((w,i)=><button key={w.name} aria-pressed={activeDay===i} className={activeDay===i?'selected-day':''} onClick={()=>setDay(i)}>{w.name}</button>)}</div>
+ <div className="fitness-content"><h2 className="workout-title">{workout.name}</h2>
+ {error&&<p role="alert" className="fitness-error">{error}</p>}
+ <div className="fitness-cardio"><strong>Cardio</strong><span>{workout.activity}</span><span>{workout.duration} minutes</span></div>
+ <div className="fitness-table-scroll"><table className="fitness-table"><colgroup><col className="exercise-col"/><col className="sets-col"/><col className="reps-col"/><col className="rest-col"/><col className="weights-col"/></colgroup><thead><tr>{['Exercise','Sets','Reps','Rest','Current weights'].map(label=><th key={label} scope="col">{label}</th>)}</tr></thead><tbody>{workout.exercises.map(r=>{const weightKey=`${phase.id}:${activeDay}:${r.id}`;return <tr key={r.id}><td>{r.exercise}</td><td>{r.sets}</td><td>{r.reps}</td><td>{r.rest} sec</td><td><input className="weight-input" aria-label={`Current weight for ${r.exercise}`} value={weights[weightKey]??r.weight} placeholder="—" disabled={!ready} onChange={e=>setWeights(old=>({...old,[weightKey]:e.target.value}))}/></td></tr>})}</tbody></table></div>
+ </div></section>
+}

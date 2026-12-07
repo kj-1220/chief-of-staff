@@ -1,0 +1,7448 @@
+[
+  {
+    "id": "2026-12-07",
+    "date": "2026-12-07",
+    "block_id": "B01",
+    "day_in_block": 1,
+    "technique": "fingerstyle",
+    "stage": "baseline",
+    "minutes": 60,
+    "tasks": [
+      {
+        "id": "2026-12-07-warmup",
+        "category": "warmup",
+        "minutes": 5,
+        "instructions": "Light warm-up; A1 slowly."
+      },
+      {
+        "id": "2026-12-07-fretboard",
+        "category": "fretboard",
+        "minutes": 10,
+        "instructions": "20 randomized natural-note prompts on E/A; record correct count and response time."
+      },
+      {
+        "id": "2026-12-07-fingerstyle",
+        "category": "fingerstyle",
+        "minutes": 10,
+        "instructions": "E5 repeated eighths and sixteenths; establish separate clean tempos, 30-second takes."
+      },
+      {
+        "id": "2026-12-07-pick",
+        "category": "pick",
+        "minutes": 10,
+        "instructions": "Repeat fingerstyle test using alternate picking."
+      },
+      {
+        "id": "2026-12-07-slap",
+        "category": "slap",
+        "minutes": 5,
+        "instructions": "Quarter-note thumb strikes; record clean BPM."
+      },
+      {
+        "id": "2026-12-07-octaves",
+        "category": "octaves",
+        "minutes": 5,
+        "instructions": "Root/octave E5 D7 as eighths; record clean BPM."
+      },
+      {
+        "id": "2026-12-07-ear",
+        "category": "ear",
+        "minutes": 10,
+        "instructions": "Choose unfamiliar eight-note phrase; attempt by ear and compare to verified reference."
+      },
+      {
+        "id": "2026-12-07-performance",
+        "category": "performance",
+        "minutes": 5,
+        "instructions": "Record a familiar passage from your previous playing years; save reference for May 2."
+      }
+    ],
+    "focus": "Establish current ability, not maximum strained speed.",
+    "assessment": null,
+    "low_intensity": false
+  },
+  {
+    "id": "2026-12-08",
+    "date": "2026-12-08",
+    "block_id": "B01",
+    "day_in_block": 2,
+    "technique": "pick",
+    "stage": "acquire",
+    "minutes": 60,
+    "tasks": [
+      {
+        "id": "2026-12-08-warmup",
+        "category": "warmup",
+        "exercise_id": "A1",
+        "minutes": 5
+      },
+      {
+        "id": "2026-12-08-fretboard",
+        "category": "fretboard",
+        "exercise_id": "D1",
+        "minutes": 10
+      },
+      {
+        "id": "2026-12-08-technique",
+        "category": "technique",
+        "exercise_id": "B1",
+        "minutes": 15
+      },
+      {
+        "id": "2026-12-08-rhythm",
+        "category": "rhythm",
+        "exercise_id": "R1",
+        "minutes": 10
+      },
+      {
+        "id": "2026-12-08-ear",
+        "category": "ear",
+        "exercise_id": "F1",
+        "minutes": 10
+      },
+      {
+        "id": "2026-12-08-repertoire",
+        "category": "repertoire",
+        "song_id": "transmission",
+        "minutes": 10,
+        "instructions": "Learn or refine short phrases; record and review."
+      }
+    ],
+    "focus": "Establish clean working tempos and learn principal pattern.",
+    "assessment": null,
+    "low_intensity": false
+  },
+  {
+    "id": "2026-12-09",
+    "date": "2026-12-09",
+    "block_id": "B01",
+    "day_in_block": 3,
+    "technique": "slap",
+    "stage": "acquire",
+    "minutes": 60,
+    "tasks": [
+      {
+        "id": "2026-12-09-warmup",
+        "category": "warmup",
+        "exercise_id": "A1",
+        "minutes": 5
+      },
+      {
+        "id": "2026-12-09-fretboard",
+        "category": "fretboard",
+        "exercise_id": "D1",
+        "minutes": 10
+      },
+      {
+        "id": "2026-12-09-technique",
+        "category": "technique",
+        "exercise_id": "B1",
+        "minutes": 15
+      },
+      {
+        "id": "2026-12-09-rhythm",
+        "category": "rhythm",
+        "exercise_id": "R1",
+        "minutes": 10
+      },
+      {
+        "id": "2026-12-09-ear",
+        "category": "ear",
+        "exercise_id": "F1",
+        "minutes": 10
+      },
+      {
+        "id": "2026-12-09-repertoire",
+        "category": "repertoire",
+        "song_id": "transmission",
+        "minutes": 10,
+        "instructions": "Learn or refine short phrases; record and review."
+      }
+    ],
+    "focus": "Establish clean working tempos and learn principal pattern.",
+    "assessment": null,
+    "low_intensity": false
+  },
+  {
+    "id": "2026-12-10",
+    "date": "2026-12-10",
+    "block_id": "B01",
+    "day_in_block": 4,
+    "technique": "fingerstyle",
+    "stage": "repeat",
+    "minutes": 60,
+    "tasks": [
+      {
+        "id": "2026-12-10-warmup",
+        "category": "warmup",
+        "exercise_id": "A1",
+        "minutes": 5
+      },
+      {
+        "id": "2026-12-10-fretboard",
+        "category": "fretboard",
+        "exercise_id": "D1",
+        "minutes": 10
+      },
+      {
+        "id": "2026-12-10-technique",
+        "category": "technique",
+        "exercise_id": "B1",
+        "minutes": 15
+      },
+      {
+        "id": "2026-12-10-rhythm",
+        "category": "rhythm",
+        "exercise_id": "R1",
+        "minutes": 10
+      },
+      {
+        "id": "2026-12-10-ear",
+        "category": "ear",
+        "exercise_id": "F1",
+        "minutes": 10
+      },
+      {
+        "id": "2026-12-10-repertoire",
+        "category": "repertoire",
+        "song_id": "transmission",
+        "minutes": 10,
+        "instructions": "Learn or refine short phrases; record and review."
+      }
+    ],
+    "focus": "Establish clean working tempos and learn principal pattern.",
+    "assessment": null,
+    "low_intensity": false
+  },
+  {
+    "id": "2026-12-11",
+    "date": "2026-12-11",
+    "block_id": "B01",
+    "day_in_block": 5,
+    "technique": "pick",
+    "stage": "repeat",
+    "minutes": 60,
+    "tasks": [
+      {
+        "id": "2026-12-11-warmup",
+        "category": "warmup",
+        "exercise_id": "A1",
+        "minutes": 5
+      },
+      {
+        "id": "2026-12-11-fretboard",
+        "category": "fretboard",
+        "exercise_id": "D1",
+        "minutes": 10
+      },
+      {
+        "id": "2026-12-11-technique",
+        "category": "technique",
+        "exercise_id": "B1",
+        "minutes": 15
+      },
+      {
+        "id": "2026-12-11-rhythm",
+        "category": "rhythm",
+        "exercise_id": "R1",
+        "minutes": 10
+      },
+      {
+        "id": "2026-12-11-ear",
+        "category": "ear",
+        "exercise_id": "F1",
+        "minutes": 10
+      },
+      {
+        "id": "2026-12-11-repertoire",
+        "category": "repertoire",
+        "song_id": "transmission",
+        "minutes": 10,
+        "instructions": "Learn or refine short phrases; record and review."
+      }
+    ],
+    "focus": "Establish clean working tempos and learn principal pattern.",
+    "assessment": null,
+    "low_intensity": false
+  },
+  {
+    "id": "2026-12-12",
+    "date": "2026-12-12",
+    "block_id": "B01",
+    "day_in_block": 6,
+    "technique": "mixed",
+    "stage": "repeat",
+    "minutes": 60,
+    "tasks": [
+      {
+        "id": "2026-12-12-warmup",
+        "category": "warmup",
+        "exercise_id": "A1",
+        "minutes": 5
+      },
+      {
+        "id": "2026-12-12-fretboard",
+        "category": "fretboard",
+        "exercise_id": "D1",
+        "minutes": 10
+      },
+      {
+        "id": "2026-12-12-technique",
+        "category": "technique",
+        "exercise_id": "B1",
+        "minutes": 15
+      },
+      {
+        "id": "2026-12-12-rhythm",
+        "category": "rhythm",
+        "exercise_id": "R1",
+        "minutes": 10
+      },
+      {
+        "id": "2026-12-12-ear",
+        "category": "ear",
+        "exercise_id": "F1",
+        "minutes": 10
+      },
+      {
+        "id": "2026-12-12-repertoire",
+        "category": "repertoire",
+        "song_id": "transmission",
+        "minutes": 10,
+        "instructions": "Learn or refine short phrases; record and review."
+      }
+    ],
+    "focus": "Establish clean working tempos and learn principal pattern.",
+    "assessment": null,
+    "low_intensity": false
+  },
+  {
+    "id": "2026-12-13",
+    "date": "2026-12-13",
+    "block_id": "B01",
+    "day_in_block": 7,
+    "technique": "light mixed",
+    "stage": "retention",
+    "minutes": 60,
+    "tasks": [
+      {
+        "id": "2026-12-13-warmup",
+        "category": "warmup",
+        "exercise_id": "A1",
+        "minutes": 5
+      },
+      {
+        "id": "2026-12-13-fretboard",
+        "category": "fretboard",
+        "exercise_id": "D1",
+        "minutes": 10
+      },
+      {
+        "id": "2026-12-13-technique",
+        "category": "technique",
+        "exercise_id": "B1",
+        "minutes": 15
+      },
+      {
+        "id": "2026-12-13-rhythm",
+        "category": "rhythm",
+        "exercise_id": "R1",
+        "minutes": 10
+      },
+      {
+        "id": "2026-12-13-ear",
+        "category": "ear",
+        "exercise_id": "F1",
+        "minutes": 10
+      },
+      {
+        "id": "2026-12-13-repertoire",
+        "category": "repertoire",
+        "song_id": "transmission",
+        "minutes": 10,
+        "instructions": "Test from memory first; record results and note the most difficult transition."
+      }
+    ],
+    "focus": "Establish clean working tempos and learn principal pattern.",
+    "assessment": null,
+    "low_intensity": true
+  },
+  {
+    "id": "2026-12-14",
+    "date": "2026-12-14",
+    "block_id": "B01",
+    "day_in_block": 8,
+    "technique": "fingerstyle",
+    "stage": "progress",
+    "minutes": 60,
+    "tasks": [
+      {
+        "id": "2026-12-14-warmup",
+        "category": "warmup",
+        "exercise_id": "A1",
+        "minutes": 5
+      },
+      {
+        "id": "2026-12-14-fretboard",
+        "category": "fretboard",
+        "exercise_id": "D1",
+        "minutes": 10
+      },
+      {
+        "id": "2026-12-14-technique",
+        "category": "technique",
+        "exercise_id": "B1",
+        "minutes": 15
+      },
+      {
+        "id": "2026-12-14-rhythm",
+        "category": "rhythm",
+        "exercise_id": "R1",
+        "minutes": 10
+      },
+      {
+        "id": "2026-12-14-ear",
+        "category": "ear",
+        "exercise_id": "F1",
+        "minutes": 10
+      },
+      {
+        "id": "2026-12-14-repertoire",
+        "category": "repertoire",
+        "song_id": "transmission",
+        "minutes": 10,
+        "instructions": "Connect phrases; play without stopping; revisit prior songs if time remains."
+      }
+    ],
+    "focus": "Switch quarters/eighths; accents without tempo changes; section changes.",
+    "assessment": null,
+    "low_intensity": false
+  },
+  {
+    "id": "2026-12-15",
+    "date": "2026-12-15",
+    "block_id": "B01",
+    "day_in_block": 9,
+    "technique": "pick",
+    "stage": "progress",
+    "minutes": 60,
+    "tasks": [
+      {
+        "id": "2026-12-15-warmup",
+        "category": "warmup",
+        "exercise_id": "A1",
+        "minutes": 5
+      },
+      {
+        "id": "2026-12-15-fretboard",
+        "category": "fretboard",
+        "exercise_id": "D1",
+        "minutes": 10
+      },
+      {
+        "id": "2026-12-15-technique",
+        "category": "technique",
+        "exercise_id": "B1",
+        "minutes": 15
+      },
+      {
+        "id": "2026-12-15-rhythm",
+        "category": "rhythm",
+        "exercise_id": "R1",
+        "minutes": 10
+      },
+      {
+        "id": "2026-12-15-ear",
+        "category": "ear",
+        "exercise_id": "F1",
+        "minutes": 10
+      },
+      {
+        "id": "2026-12-15-repertoire",
+        "category": "repertoire",
+        "song_id": "transmission",
+        "minutes": 10,
+        "instructions": "Connect phrases; play without stopping; revisit prior songs if time remains."
+      }
+    ],
+    "focus": "Switch quarters/eighths; accents without tempo changes; section changes.",
+    "assessment": null,
+    "low_intensity": false
+  },
+  {
+    "id": "2026-12-16",
+    "date": "2026-12-16",
+    "block_id": "B01",
+    "day_in_block": 10,
+    "technique": "slap",
+    "stage": "progress",
+    "minutes": 60,
+    "tasks": [
+      {
+        "id": "2026-12-16-warmup",
+        "category": "warmup",
+        "exercise_id": "A1",
+        "minutes": 5
+      },
+      {
+        "id": "2026-12-16-fretboard",
+        "category": "fretboard",
+        "exercise_id": "D1",
+        "minutes": 10
+      },
+      {
+        "id": "2026-12-16-technique",
+        "category": "technique",
+        "exercise_id": "B1",
+        "minutes": 15
+      },
+      {
+        "id": "2026-12-16-rhythm",
+        "category": "rhythm",
+        "exercise_id": "R1",
+        "minutes": 10
+      },
+      {
+        "id": "2026-12-16-ear",
+        "category": "ear",
+        "exercise_id": "F1",
+        "minutes": 10
+      },
+      {
+        "id": "2026-12-16-repertoire",
+        "category": "repertoire",
+        "song_id": "transmission",
+        "minutes": 10,
+        "instructions": "Connect phrases; play without stopping; revisit prior songs if time remains."
+      }
+    ],
+    "focus": "Switch quarters/eighths; accents without tempo changes; section changes.",
+    "assessment": null,
+    "low_intensity": false
+  },
+  {
+    "id": "2026-12-17",
+    "date": "2026-12-17",
+    "block_id": "B01",
+    "day_in_block": 11,
+    "technique": "fingerstyle",
+    "stage": "integrate",
+    "minutes": 60,
+    "tasks": [
+      {
+        "id": "2026-12-17-warmup",
+        "category": "warmup",
+        "exercise_id": "A1",
+        "minutes": 5
+      },
+      {
+        "id": "2026-12-17-fretboard",
+        "category": "fretboard",
+        "exercise_id": "D1",
+        "minutes": 10
+      },
+      {
+        "id": "2026-12-17-technique",
+        "category": "technique",
+        "exercise_id": "B1",
+        "minutes": 15
+      },
+      {
+        "id": "2026-12-17-rhythm",
+        "category": "rhythm",
+        "exercise_id": "R1",
+        "minutes": 10
+      },
+      {
+        "id": "2026-12-17-ear",
+        "category": "ear",
+        "exercise_id": "F1",
+        "minutes": 10
+      },
+      {
+        "id": "2026-12-17-repertoire",
+        "category": "repertoire",
+        "song_id": "transmission",
+        "minutes": 10,
+        "instructions": "Connect phrases; play without stopping; revisit prior songs if time remains."
+      }
+    ],
+    "focus": "Switch quarters/eighths; accents without tempo changes; section changes.",
+    "assessment": null,
+    "low_intensity": false
+  },
+  {
+    "id": "2026-12-18",
+    "date": "2026-12-18",
+    "block_id": "B01",
+    "day_in_block": 12,
+    "technique": "pick",
+    "stage": "integrate",
+    "minutes": 60,
+    "tasks": [
+      {
+        "id": "2026-12-18-warmup",
+        "category": "warmup",
+        "exercise_id": "A1",
+        "minutes": 5
+      },
+      {
+        "id": "2026-12-18-fretboard",
+        "category": "fretboard",
+        "exercise_id": "D1",
+        "minutes": 10
+      },
+      {
+        "id": "2026-12-18-technique",
+        "category": "technique",
+        "exercise_id": "B1",
+        "minutes": 15
+      },
+      {
+        "id": "2026-12-18-rhythm",
+        "category": "rhythm",
+        "exercise_id": "R1",
+        "minutes": 10
+      },
+      {
+        "id": "2026-12-18-ear",
+        "category": "ear",
+        "exercise_id": "F1",
+        "minutes": 10
+      },
+      {
+        "id": "2026-12-18-repertoire",
+        "category": "repertoire",
+        "song_id": "transmission",
+        "minutes": 10,
+        "instructions": "Connect phrases; play without stopping; revisit prior songs if time remains."
+      }
+    ],
+    "focus": "Switch quarters/eighths; accents without tempo changes; section changes.",
+    "assessment": null,
+    "low_intensity": false
+  },
+  {
+    "id": "2026-12-19",
+    "date": "2026-12-19",
+    "block_id": "B01",
+    "day_in_block": 13,
+    "technique": "mixed",
+    "stage": "integrate",
+    "minutes": 60,
+    "tasks": [
+      {
+        "id": "2026-12-19-warmup",
+        "category": "warmup",
+        "exercise_id": "A1",
+        "minutes": 5
+      },
+      {
+        "id": "2026-12-19-fretboard",
+        "category": "fretboard",
+        "exercise_id": "D1",
+        "minutes": 10
+      },
+      {
+        "id": "2026-12-19-technique",
+        "category": "technique",
+        "exercise_id": "B1",
+        "minutes": 15
+      },
+      {
+        "id": "2026-12-19-rhythm",
+        "category": "rhythm",
+        "exercise_id": "R1",
+        "minutes": 10
+      },
+      {
+        "id": "2026-12-19-ear",
+        "category": "ear",
+        "exercise_id": "F1",
+        "minutes": 10
+      },
+      {
+        "id": "2026-12-19-repertoire",
+        "category": "repertoire",
+        "song_id": "transmission",
+        "minutes": 10,
+        "instructions": "Connect phrases; play without stopping; revisit prior songs if time remains."
+      }
+    ],
+    "focus": "Switch quarters/eighths; accents without tempo changes; section changes.",
+    "assessment": null,
+    "low_intensity": false
+  },
+  {
+    "id": "2026-12-20",
+    "date": "2026-12-20",
+    "block_id": "B01",
+    "day_in_block": 14,
+    "technique": "light mixed",
+    "stage": "assessment",
+    "minutes": 60,
+    "tasks": [
+      {
+        "id": "2026-12-20-warmup",
+        "category": "warmup",
+        "exercise_id": "A1",
+        "minutes": 5
+      },
+      {
+        "id": "2026-12-20-fretboard",
+        "category": "fretboard",
+        "exercise_id": "D1",
+        "minutes": 10
+      },
+      {
+        "id": "2026-12-20-technique",
+        "category": "technique",
+        "exercise_id": "B1",
+        "minutes": 15
+      },
+      {
+        "id": "2026-12-20-rhythm",
+        "category": "rhythm",
+        "exercise_id": "R1",
+        "minutes": 10
+      },
+      {
+        "id": "2026-12-20-ear",
+        "category": "ear",
+        "exercise_id": "F1",
+        "minutes": 10
+      },
+      {
+        "id": "2026-12-20-repertoire",
+        "category": "repertoire",
+        "song_id": "transmission",
+        "minutes": 10,
+        "instructions": "Test from memory first; record results and note the most difficult transition."
+      }
+    ],
+    "focus": "Switch quarters/eighths; accents without tempo changes; section changes.",
+    "assessment": "16 bars even eighths; 18/20 natural notes E/A; main riff controlled.",
+    "low_intensity": true
+  },
+  {
+    "id": "2026-12-21",
+    "date": "2026-12-21",
+    "block_id": "B02",
+    "day_in_block": 1,
+    "technique": "fingerstyle",
+    "stage": "acquire",
+    "minutes": 60,
+    "tasks": [
+      {
+        "id": "2026-12-21-warmup",
+        "category": "warmup",
+        "exercise_id": "A1",
+        "minutes": 5
+      },
+      {
+        "id": "2026-12-21-fretboard",
+        "category": "fretboard",
+        "exercise_id": "D2",
+        "minutes": 10
+      },
+      {
+        "id": "2026-12-21-technique",
+        "category": "technique",
+        "exercise_id": "C1",
+        "minutes": 15
+      },
+      {
+        "id": "2026-12-21-rhythm",
+        "category": "rhythm",
+        "exercise_id": "R2",
+        "minutes": 10
+      },
+      {
+        "id": "2026-12-21-ear",
+        "category": "ear",
+        "exercise_id": "F2",
+        "minutes": 10
+      },
+      {
+        "id": "2026-12-21-repertoire",
+        "category": "repertoire",
+        "song_id": "a_forest",
+        "minutes": 10,
+        "instructions": "Learn or refine short phrases; record and review."
+      }
+    ],
+    "focus": "Four notes per string; learn new repeating figure.",
+    "assessment": null,
+    "low_intensity": false
+  },
+  {
+    "id": "2026-12-22",
+    "date": "2026-12-22",
+    "block_id": "B02",
+    "day_in_block": 2,
+    "technique": "pick",
+    "stage": "acquire",
+    "minutes": 60,
+    "tasks": [
+      {
+        "id": "2026-12-22-warmup",
+        "category": "warmup",
+        "exercise_id": "A1",
+        "minutes": 5
+      },
+      {
+        "id": "2026-12-22-fretboard",
+        "category": "fretboard",
+        "exercise_id": "D2",
+        "minutes": 10
+      },
+      {
+        "id": "2026-12-22-technique",
+        "category": "technique",
+        "exercise_id": "C1",
+        "minutes": 15
+      },
+      {
+        "id": "2026-12-22-rhythm",
+        "category": "rhythm",
+        "exercise_id": "R2",
+        "minutes": 10
+      },
+      {
+        "id": "2026-12-22-ear",
+        "category": "ear",
+        "exercise_id": "F2",
+        "minutes": 10
+      },
+      {
+        "id": "2026-12-22-repertoire",
+        "category": "repertoire",
+        "song_id": "transmission",
+        "minutes": 10,
+        "instructions": "Learn or refine short phrases; record and review."
+      }
+    ],
+    "focus": "Four notes per string; learn new repeating figure.",
+    "assessment": null,
+    "low_intensity": false
+  },
+  {
+    "id": "2026-12-23",
+    "date": "2026-12-23",
+    "block_id": "B02",
+    "day_in_block": 3,
+    "technique": "slap",
+    "stage": "acquire",
+    "minutes": 60,
+    "tasks": [
+      {
+        "id": "2026-12-23-warmup",
+        "category": "warmup",
+        "exercise_id": "A1",
+        "minutes": 5
+      },
+      {
+        "id": "2026-12-23-fretboard",
+        "category": "fretboard",
+        "exercise_id": "D2",
+        "minutes": 10
+      },
+      {
+        "id": "2026-12-23-technique",
+        "category": "technique",
+        "exercise_id": "C1",
+        "minutes": 15
+      },
+      {
+        "id": "2026-12-23-rhythm",
+        "category": "rhythm",
+        "exercise_id": "R2",
+        "minutes": 10
+      },
+      {
+        "id": "2026-12-23-ear",
+        "category": "ear",
+        "exercise_id": "F2",
+        "minutes": 10
+      },
+      {
+        "id": "2026-12-23-repertoire",
+        "category": "repertoire",
+        "song_id": "a_forest",
+        "minutes": 10,
+        "instructions": "Learn or refine short phrases; record and review."
+      }
+    ],
+    "focus": "Four notes per string; learn new repeating figure.",
+    "assessment": null,
+    "low_intensity": false
+  },
+  {
+    "id": "2026-12-24",
+    "date": "2026-12-24",
+    "block_id": "B02",
+    "day_in_block": 4,
+    "technique": "fingerstyle",
+    "stage": "repeat",
+    "minutes": 60,
+    "tasks": [
+      {
+        "id": "2026-12-24-warmup",
+        "category": "warmup",
+        "exercise_id": "A1",
+        "minutes": 5
+      },
+      {
+        "id": "2026-12-24-fretboard",
+        "category": "fretboard",
+        "exercise_id": "D2",
+        "minutes": 10
+      },
+      {
+        "id": "2026-12-24-technique",
+        "category": "technique",
+        "exercise_id": "C1",
+        "minutes": 15
+      },
+      {
+        "id": "2026-12-24-rhythm",
+        "category": "rhythm",
+        "exercise_id": "R2",
+        "minutes": 10
+      },
+      {
+        "id": "2026-12-24-ear",
+        "category": "ear",
+        "exercise_id": "F2",
+        "minutes": 10
+      },
+      {
+        "id": "2026-12-24-repertoire",
+        "category": "repertoire",
+        "song_id": "transmission",
+        "minutes": 10,
+        "instructions": "Learn or refine short phrases; record and review."
+      }
+    ],
+    "focus": "Four notes per string; learn new repeating figure.",
+    "assessment": null,
+    "low_intensity": false
+  },
+  {
+    "id": "2026-12-25",
+    "date": "2026-12-25",
+    "block_id": "B02",
+    "day_in_block": 5,
+    "technique": "pick",
+    "stage": "repeat",
+    "minutes": 60,
+    "tasks": [
+      {
+        "id": "2026-12-25-warmup",
+        "category": "warmup",
+        "exercise_id": "A1",
+        "minutes": 5
+      },
+      {
+        "id": "2026-12-25-fretboard",
+        "category": "fretboard",
+        "exercise_id": "D2",
+        "minutes": 10
+      },
+      {
+        "id": "2026-12-25-technique",
+        "category": "technique",
+        "exercise_id": "C1",
+        "minutes": 15
+      },
+      {
+        "id": "2026-12-25-rhythm",
+        "category": "rhythm",
+        "exercise_id": "R2",
+        "minutes": 10
+      },
+      {
+        "id": "2026-12-25-ear",
+        "category": "ear",
+        "exercise_id": "F2",
+        "minutes": 10
+      },
+      {
+        "id": "2026-12-25-repertoire",
+        "category": "repertoire",
+        "song_id": "a_forest",
+        "minutes": 10,
+        "instructions": "Learn or refine short phrases; record and review."
+      }
+    ],
+    "focus": "Four notes per string; learn new repeating figure.",
+    "assessment": null,
+    "low_intensity": false
+  },
+  {
+    "id": "2026-12-26",
+    "date": "2026-12-26",
+    "block_id": "B02",
+    "day_in_block": 6,
+    "technique": "mixed",
+    "stage": "repeat",
+    "minutes": 60,
+    "tasks": [
+      {
+        "id": "2026-12-26-warmup",
+        "category": "warmup",
+        "exercise_id": "A1",
+        "minutes": 5
+      },
+      {
+        "id": "2026-12-26-fretboard",
+        "category": "fretboard",
+        "exercise_id": "D2",
+        "minutes": 10
+      },
+      {
+        "id": "2026-12-26-technique",
+        "category": "technique",
+        "exercise_id": "C1",
+        "minutes": 15
+      },
+      {
+        "id": "2026-12-26-rhythm",
+        "category": "rhythm",
+        "exercise_id": "R2",
+        "minutes": 10
+      },
+      {
+        "id": "2026-12-26-ear",
+        "category": "ear",
+        "exercise_id": "F2",
+        "minutes": 10
+      },
+      {
+        "id": "2026-12-26-repertoire",
+        "category": "repertoire",
+        "song_id": "transmission",
+        "minutes": 10,
+        "instructions": "Learn or refine short phrases; record and review."
+      }
+    ],
+    "focus": "Four notes per string; learn new repeating figure.",
+    "assessment": null,
+    "low_intensity": false
+  },
+  {
+    "id": "2026-12-27",
+    "date": "2026-12-27",
+    "block_id": "B02",
+    "day_in_block": 7,
+    "technique": "light mixed",
+    "stage": "retention",
+    "minutes": 60,
+    "tasks": [
+      {
+        "id": "2026-12-27-warmup",
+        "category": "warmup",
+        "exercise_id": "A1",
+        "minutes": 5
+      },
+      {
+        "id": "2026-12-27-fretboard",
+        "category": "fretboard",
+        "exercise_id": "D2",
+        "minutes": 10
+      },
+      {
+        "id": "2026-12-27-technique",
+        "category": "technique",
+        "exercise_id": "C1",
+        "minutes": 15
+      },
+      {
+        "id": "2026-12-27-rhythm",
+        "category": "rhythm",
+        "exercise_id": "R2",
+        "minutes": 10
+      },
+      {
+        "id": "2026-12-27-ear",
+        "category": "ear",
+        "exercise_id": "F2",
+        "minutes": 10
+      },
+      {
+        "id": "2026-12-27-repertoire",
+        "category": "repertoire",
+        "song_id": "a_forest",
+        "minutes": 10,
+        "instructions": "Test from memory first; record results and note the most difficult transition."
+      }
+    ],
+    "focus": "Four notes per string; learn new repeating figure.",
+    "assessment": null,
+    "low_intensity": true
+  },
+  {
+    "id": "2026-12-28",
+    "date": "2026-12-28",
+    "block_id": "B02",
+    "day_in_block": 8,
+    "technique": "fingerstyle",
+    "stage": "progress",
+    "minutes": 60,
+    "tasks": [
+      {
+        "id": "2026-12-28-warmup",
+        "category": "warmup",
+        "exercise_id": "A1",
+        "minutes": 5
+      },
+      {
+        "id": "2026-12-28-fretboard",
+        "category": "fretboard",
+        "exercise_id": "D2",
+        "minutes": 10
+      },
+      {
+        "id": "2026-12-28-technique",
+        "category": "technique",
+        "exercise_id": "C1",
+        "minutes": 15
+      },
+      {
+        "id": "2026-12-28-rhythm",
+        "category": "rhythm",
+        "exercise_id": "R2",
+        "minutes": 10
+      },
+      {
+        "id": "2026-12-28-ear",
+        "category": "ear",
+        "exercise_id": "F2",
+        "minutes": 10
+      },
+      {
+        "id": "2026-12-28-repertoire",
+        "category": "repertoire",
+        "song_id": "transmission",
+        "minutes": 10,
+        "instructions": "Connect phrases; play without stopping; revisit prior songs if time remains."
+      }
+    ],
+    "focus": "Reduce to two then one note per string; alternate songs.",
+    "assessment": null,
+    "low_intensity": false
+  },
+  {
+    "id": "2026-12-29",
+    "date": "2026-12-29",
+    "block_id": "B02",
+    "day_in_block": 9,
+    "technique": "pick",
+    "stage": "progress",
+    "minutes": 60,
+    "tasks": [
+      {
+        "id": "2026-12-29-warmup",
+        "category": "warmup",
+        "exercise_id": "A1",
+        "minutes": 5
+      },
+      {
+        "id": "2026-12-29-fretboard",
+        "category": "fretboard",
+        "exercise_id": "D2",
+        "minutes": 10
+      },
+      {
+        "id": "2026-12-29-technique",
+        "category": "technique",
+        "exercise_id": "C1",
+        "minutes": 15
+      },
+      {
+        "id": "2026-12-29-rhythm",
+        "category": "rhythm",
+        "exercise_id": "R2",
+        "minutes": 10
+      },
+      {
+        "id": "2026-12-29-ear",
+        "category": "ear",
+        "exercise_id": "F2",
+        "minutes": 10
+      },
+      {
+        "id": "2026-12-29-repertoire",
+        "category": "repertoire",
+        "song_id": "a_forest",
+        "minutes": 10,
+        "instructions": "Connect phrases; play without stopping; revisit prior songs if time remains."
+      }
+    ],
+    "focus": "Reduce to two then one note per string; alternate songs.",
+    "assessment": null,
+    "low_intensity": false
+  },
+  {
+    "id": "2026-12-30",
+    "date": "2026-12-30",
+    "block_id": "B02",
+    "day_in_block": 10,
+    "technique": "slap",
+    "stage": "progress",
+    "minutes": 60,
+    "tasks": [
+      {
+        "id": "2026-12-30-warmup",
+        "category": "warmup",
+        "exercise_id": "A1",
+        "minutes": 5
+      },
+      {
+        "id": "2026-12-30-fretboard",
+        "category": "fretboard",
+        "exercise_id": "D2",
+        "minutes": 10
+      },
+      {
+        "id": "2026-12-30-technique",
+        "category": "technique",
+        "exercise_id": "C1",
+        "minutes": 15
+      },
+      {
+        "id": "2026-12-30-rhythm",
+        "category": "rhythm",
+        "exercise_id": "R2",
+        "minutes": 10
+      },
+      {
+        "id": "2026-12-30-ear",
+        "category": "ear",
+        "exercise_id": "F2",
+        "minutes": 10
+      },
+      {
+        "id": "2026-12-30-repertoire",
+        "category": "repertoire",
+        "song_id": "transmission",
+        "minutes": 10,
+        "instructions": "Connect phrases; play without stopping; revisit prior songs if time remains."
+      }
+    ],
+    "focus": "Reduce to two then one note per string; alternate songs.",
+    "assessment": null,
+    "low_intensity": false
+  },
+  {
+    "id": "2026-12-31",
+    "date": "2026-12-31",
+    "block_id": "B02",
+    "day_in_block": 11,
+    "technique": "fingerstyle",
+    "stage": "integrate",
+    "minutes": 60,
+    "tasks": [
+      {
+        "id": "2026-12-31-warmup",
+        "category": "warmup",
+        "exercise_id": "A1",
+        "minutes": 5
+      },
+      {
+        "id": "2026-12-31-fretboard",
+        "category": "fretboard",
+        "exercise_id": "D2",
+        "minutes": 10
+      },
+      {
+        "id": "2026-12-31-technique",
+        "category": "technique",
+        "exercise_id": "C1",
+        "minutes": 15
+      },
+      {
+        "id": "2026-12-31-rhythm",
+        "category": "rhythm",
+        "exercise_id": "R2",
+        "minutes": 10
+      },
+      {
+        "id": "2026-12-31-ear",
+        "category": "ear",
+        "exercise_id": "F2",
+        "minutes": 10
+      },
+      {
+        "id": "2026-12-31-repertoire",
+        "category": "repertoire",
+        "song_id": "a_forest",
+        "minutes": 10,
+        "instructions": "Connect phrases; play without stopping; revisit prior songs if time remains."
+      }
+    ],
+    "focus": "Reduce to two then one note per string; alternate songs.",
+    "assessment": null,
+    "low_intensity": false
+  },
+  {
+    "id": "2027-01-01",
+    "date": "2027-01-01",
+    "block_id": "B02",
+    "day_in_block": 12,
+    "technique": "pick",
+    "stage": "integrate",
+    "minutes": 60,
+    "tasks": [
+      {
+        "id": "2027-01-01-warmup",
+        "category": "warmup",
+        "exercise_id": "A1",
+        "minutes": 5
+      },
+      {
+        "id": "2027-01-01-fretboard",
+        "category": "fretboard",
+        "exercise_id": "D2",
+        "minutes": 10
+      },
+      {
+        "id": "2027-01-01-technique",
+        "category": "technique",
+        "exercise_id": "C1",
+        "minutes": 15
+      },
+      {
+        "id": "2027-01-01-rhythm",
+        "category": "rhythm",
+        "exercise_id": "R2",
+        "minutes": 10
+      },
+      {
+        "id": "2027-01-01-ear",
+        "category": "ear",
+        "exercise_id": "F2",
+        "minutes": 10
+      },
+      {
+        "id": "2027-01-01-repertoire",
+        "category": "repertoire",
+        "song_id": "transmission",
+        "minutes": 10,
+        "instructions": "Connect phrases; play without stopping; revisit prior songs if time remains."
+      }
+    ],
+    "focus": "Reduce to two then one note per string; alternate songs.",
+    "assessment": null,
+    "low_intensity": false
+  },
+  {
+    "id": "2027-01-02",
+    "date": "2027-01-02",
+    "block_id": "B02",
+    "day_in_block": 13,
+    "technique": "mixed",
+    "stage": "integrate",
+    "minutes": 60,
+    "tasks": [
+      {
+        "id": "2027-01-02-warmup",
+        "category": "warmup",
+        "exercise_id": "A1",
+        "minutes": 5
+      },
+      {
+        "id": "2027-01-02-fretboard",
+        "category": "fretboard",
+        "exercise_id": "D2",
+        "minutes": 10
+      },
+      {
+        "id": "2027-01-02-technique",
+        "category": "technique",
+        "exercise_id": "C1",
+        "minutes": 15
+      },
+      {
+        "id": "2027-01-02-rhythm",
+        "category": "rhythm",
+        "exercise_id": "R2",
+        "minutes": 10
+      },
+      {
+        "id": "2027-01-02-ear",
+        "category": "ear",
+        "exercise_id": "F2",
+        "minutes": 10
+      },
+      {
+        "id": "2027-01-02-repertoire",
+        "category": "repertoire",
+        "song_id": "a_forest",
+        "minutes": 10,
+        "instructions": "Connect phrases; play without stopping; revisit prior songs if time remains."
+      }
+    ],
+    "focus": "Reduce to two then one note per string; alternate songs.",
+    "assessment": null,
+    "low_intensity": false
+  },
+  {
+    "id": "2027-01-03",
+    "date": "2027-01-03",
+    "block_id": "B02",
+    "day_in_block": 14,
+    "technique": "light mixed",
+    "stage": "assessment",
+    "minutes": 60,
+    "tasks": [
+      {
+        "id": "2027-01-03-warmup",
+        "category": "warmup",
+        "exercise_id": "A1",
+        "minutes": 5
+      },
+      {
+        "id": "2027-01-03-fretboard",
+        "category": "fretboard",
+        "exercise_id": "D2",
+        "minutes": 10
+      },
+      {
+        "id": "2027-01-03-technique",
+        "category": "technique",
+        "exercise_id": "C1",
+        "minutes": 15
+      },
+      {
+        "id": "2027-01-03-rhythm",
+        "category": "rhythm",
+        "exercise_id": "R2",
+        "minutes": 10
+      },
+      {
+        "id": "2027-01-03-ear",
+        "category": "ear",
+        "exercise_id": "F2",
+        "minutes": 10
+      },
+      {
+        "id": "2027-01-03-repertoire",
+        "category": "repertoire",
+        "song_id": "transmission",
+        "minutes": 10,
+        "instructions": "Test from memory first; record results and note the most difficult transition."
+      }
+    ],
+    "focus": "Reduce to two then one note per string; alternate songs.",
+    "assessment": "Clean adjacent crossings; natural notes four strings; both main riffs.",
+    "low_intensity": true
+  },
+  {
+    "id": "2027-01-04",
+    "date": "2027-01-04",
+    "block_id": "B03",
+    "day_in_block": 1,
+    "technique": "fingerstyle",
+    "stage": "acquire",
+    "minutes": 60,
+    "tasks": [
+      {
+        "id": "2027-01-04-warmup",
+        "category": "warmup",
+        "exercise_id": "A2",
+        "minutes": 5
+      },
+      {
+        "id": "2027-01-04-fretboard",
+        "category": "fretboard",
+        "exercise_id": "D3",
+        "minutes": 10
+      },
+      {
+        "id": "2027-01-04-technique",
+        "category": "technique",
+        "exercise_id": "C2",
+        "minutes": 15
+      },
+      {
+        "id": "2027-01-04-rhythm",
+        "category": "rhythm",
+        "exercise_id": "R3",
+        "minutes": 10
+      },
+      {
+        "id": "2027-01-04-ear",
+        "category": "ear",
+        "exercise_id": "F3",
+        "minutes": 10
+      },
+      {
+        "id": "2027-01-04-repertoire",
+        "category": "repertoire",
+        "song_id": "transmission",
+        "minutes": 10,
+        "instructions": "Learn or refine short phrases; record and review."
+      }
+    ],
+    "focus": "Root/fifth/octave and slap quarters; offbeats.",
+    "assessment": null,
+    "low_intensity": false
+  },
+  {
+    "id": "2027-01-05",
+    "date": "2027-01-05",
+    "block_id": "B03",
+    "day_in_block": 2,
+    "technique": "pick",
+    "stage": "acquire",
+    "minutes": 60,
+    "tasks": [
+      {
+        "id": "2027-01-05-warmup",
+        "category": "warmup",
+        "exercise_id": "A2",
+        "minutes": 5
+      },
+      {
+        "id": "2027-01-05-fretboard",
+        "category": "fretboard",
+        "exercise_id": "D3",
+        "minutes": 10
+      },
+      {
+        "id": "2027-01-05-technique",
+        "category": "technique",
+        "exercise_id": "C2",
+        "minutes": 15
+      },
+      {
+        "id": "2027-01-05-rhythm",
+        "category": "rhythm",
+        "exercise_id": "R3",
+        "minutes": 10
+      },
+      {
+        "id": "2027-01-05-ear",
+        "category": "ear",
+        "exercise_id": "F3",
+        "minutes": 10
+      },
+      {
+        "id": "2027-01-05-repertoire",
+        "category": "repertoire",
+        "song_id": "a_forest",
+        "minutes": 10,
+        "instructions": "Learn or refine short phrases; record and review."
+      }
+    ],
+    "focus": "Root/fifth/octave and slap quarters; offbeats.",
+    "assessment": null,
+    "low_intensity": false
+  },
+  {
+    "id": "2027-01-06",
+    "date": "2027-01-06",
+    "block_id": "B03",
+    "day_in_block": 3,
+    "technique": "slap",
+    "stage": "acquire",
+    "minutes": 60,
+    "tasks": [
+      {
+        "id": "2027-01-06-warmup",
+        "category": "warmup",
+        "exercise_id": "A2",
+        "minutes": 5
+      },
+      {
+        "id": "2027-01-06-fretboard",
+        "category": "fretboard",
+        "exercise_id": "D3",
+        "minutes": 10
+      },
+      {
+        "id": "2027-01-06-technique",
+        "category": "technique",
+        "exercise_id": "C2",
+        "minutes": 15
+      },
+      {
+        "id": "2027-01-06-rhythm",
+        "category": "rhythm",
+        "exercise_id": "R3",
+        "minutes": 10
+      },
+      {
+        "id": "2027-01-06-ear",
+        "category": "ear",
+        "exercise_id": "F3",
+        "minutes": 10
+      },
+      {
+        "id": "2027-01-06-repertoire",
+        "category": "repertoire",
+        "song_id": "transmission",
+        "minutes": 10,
+        "instructions": "Learn or refine short phrases; record and review."
+      }
+    ],
+    "focus": "Root/fifth/octave and slap quarters; offbeats.",
+    "assessment": null,
+    "low_intensity": false
+  },
+  {
+    "id": "2027-01-07",
+    "date": "2027-01-07",
+    "block_id": "B03",
+    "day_in_block": 4,
+    "technique": "fingerstyle",
+    "stage": "repeat",
+    "minutes": 60,
+    "tasks": [
+      {
+        "id": "2027-01-07-warmup",
+        "category": "warmup",
+        "exercise_id": "A2",
+        "minutes": 5
+      },
+      {
+        "id": "2027-01-07-fretboard",
+        "category": "fretboard",
+        "exercise_id": "D3",
+        "minutes": 10
+      },
+      {
+        "id": "2027-01-07-technique",
+        "category": "technique",
+        "exercise_id": "C2",
+        "minutes": 15
+      },
+      {
+        "id": "2027-01-07-rhythm",
+        "category": "rhythm",
+        "exercise_id": "R3",
+        "minutes": 10
+      },
+      {
+        "id": "2027-01-07-ear",
+        "category": "ear",
+        "exercise_id": "F3",
+        "minutes": 10
+      },
+      {
+        "id": "2027-01-07-repertoire",
+        "category": "repertoire",
+        "song_id": "a_forest",
+        "minutes": 10,
+        "instructions": "Learn or refine short phrases; record and review."
+      }
+    ],
+    "focus": "Root/fifth/octave and slap quarters; offbeats.",
+    "assessment": null,
+    "low_intensity": false
+  },
+  {
+    "id": "2027-01-08",
+    "date": "2027-01-08",
+    "block_id": "B03",
+    "day_in_block": 5,
+    "technique": "pick",
+    "stage": "repeat",
+    "minutes": 60,
+    "tasks": [
+      {
+        "id": "2027-01-08-warmup",
+        "category": "warmup",
+        "exercise_id": "A2",
+        "minutes": 5
+      },
+      {
+        "id": "2027-01-08-fretboard",
+        "category": "fretboard",
+        "exercise_id": "D3",
+        "minutes": 10
+      },
+      {
+        "id": "2027-01-08-technique",
+        "category": "technique",
+        "exercise_id": "C2",
+        "minutes": 15
+      },
+      {
+        "id": "2027-01-08-rhythm",
+        "category": "rhythm",
+        "exercise_id": "R3",
+        "minutes": 10
+      },
+      {
+        "id": "2027-01-08-ear",
+        "category": "ear",
+        "exercise_id": "F3",
+        "minutes": 10
+      },
+      {
+        "id": "2027-01-08-repertoire",
+        "category": "repertoire",
+        "song_id": "transmission",
+        "minutes": 10,
+        "instructions": "Learn or refine short phrases; record and review."
+      }
+    ],
+    "focus": "Root/fifth/octave and slap quarters; offbeats.",
+    "assessment": null,
+    "low_intensity": false
+  },
+  {
+    "id": "2027-01-09",
+    "date": "2027-01-09",
+    "block_id": "B03",
+    "day_in_block": 6,
+    "technique": "mixed",
+    "stage": "repeat",
+    "minutes": 60,
+    "tasks": [
+      {
+        "id": "2027-01-09-warmup",
+        "category": "warmup",
+        "exercise_id": "A2",
+        "minutes": 5
+      },
+      {
+        "id": "2027-01-09-fretboard",
+        "category": "fretboard",
+        "exercise_id": "D3",
+        "minutes": 10
+      },
+      {
+        "id": "2027-01-09-technique",
+        "category": "technique",
+        "exercise_id": "C2",
+        "minutes": 15
+      },
+      {
+        "id": "2027-01-09-rhythm",
+        "category": "rhythm",
+        "exercise_id": "R3",
+        "minutes": 10
+      },
+      {
+        "id": "2027-01-09-ear",
+        "category": "ear",
+        "exercise_id": "F3",
+        "minutes": 10
+      },
+      {
+        "id": "2027-01-09-repertoire",
+        "category": "repertoire",
+        "song_id": "a_forest",
+        "minutes": 10,
+        "instructions": "Learn or refine short phrases; record and review."
+      }
+    ],
+    "focus": "Root/fifth/octave and slap quarters; offbeats.",
+    "assessment": null,
+    "low_intensity": false
+  },
+  {
+    "id": "2027-01-10",
+    "date": "2027-01-10",
+    "block_id": "B03",
+    "day_in_block": 7,
+    "technique": "light mixed",
+    "stage": "retention",
+    "minutes": 60,
+    "tasks": [
+      {
+        "id": "2027-01-10-warmup",
+        "category": "warmup",
+        "exercise_id": "A2",
+        "minutes": 5
+      },
+      {
+        "id": "2027-01-10-fretboard",
+        "category": "fretboard",
+        "exercise_id": "D3",
+        "minutes": 10
+      },
+      {
+        "id": "2027-01-10-technique",
+        "category": "technique",
+        "exercise_id": "C2",
+        "minutes": 15
+      },
+      {
+        "id": "2027-01-10-rhythm",
+        "category": "rhythm",
+        "exercise_id": "R3",
+        "minutes": 10
+      },
+      {
+        "id": "2027-01-10-ear",
+        "category": "ear",
+        "exercise_id": "F3",
+        "minutes": 10
+      },
+      {
+        "id": "2027-01-10-repertoire",
+        "category": "repertoire",
+        "song_id": "transmission",
+        "minutes": 10,
+        "instructions": "Test from memory first; record results and note the most difficult transition."
+      }
+    ],
+    "focus": "Root/fifth/octave and slap quarters; offbeats.",
+    "assessment": null,
+    "low_intensity": true
+  },
+  {
+    "id": "2027-01-11",
+    "date": "2027-01-11",
+    "block_id": "B03",
+    "day_in_block": 8,
+    "technique": "fingerstyle",
+    "stage": "progress",
+    "minutes": 60,
+    "tasks": [
+      {
+        "id": "2027-01-11-warmup",
+        "category": "warmup",
+        "exercise_id": "A2",
+        "minutes": 5
+      },
+      {
+        "id": "2027-01-11-fretboard",
+        "category": "fretboard",
+        "exercise_id": "D3",
+        "minutes": 10
+      },
+      {
+        "id": "2027-01-11-technique",
+        "category": "technique",
+        "exercise_id": "C2",
+        "minutes": 15
+      },
+      {
+        "id": "2027-01-11-rhythm",
+        "category": "rhythm",
+        "exercise_id": "R3",
+        "minutes": 10
+      },
+      {
+        "id": "2027-01-11-ear",
+        "category": "ear",
+        "exercise_id": "F3",
+        "minutes": 10
+      },
+      {
+        "id": "2027-01-11-repertoire",
+        "category": "repertoire",
+        "song_id": "a_forest",
+        "minutes": 10,
+        "instructions": "Connect phrases; play without stopping; revisit prior songs if time remains."
+      }
+    ],
+    "focus": "Slap eighths; broken eighths; isolate difficult song transitions.",
+    "assessment": null,
+    "low_intensity": false
+  },
+  {
+    "id": "2027-01-12",
+    "date": "2027-01-12",
+    "block_id": "B03",
+    "day_in_block": 9,
+    "technique": "pick",
+    "stage": "progress",
+    "minutes": 60,
+    "tasks": [
+      {
+        "id": "2027-01-12-warmup",
+        "category": "warmup",
+        "exercise_id": "A2",
+        "minutes": 5
+      },
+      {
+        "id": "2027-01-12-fretboard",
+        "category": "fretboard",
+        "exercise_id": "D3",
+        "minutes": 10
+      },
+      {
+        "id": "2027-01-12-technique",
+        "category": "technique",
+        "exercise_id": "C2",
+        "minutes": 15
+      },
+      {
+        "id": "2027-01-12-rhythm",
+        "category": "rhythm",
+        "exercise_id": "R3",
+        "minutes": 10
+      },
+      {
+        "id": "2027-01-12-ear",
+        "category": "ear",
+        "exercise_id": "F3",
+        "minutes": 10
+      },
+      {
+        "id": "2027-01-12-repertoire",
+        "category": "repertoire",
+        "song_id": "transmission",
+        "minutes": 10,
+        "instructions": "Connect phrases; play without stopping; revisit prior songs if time remains."
+      }
+    ],
+    "focus": "Slap eighths; broken eighths; isolate difficult song transitions.",
+    "assessment": null,
+    "low_intensity": false
+  },
+  {
+    "id": "2027-01-13",
+    "date": "2027-01-13",
+    "block_id": "B03",
+    "day_in_block": 10,
+    "technique": "slap",
+    "stage": "progress",
+    "minutes": 60,
+    "tasks": [
+      {
+        "id": "2027-01-13-warmup",
+        "category": "warmup",
+        "exercise_id": "A2",
+        "minutes": 5
+      },
+      {
+        "id": "2027-01-13-fretboard",
+        "category": "fretboard",
+        "exercise_id": "D3",
+        "minutes": 10
+      },
+      {
+        "id": "2027-01-13-technique",
+        "category": "technique",
+        "exercise_id": "C2",
+        "minutes": 15
+      },
+      {
+        "id": "2027-01-13-rhythm",
+        "category": "rhythm",
+        "exercise_id": "R3",
+        "minutes": 10
+      },
+      {
+        "id": "2027-01-13-ear",
+        "category": "ear",
+        "exercise_id": "F3",
+        "minutes": 10
+      },
+      {
+        "id": "2027-01-13-repertoire",
+        "category": "repertoire",
+        "song_id": "a_forest",
+        "minutes": 10,
+        "instructions": "Connect phrases; play without stopping; revisit prior songs if time remains."
+      }
+    ],
+    "focus": "Slap eighths; broken eighths; isolate difficult song transitions.",
+    "assessment": null,
+    "low_intensity": false
+  },
+  {
+    "id": "2027-01-14",
+    "date": "2027-01-14",
+    "block_id": "B03",
+    "day_in_block": 11,
+    "technique": "fingerstyle",
+    "stage": "integrate",
+    "minutes": 60,
+    "tasks": [
+      {
+        "id": "2027-01-14-warmup",
+        "category": "warmup",
+        "exercise_id": "A2",
+        "minutes": 5
+      },
+      {
+        "id": "2027-01-14-fretboard",
+        "category": "fretboard",
+        "exercise_id": "D3",
+        "minutes": 10
+      },
+      {
+        "id": "2027-01-14-technique",
+        "category": "technique",
+        "exercise_id": "C2",
+        "minutes": 15
+      },
+      {
+        "id": "2027-01-14-rhythm",
+        "category": "rhythm",
+        "exercise_id": "R3",
+        "minutes": 10
+      },
+      {
+        "id": "2027-01-14-ear",
+        "category": "ear",
+        "exercise_id": "F3",
+        "minutes": 10
+      },
+      {
+        "id": "2027-01-14-repertoire",
+        "category": "repertoire",
+        "song_id": "transmission",
+        "minutes": 10,
+        "instructions": "Connect phrases; play without stopping; revisit prior songs if time remains."
+      }
+    ],
+    "focus": "Slap eighths; broken eighths; isolate difficult song transitions.",
+    "assessment": null,
+    "low_intensity": false
+  },
+  {
+    "id": "2027-01-15",
+    "date": "2027-01-15",
+    "block_id": "B03",
+    "day_in_block": 12,
+    "technique": "pick",
+    "stage": "integrate",
+    "minutes": 60,
+    "tasks": [
+      {
+        "id": "2027-01-15-warmup",
+        "category": "warmup",
+        "exercise_id": "A2",
+        "minutes": 5
+      },
+      {
+        "id": "2027-01-15-fretboard",
+        "category": "fretboard",
+        "exercise_id": "D3",
+        "minutes": 10
+      },
+      {
+        "id": "2027-01-15-technique",
+        "category": "technique",
+        "exercise_id": "C2",
+        "minutes": 15
+      },
+      {
+        "id": "2027-01-15-rhythm",
+        "category": "rhythm",
+        "exercise_id": "R3",
+        "minutes": 10
+      },
+      {
+        "id": "2027-01-15-ear",
+        "category": "ear",
+        "exercise_id": "F3",
+        "minutes": 10
+      },
+      {
+        "id": "2027-01-15-repertoire",
+        "category": "repertoire",
+        "song_id": "a_forest",
+        "minutes": 10,
+        "instructions": "Connect phrases; play without stopping; revisit prior songs if time remains."
+      }
+    ],
+    "focus": "Slap eighths; broken eighths; isolate difficult song transitions.",
+    "assessment": null,
+    "low_intensity": false
+  },
+  {
+    "id": "2027-01-16",
+    "date": "2027-01-16",
+    "block_id": "B03",
+    "day_in_block": 13,
+    "technique": "mixed",
+    "stage": "integrate",
+    "minutes": 60,
+    "tasks": [
+      {
+        "id": "2027-01-16-warmup",
+        "category": "warmup",
+        "exercise_id": "A2",
+        "minutes": 5
+      },
+      {
+        "id": "2027-01-16-fretboard",
+        "category": "fretboard",
+        "exercise_id": "D3",
+        "minutes": 10
+      },
+      {
+        "id": "2027-01-16-technique",
+        "category": "technique",
+        "exercise_id": "C2",
+        "minutes": 15
+      },
+      {
+        "id": "2027-01-16-rhythm",
+        "category": "rhythm",
+        "exercise_id": "R3",
+        "minutes": 10
+      },
+      {
+        "id": "2027-01-16-ear",
+        "category": "ear",
+        "exercise_id": "F3",
+        "minutes": 10
+      },
+      {
+        "id": "2027-01-16-repertoire",
+        "category": "repertoire",
+        "song_id": "transmission",
+        "minutes": 10,
+        "instructions": "Connect phrases; play without stopping; revisit prior songs if time remains."
+      }
+    ],
+    "focus": "Slap eighths; broken eighths; isolate difficult song transitions.",
+    "assessment": null,
+    "low_intensity": false
+  },
+  {
+    "id": "2027-01-17",
+    "date": "2027-01-17",
+    "block_id": "B03",
+    "day_in_block": 14,
+    "technique": "light mixed",
+    "stage": "assessment",
+    "minutes": 60,
+    "tasks": [
+      {
+        "id": "2027-01-17-warmup",
+        "category": "warmup",
+        "exercise_id": "A2",
+        "minutes": 5
+      },
+      {
+        "id": "2027-01-17-fretboard",
+        "category": "fretboard",
+        "exercise_id": "D3",
+        "minutes": 10
+      },
+      {
+        "id": "2027-01-17-technique",
+        "category": "technique",
+        "exercise_id": "C2",
+        "minutes": 15
+      },
+      {
+        "id": "2027-01-17-rhythm",
+        "category": "rhythm",
+        "exercise_id": "R3",
+        "minutes": 10
+      },
+      {
+        "id": "2027-01-17-ear",
+        "category": "ear",
+        "exercise_id": "F3",
+        "minutes": 10
+      },
+      {
+        "id": "2027-01-17-repertoire",
+        "category": "repertoire",
+        "song_id": "a_forest",
+        "minutes": 10,
+        "instructions": "Test from memory first; record results and note the most difficult transition."
+      }
+    ],
+    "focus": "Slap eighths; broken eighths; isolate difficult song transitions.",
+    "assessment": "Clean octave jumps all three techniques; 16 bars offbeats; one complete song from memory.",
+    "low_intensity": true
+  },
+  {
+    "id": "2027-01-18",
+    "date": "2027-01-18",
+    "block_id": "B04",
+    "day_in_block": 1,
+    "technique": "fingerstyle",
+    "stage": "acquire",
+    "minutes": 60,
+    "tasks": [
+      {
+        "id": "2027-01-18-warmup",
+        "category": "warmup",
+        "exercise_id": "A2",
+        "minutes": 5
+      },
+      {
+        "id": "2027-01-18-fretboard",
+        "category": "fretboard",
+        "exercise_id": "D4",
+        "minutes": 10
+      },
+      {
+        "id": "2027-01-18-technique",
+        "category": "technique",
+        "exercise_id": "C3",
+        "minutes": 15
+      },
+      {
+        "id": "2027-01-18-rhythm",
+        "category": "rhythm",
+        "exercise_id": "R4",
+        "minutes": 10
+      },
+      {
+        "id": "2027-01-18-ear",
+        "category": "ear",
+        "exercise_id": "F4",
+        "minutes": 10
+      },
+      {
+        "id": "2027-01-18-repertoire",
+        "category": "repertoire",
+        "song_id": "disorder",
+        "minutes": 10,
+        "instructions": "Learn or refine short phrases; record and review."
+      }
+    ],
+    "focus": "Learn two A minor positions and controlled shifts.",
+    "assessment": null,
+    "low_intensity": false
+  },
+  {
+    "id": "2027-01-19",
+    "date": "2027-01-19",
+    "block_id": "B04",
+    "day_in_block": 2,
+    "technique": "pick",
+    "stage": "acquire",
+    "minutes": 60,
+    "tasks": [
+      {
+        "id": "2027-01-19-warmup",
+        "category": "warmup",
+        "exercise_id": "A2",
+        "minutes": 5
+      },
+      {
+        "id": "2027-01-19-fretboard",
+        "category": "fretboard",
+        "exercise_id": "D4",
+        "minutes": 10
+      },
+      {
+        "id": "2027-01-19-technique",
+        "category": "technique",
+        "exercise_id": "C3",
+        "minutes": 15
+      },
+      {
+        "id": "2027-01-19-rhythm",
+        "category": "rhythm",
+        "exercise_id": "R4",
+        "minutes": 10
+      },
+      {
+        "id": "2027-01-19-ear",
+        "category": "ear",
+        "exercise_id": "F4",
+        "minutes": 10
+      },
+      {
+        "id": "2027-01-19-repertoire",
+        "category": "repertoire",
+        "song_id": "disorder",
+        "minutes": 10,
+        "instructions": "Learn or refine short phrases; record and review."
+      }
+    ],
+    "focus": "Learn two A minor positions and controlled shifts.",
+    "assessment": null,
+    "low_intensity": false
+  },
+  {
+    "id": "2027-01-20",
+    "date": "2027-01-20",
+    "block_id": "B04",
+    "day_in_block": 3,
+    "technique": "slap",
+    "stage": "acquire",
+    "minutes": 60,
+    "tasks": [
+      {
+        "id": "2027-01-20-warmup",
+        "category": "warmup",
+        "exercise_id": "A2",
+        "minutes": 5
+      },
+      {
+        "id": "2027-01-20-fretboard",
+        "category": "fretboard",
+        "exercise_id": "D4",
+        "minutes": 10
+      },
+      {
+        "id": "2027-01-20-technique",
+        "category": "technique",
+        "exercise_id": "C3",
+        "minutes": 15
+      },
+      {
+        "id": "2027-01-20-rhythm",
+        "category": "rhythm",
+        "exercise_id": "R4",
+        "minutes": 10
+      },
+      {
+        "id": "2027-01-20-ear",
+        "category": "ear",
+        "exercise_id": "F4",
+        "minutes": 10
+      },
+      {
+        "id": "2027-01-20-repertoire",
+        "category": "repertoire",
+        "song_id": "disorder",
+        "minutes": 10,
+        "instructions": "Learn or refine short phrases; record and review."
+      }
+    ],
+    "focus": "Learn two A minor positions and controlled shifts.",
+    "assessment": null,
+    "low_intensity": false
+  },
+  {
+    "id": "2027-01-21",
+    "date": "2027-01-21",
+    "block_id": "B04",
+    "day_in_block": 4,
+    "technique": "fingerstyle",
+    "stage": "repeat",
+    "minutes": 60,
+    "tasks": [
+      {
+        "id": "2027-01-21-warmup",
+        "category": "warmup",
+        "exercise_id": "A2",
+        "minutes": 5
+      },
+      {
+        "id": "2027-01-21-fretboard",
+        "category": "fretboard",
+        "exercise_id": "D4",
+        "minutes": 10
+      },
+      {
+        "id": "2027-01-21-technique",
+        "category": "technique",
+        "exercise_id": "C3",
+        "minutes": 15
+      },
+      {
+        "id": "2027-01-21-rhythm",
+        "category": "rhythm",
+        "exercise_id": "R4",
+        "minutes": 10
+      },
+      {
+        "id": "2027-01-21-ear",
+        "category": "ear",
+        "exercise_id": "F4",
+        "minutes": 10
+      },
+      {
+        "id": "2027-01-21-repertoire",
+        "category": "repertoire",
+        "song_id": "disorder",
+        "minutes": 10,
+        "instructions": "Learn or refine short phrases; record and review."
+      }
+    ],
+    "focus": "Learn two A minor positions and controlled shifts.",
+    "assessment": null,
+    "low_intensity": false
+  },
+  {
+    "id": "2027-01-22",
+    "date": "2027-01-22",
+    "block_id": "B04",
+    "day_in_block": 5,
+    "technique": "pick",
+    "stage": "repeat",
+    "minutes": 60,
+    "tasks": [
+      {
+        "id": "2027-01-22-warmup",
+        "category": "warmup",
+        "exercise_id": "A2",
+        "minutes": 5
+      },
+      {
+        "id": "2027-01-22-fretboard",
+        "category": "fretboard",
+        "exercise_id": "D4",
+        "minutes": 10
+      },
+      {
+        "id": "2027-01-22-technique",
+        "category": "technique",
+        "exercise_id": "C3",
+        "minutes": 15
+      },
+      {
+        "id": "2027-01-22-rhythm",
+        "category": "rhythm",
+        "exercise_id": "R4",
+        "minutes": 10
+      },
+      {
+        "id": "2027-01-22-ear",
+        "category": "ear",
+        "exercise_id": "F4",
+        "minutes": 10
+      },
+      {
+        "id": "2027-01-22-repertoire",
+        "category": "repertoire",
+        "song_id": "disorder",
+        "minutes": 10,
+        "instructions": "Learn or refine short phrases; record and review."
+      }
+    ],
+    "focus": "Learn two A minor positions and controlled shifts.",
+    "assessment": null,
+    "low_intensity": false
+  },
+  {
+    "id": "2027-01-23",
+    "date": "2027-01-23",
+    "block_id": "B04",
+    "day_in_block": 6,
+    "technique": "mixed",
+    "stage": "repeat",
+    "minutes": 60,
+    "tasks": [
+      {
+        "id": "2027-01-23-warmup",
+        "category": "warmup",
+        "exercise_id": "A2",
+        "minutes": 5
+      },
+      {
+        "id": "2027-01-23-fretboard",
+        "category": "fretboard",
+        "exercise_id": "D4",
+        "minutes": 10
+      },
+      {
+        "id": "2027-01-23-technique",
+        "category": "technique",
+        "exercise_id": "C3",
+        "minutes": 15
+      },
+      {
+        "id": "2027-01-23-rhythm",
+        "category": "rhythm",
+        "exercise_id": "R4",
+        "minutes": 10
+      },
+      {
+        "id": "2027-01-23-ear",
+        "category": "ear",
+        "exercise_id": "F4",
+        "minutes": 10
+      },
+      {
+        "id": "2027-01-23-repertoire",
+        "category": "repertoire",
+        "song_id": "disorder",
+        "minutes": 10,
+        "instructions": "Learn or refine short phrases; record and review."
+      }
+    ],
+    "focus": "Learn two A minor positions and controlled shifts.",
+    "assessment": null,
+    "low_intensity": false
+  },
+  {
+    "id": "2027-01-24",
+    "date": "2027-01-24",
+    "block_id": "B04",
+    "day_in_block": 7,
+    "technique": "light mixed",
+    "stage": "retention",
+    "minutes": 60,
+    "tasks": [
+      {
+        "id": "2027-01-24-warmup",
+        "category": "warmup",
+        "exercise_id": "A2",
+        "minutes": 5
+      },
+      {
+        "id": "2027-01-24-fretboard",
+        "category": "fretboard",
+        "exercise_id": "D4",
+        "minutes": 10
+      },
+      {
+        "id": "2027-01-24-technique",
+        "category": "technique",
+        "exercise_id": "C3",
+        "minutes": 15
+      },
+      {
+        "id": "2027-01-24-rhythm",
+        "category": "rhythm",
+        "exercise_id": "R4",
+        "minutes": 10
+      },
+      {
+        "id": "2027-01-24-ear",
+        "category": "ear",
+        "exercise_id": "F4",
+        "minutes": 10
+      },
+      {
+        "id": "2027-01-24-repertoire",
+        "category": "repertoire",
+        "song_id": "disorder",
+        "minutes": 10,
+        "instructions": "Test from memory first; record results and note the most difficult transition."
+      }
+    ],
+    "focus": "Learn two A minor positions and controlled shifts.",
+    "assessment": null,
+    "low_intensity": true
+  },
+  {
+    "id": "2027-01-25",
+    "date": "2027-01-25",
+    "block_id": "B04",
+    "day_in_block": 8,
+    "technique": "fingerstyle",
+    "stage": "progress",
+    "minutes": 60,
+    "tasks": [
+      {
+        "id": "2027-01-25-warmup",
+        "category": "warmup",
+        "exercise_id": "A2",
+        "minutes": 5
+      },
+      {
+        "id": "2027-01-25-fretboard",
+        "category": "fretboard",
+        "exercise_id": "D4",
+        "minutes": 10
+      },
+      {
+        "id": "2027-01-25-technique",
+        "category": "technique",
+        "exercise_id": "C3",
+        "minutes": 15
+      },
+      {
+        "id": "2027-01-25-rhythm",
+        "category": "rhythm",
+        "exercise_id": "R4",
+        "minutes": 10
+      },
+      {
+        "id": "2027-01-25-ear",
+        "category": "ear",
+        "exercise_id": "F4",
+        "minutes": 10
+      },
+      {
+        "id": "2027-01-25-repertoire",
+        "category": "repertoire",
+        "song_id": "disorder",
+        "minutes": 10,
+        "instructions": "Connect phrases; play without stopping; revisit prior songs if time remains."
+      }
+    ],
+    "focus": "Alternate positions; mix eighths and sixteenths; connect melodic passages.",
+    "assessment": null,
+    "low_intensity": false
+  },
+  {
+    "id": "2027-01-26",
+    "date": "2027-01-26",
+    "block_id": "B04",
+    "day_in_block": 9,
+    "technique": "pick",
+    "stage": "progress",
+    "minutes": 60,
+    "tasks": [
+      {
+        "id": "2027-01-26-warmup",
+        "category": "warmup",
+        "exercise_id": "A2",
+        "minutes": 5
+      },
+      {
+        "id": "2027-01-26-fretboard",
+        "category": "fretboard",
+        "exercise_id": "D4",
+        "minutes": 10
+      },
+      {
+        "id": "2027-01-26-technique",
+        "category": "technique",
+        "exercise_id": "C3",
+        "minutes": 15
+      },
+      {
+        "id": "2027-01-26-rhythm",
+        "category": "rhythm",
+        "exercise_id": "R4",
+        "minutes": 10
+      },
+      {
+        "id": "2027-01-26-ear",
+        "category": "ear",
+        "exercise_id": "F4",
+        "minutes": 10
+      },
+      {
+        "id": "2027-01-26-repertoire",
+        "category": "repertoire",
+        "song_id": "disorder",
+        "minutes": 10,
+        "instructions": "Connect phrases; play without stopping; revisit prior songs if time remains."
+      }
+    ],
+    "focus": "Alternate positions; mix eighths and sixteenths; connect melodic passages.",
+    "assessment": null,
+    "low_intensity": false
+  },
+  {
+    "id": "2027-01-27",
+    "date": "2027-01-27",
+    "block_id": "B04",
+    "day_in_block": 10,
+    "technique": "slap",
+    "stage": "progress",
+    "minutes": 60,
+    "tasks": [
+      {
+        "id": "2027-01-27-warmup",
+        "category": "warmup",
+        "exercise_id": "A2",
+        "minutes": 5
+      },
+      {
+        "id": "2027-01-27-fretboard",
+        "category": "fretboard",
+        "exercise_id": "D4",
+        "minutes": 10
+      },
+      {
+        "id": "2027-01-27-technique",
+        "category": "technique",
+        "exercise_id": "C3",
+        "minutes": 15
+      },
+      {
+        "id": "2027-01-27-rhythm",
+        "category": "rhythm",
+        "exercise_id": "R4",
+        "minutes": 10
+      },
+      {
+        "id": "2027-01-27-ear",
+        "category": "ear",
+        "exercise_id": "F4",
+        "minutes": 10
+      },
+      {
+        "id": "2027-01-27-repertoire",
+        "category": "repertoire",
+        "song_id": "disorder",
+        "minutes": 10,
+        "instructions": "Connect phrases; play without stopping; revisit prior songs if time remains."
+      }
+    ],
+    "focus": "Alternate positions; mix eighths and sixteenths; connect melodic passages.",
+    "assessment": null,
+    "low_intensity": false
+  },
+  {
+    "id": "2027-01-28",
+    "date": "2027-01-28",
+    "block_id": "B04",
+    "day_in_block": 11,
+    "technique": "fingerstyle",
+    "stage": "integrate",
+    "minutes": 60,
+    "tasks": [
+      {
+        "id": "2027-01-28-warmup",
+        "category": "warmup",
+        "exercise_id": "A2",
+        "minutes": 5
+      },
+      {
+        "id": "2027-01-28-fretboard",
+        "category": "fretboard",
+        "exercise_id": "D4",
+        "minutes": 10
+      },
+      {
+        "id": "2027-01-28-technique",
+        "category": "technique",
+        "exercise_id": "C3",
+        "minutes": 15
+      },
+      {
+        "id": "2027-01-28-rhythm",
+        "category": "rhythm",
+        "exercise_id": "R4",
+        "minutes": 10
+      },
+      {
+        "id": "2027-01-28-ear",
+        "category": "ear",
+        "exercise_id": "F4",
+        "minutes": 10
+      },
+      {
+        "id": "2027-01-28-repertoire",
+        "category": "repertoire",
+        "song_id": "disorder",
+        "minutes": 10,
+        "instructions": "Connect phrases; play without stopping; revisit prior songs if time remains."
+      }
+    ],
+    "focus": "Alternate positions; mix eighths and sixteenths; connect melodic passages.",
+    "assessment": null,
+    "low_intensity": false
+  },
+  {
+    "id": "2027-01-29",
+    "date": "2027-01-29",
+    "block_id": "B04",
+    "day_in_block": 12,
+    "technique": "pick",
+    "stage": "integrate",
+    "minutes": 60,
+    "tasks": [
+      {
+        "id": "2027-01-29-warmup",
+        "category": "warmup",
+        "exercise_id": "A2",
+        "minutes": 5
+      },
+      {
+        "id": "2027-01-29-fretboard",
+        "category": "fretboard",
+        "exercise_id": "D4",
+        "minutes": 10
+      },
+      {
+        "id": "2027-01-29-technique",
+        "category": "technique",
+        "exercise_id": "C3",
+        "minutes": 15
+      },
+      {
+        "id": "2027-01-29-rhythm",
+        "category": "rhythm",
+        "exercise_id": "R4",
+        "minutes": 10
+      },
+      {
+        "id": "2027-01-29-ear",
+        "category": "ear",
+        "exercise_id": "F4",
+        "minutes": 10
+      },
+      {
+        "id": "2027-01-29-repertoire",
+        "category": "repertoire",
+        "song_id": "disorder",
+        "minutes": 10,
+        "instructions": "Connect phrases; play without stopping; revisit prior songs if time remains."
+      }
+    ],
+    "focus": "Alternate positions; mix eighths and sixteenths; connect melodic passages.",
+    "assessment": null,
+    "low_intensity": false
+  },
+  {
+    "id": "2027-01-30",
+    "date": "2027-01-30",
+    "block_id": "B04",
+    "day_in_block": 13,
+    "technique": "mixed",
+    "stage": "integrate",
+    "minutes": 60,
+    "tasks": [
+      {
+        "id": "2027-01-30-warmup",
+        "category": "warmup",
+        "exercise_id": "A2",
+        "minutes": 5
+      },
+      {
+        "id": "2027-01-30-fretboard",
+        "category": "fretboard",
+        "exercise_id": "D4",
+        "minutes": 10
+      },
+      {
+        "id": "2027-01-30-technique",
+        "category": "technique",
+        "exercise_id": "C3",
+        "minutes": 15
+      },
+      {
+        "id": "2027-01-30-rhythm",
+        "category": "rhythm",
+        "exercise_id": "R4",
+        "minutes": 10
+      },
+      {
+        "id": "2027-01-30-ear",
+        "category": "ear",
+        "exercise_id": "F4",
+        "minutes": 10
+      },
+      {
+        "id": "2027-01-30-repertoire",
+        "category": "repertoire",
+        "song_id": "disorder",
+        "minutes": 10,
+        "instructions": "Connect phrases; play without stopping; revisit prior songs if time remains."
+      }
+    ],
+    "focus": "Alternate positions; mix eighths and sixteenths; connect melodic passages.",
+    "assessment": null,
+    "low_intensity": false
+  },
+  {
+    "id": "2027-01-31",
+    "date": "2027-01-31",
+    "block_id": "B04",
+    "day_in_block": 14,
+    "technique": "light mixed",
+    "stage": "assessment",
+    "minutes": 60,
+    "tasks": [
+      {
+        "id": "2027-01-31-warmup",
+        "category": "warmup",
+        "exercise_id": "A2",
+        "minutes": 5
+      },
+      {
+        "id": "2027-01-31-fretboard",
+        "category": "fretboard",
+        "exercise_id": "D4",
+        "minutes": 10
+      },
+      {
+        "id": "2027-01-31-technique",
+        "category": "technique",
+        "exercise_id": "C3",
+        "minutes": 15
+      },
+      {
+        "id": "2027-01-31-rhythm",
+        "category": "rhythm",
+        "exercise_id": "R4",
+        "minutes": 10
+      },
+      {
+        "id": "2027-01-31-ear",
+        "category": "ear",
+        "exercise_id": "F4",
+        "minutes": 10
+      },
+      {
+        "id": "2027-01-31-repertoire",
+        "category": "repertoire",
+        "song_id": "disorder",
+        "minutes": 10,
+        "instructions": "Test from memory first; record results and note the most difficult transition."
+      }
+    ],
+    "focus": "Alternate positions; mix eighths and sixteenths; connect melodic passages.",
+    "assessment": "A minor in two positions; subdivision transitions; principal Disorder passages.",
+    "low_intensity": true
+  },
+  {
+    "id": "2027-02-01",
+    "date": "2027-02-01",
+    "block_id": "B05",
+    "day_in_block": 1,
+    "technique": "fingerstyle",
+    "stage": "acquire",
+    "minutes": 60,
+    "tasks": [
+      {
+        "id": "2027-02-01-warmup",
+        "category": "warmup",
+        "exercise_id": "A3",
+        "minutes": 5
+      },
+      {
+        "id": "2027-02-01-fretboard",
+        "category": "fretboard",
+        "exercise_id": "D5",
+        "minutes": 10
+      },
+      {
+        "id": "2027-02-01-technique",
+        "category": "technique",
+        "exercise_id": "C4",
+        "minutes": 10
+      },
+      {
+        "id": "2027-02-01-rhythm",
+        "category": "rhythm",
+        "exercise_id": "R5",
+        "minutes": 10
+      },
+      {
+        "id": "2027-02-01-ear",
+        "category": "ear",
+        "exercise_id": "F5",
+        "minutes": 10
+      },
+      {
+        "id": "2027-02-01-repertoire",
+        "category": "repertoire",
+        "song_id": "damaged_goods",
+        "minutes": 15,
+        "instructions": "Learn or refine short phrases; record and review."
+      }
+    ],
+    "focus": "Isolate each sixteenth accent; 45-second endurance bouts.",
+    "assessment": null,
+    "low_intensity": false
+  },
+  {
+    "id": "2027-02-02",
+    "date": "2027-02-02",
+    "block_id": "B05",
+    "day_in_block": 2,
+    "technique": "pick",
+    "stage": "acquire",
+    "minutes": 60,
+    "tasks": [
+      {
+        "id": "2027-02-02-warmup",
+        "category": "warmup",
+        "exercise_id": "A3",
+        "minutes": 5
+      },
+      {
+        "id": "2027-02-02-fretboard",
+        "category": "fretboard",
+        "exercise_id": "D5",
+        "minutes": 10
+      },
+      {
+        "id": "2027-02-02-technique",
+        "category": "technique",
+        "exercise_id": "C4",
+        "minutes": 10
+      },
+      {
+        "id": "2027-02-02-rhythm",
+        "category": "rhythm",
+        "exercise_id": "R5",
+        "minutes": 10
+      },
+      {
+        "id": "2027-02-02-ear",
+        "category": "ear",
+        "exercise_id": "F5",
+        "minutes": 10
+      },
+      {
+        "id": "2027-02-02-repertoire",
+        "category": "repertoire",
+        "song_id": "damaged_goods",
+        "minutes": 15,
+        "instructions": "Learn or refine short phrases; record and review."
+      }
+    ],
+    "focus": "Isolate each sixteenth accent; 45-second endurance bouts.",
+    "assessment": null,
+    "low_intensity": false
+  },
+  {
+    "id": "2027-02-03",
+    "date": "2027-02-03",
+    "block_id": "B05",
+    "day_in_block": 3,
+    "technique": "slap",
+    "stage": "acquire",
+    "minutes": 60,
+    "tasks": [
+      {
+        "id": "2027-02-03-warmup",
+        "category": "warmup",
+        "exercise_id": "A3",
+        "minutes": 5
+      },
+      {
+        "id": "2027-02-03-fretboard",
+        "category": "fretboard",
+        "exercise_id": "D5",
+        "minutes": 10
+      },
+      {
+        "id": "2027-02-03-technique",
+        "category": "technique",
+        "exercise_id": "C4",
+        "minutes": 10
+      },
+      {
+        "id": "2027-02-03-rhythm",
+        "category": "rhythm",
+        "exercise_id": "R5",
+        "minutes": 10
+      },
+      {
+        "id": "2027-02-03-ear",
+        "category": "ear",
+        "exercise_id": "F5",
+        "minutes": 10
+      },
+      {
+        "id": "2027-02-03-repertoire",
+        "category": "repertoire",
+        "song_id": "damaged_goods",
+        "minutes": 15,
+        "instructions": "Learn or refine short phrases; record and review."
+      }
+    ],
+    "focus": "Isolate each sixteenth accent; 45-second endurance bouts.",
+    "assessment": null,
+    "low_intensity": false
+  },
+  {
+    "id": "2027-02-04",
+    "date": "2027-02-04",
+    "block_id": "B05",
+    "day_in_block": 4,
+    "technique": "fingerstyle",
+    "stage": "repeat",
+    "minutes": 60,
+    "tasks": [
+      {
+        "id": "2027-02-04-warmup",
+        "category": "warmup",
+        "exercise_id": "A3",
+        "minutes": 5
+      },
+      {
+        "id": "2027-02-04-fretboard",
+        "category": "fretboard",
+        "exercise_id": "D5",
+        "minutes": 10
+      },
+      {
+        "id": "2027-02-04-technique",
+        "category": "technique",
+        "exercise_id": "C4",
+        "minutes": 10
+      },
+      {
+        "id": "2027-02-04-rhythm",
+        "category": "rhythm",
+        "exercise_id": "R5",
+        "minutes": 10
+      },
+      {
+        "id": "2027-02-04-ear",
+        "category": "ear",
+        "exercise_id": "F5",
+        "minutes": 10
+      },
+      {
+        "id": "2027-02-04-repertoire",
+        "category": "repertoire",
+        "song_id": "damaged_goods",
+        "minutes": 15,
+        "instructions": "Learn or refine short phrases; record and review."
+      }
+    ],
+    "focus": "Isolate each sixteenth accent; 45-second endurance bouts.",
+    "assessment": null,
+    "low_intensity": false
+  },
+  {
+    "id": "2027-02-05",
+    "date": "2027-02-05",
+    "block_id": "B05",
+    "day_in_block": 5,
+    "technique": "pick",
+    "stage": "repeat",
+    "minutes": 60,
+    "tasks": [
+      {
+        "id": "2027-02-05-warmup",
+        "category": "warmup",
+        "exercise_id": "A3",
+        "minutes": 5
+      },
+      {
+        "id": "2027-02-05-fretboard",
+        "category": "fretboard",
+        "exercise_id": "D5",
+        "minutes": 10
+      },
+      {
+        "id": "2027-02-05-technique",
+        "category": "technique",
+        "exercise_id": "C4",
+        "minutes": 10
+      },
+      {
+        "id": "2027-02-05-rhythm",
+        "category": "rhythm",
+        "exercise_id": "R5",
+        "minutes": 10
+      },
+      {
+        "id": "2027-02-05-ear",
+        "category": "ear",
+        "exercise_id": "F5",
+        "minutes": 10
+      },
+      {
+        "id": "2027-02-05-repertoire",
+        "category": "repertoire",
+        "song_id": "damaged_goods",
+        "minutes": 15,
+        "instructions": "Learn or refine short phrases; record and review."
+      }
+    ],
+    "focus": "Isolate each sixteenth accent; 45-second endurance bouts.",
+    "assessment": null,
+    "low_intensity": false
+  },
+  {
+    "id": "2027-02-06",
+    "date": "2027-02-06",
+    "block_id": "B05",
+    "day_in_block": 6,
+    "technique": "mixed",
+    "stage": "repeat",
+    "minutes": 60,
+    "tasks": [
+      {
+        "id": "2027-02-06-warmup",
+        "category": "warmup",
+        "exercise_id": "A3",
+        "minutes": 5
+      },
+      {
+        "id": "2027-02-06-fretboard",
+        "category": "fretboard",
+        "exercise_id": "D5",
+        "minutes": 10
+      },
+      {
+        "id": "2027-02-06-technique",
+        "category": "technique",
+        "exercise_id": "C4",
+        "minutes": 10
+      },
+      {
+        "id": "2027-02-06-rhythm",
+        "category": "rhythm",
+        "exercise_id": "R5",
+        "minutes": 10
+      },
+      {
+        "id": "2027-02-06-ear",
+        "category": "ear",
+        "exercise_id": "F5",
+        "minutes": 10
+      },
+      {
+        "id": "2027-02-06-repertoire",
+        "category": "repertoire",
+        "song_id": "damaged_goods",
+        "minutes": 15,
+        "instructions": "Learn or refine short phrases; record and review."
+      }
+    ],
+    "focus": "Isolate each sixteenth accent; 45-second endurance bouts.",
+    "assessment": null,
+    "low_intensity": false
+  },
+  {
+    "id": "2027-02-07",
+    "date": "2027-02-07",
+    "block_id": "B05",
+    "day_in_block": 7,
+    "technique": "light mixed",
+    "stage": "retention",
+    "minutes": 60,
+    "tasks": [
+      {
+        "id": "2027-02-07-warmup",
+        "category": "warmup",
+        "exercise_id": "A3",
+        "minutes": 5
+      },
+      {
+        "id": "2027-02-07-fretboard",
+        "category": "fretboard",
+        "exercise_id": "D5",
+        "minutes": 10
+      },
+      {
+        "id": "2027-02-07-technique",
+        "category": "technique",
+        "exercise_id": "C4",
+        "minutes": 10
+      },
+      {
+        "id": "2027-02-07-rhythm",
+        "category": "rhythm",
+        "exercise_id": "R5",
+        "minutes": 10
+      },
+      {
+        "id": "2027-02-07-ear",
+        "category": "ear",
+        "exercise_id": "F5",
+        "minutes": 10
+      },
+      {
+        "id": "2027-02-07-repertoire",
+        "category": "repertoire",
+        "song_id": "damaged_goods",
+        "minutes": 15,
+        "instructions": "Test from memory first; record results and note the most difficult transition."
+      }
+    ],
+    "focus": "Isolate each sixteenth accent; 45-second endurance bouts.",
+    "assessment": null,
+    "low_intensity": true
+  },
+  {
+    "id": "2027-02-08",
+    "date": "2027-02-08",
+    "block_id": "B05",
+    "day_in_block": 8,
+    "technique": "fingerstyle",
+    "stage": "progress",
+    "minutes": 60,
+    "tasks": [
+      {
+        "id": "2027-02-08-warmup",
+        "category": "warmup",
+        "exercise_id": "A3",
+        "minutes": 5
+      },
+      {
+        "id": "2027-02-08-fretboard",
+        "category": "fretboard",
+        "exercise_id": "D5",
+        "minutes": 10
+      },
+      {
+        "id": "2027-02-08-technique",
+        "category": "technique",
+        "exercise_id": "C4",
+        "minutes": 10
+      },
+      {
+        "id": "2027-02-08-rhythm",
+        "category": "rhythm",
+        "exercise_id": "R5",
+        "minutes": 10
+      },
+      {
+        "id": "2027-02-08-ear",
+        "category": "ear",
+        "exercise_id": "F5",
+        "minutes": 10
+      },
+      {
+        "id": "2027-02-08-repertoire",
+        "category": "repertoire",
+        "song_id": "damaged_goods",
+        "minutes": 15,
+        "instructions": "Connect phrases; play without stopping; revisit prior songs if time remains."
+      }
+    ],
+    "focus": "Change accent every bar; extend bouts as tolerated; clap groove then add pitches.",
+    "assessment": null,
+    "low_intensity": false
+  },
+  {
+    "id": "2027-02-09",
+    "date": "2027-02-09",
+    "block_id": "B05",
+    "day_in_block": 9,
+    "technique": "pick",
+    "stage": "progress",
+    "minutes": 60,
+    "tasks": [
+      {
+        "id": "2027-02-09-warmup",
+        "category": "warmup",
+        "exercise_id": "A3",
+        "minutes": 5
+      },
+      {
+        "id": "2027-02-09-fretboard",
+        "category": "fretboard",
+        "exercise_id": "D5",
+        "minutes": 10
+      },
+      {
+        "id": "2027-02-09-technique",
+        "category": "technique",
+        "exercise_id": "C4",
+        "minutes": 10
+      },
+      {
+        "id": "2027-02-09-rhythm",
+        "category": "rhythm",
+        "exercise_id": "R5",
+        "minutes": 10
+      },
+      {
+        "id": "2027-02-09-ear",
+        "category": "ear",
+        "exercise_id": "F5",
+        "minutes": 10
+      },
+      {
+        "id": "2027-02-09-repertoire",
+        "category": "repertoire",
+        "song_id": "damaged_goods",
+        "minutes": 15,
+        "instructions": "Connect phrases; play without stopping; revisit prior songs if time remains."
+      }
+    ],
+    "focus": "Change accent every bar; extend bouts as tolerated; clap groove then add pitches.",
+    "assessment": null,
+    "low_intensity": false
+  },
+  {
+    "id": "2027-02-10",
+    "date": "2027-02-10",
+    "block_id": "B05",
+    "day_in_block": 10,
+    "technique": "slap",
+    "stage": "progress",
+    "minutes": 60,
+    "tasks": [
+      {
+        "id": "2027-02-10-warmup",
+        "category": "warmup",
+        "exercise_id": "A3",
+        "minutes": 5
+      },
+      {
+        "id": "2027-02-10-fretboard",
+        "category": "fretboard",
+        "exercise_id": "D5",
+        "minutes": 10
+      },
+      {
+        "id": "2027-02-10-technique",
+        "category": "technique",
+        "exercise_id": "C4",
+        "minutes": 10
+      },
+      {
+        "id": "2027-02-10-rhythm",
+        "category": "rhythm",
+        "exercise_id": "R5",
+        "minutes": 10
+      },
+      {
+        "id": "2027-02-10-ear",
+        "category": "ear",
+        "exercise_id": "F5",
+        "minutes": 10
+      },
+      {
+        "id": "2027-02-10-repertoire",
+        "category": "repertoire",
+        "song_id": "damaged_goods",
+        "minutes": 15,
+        "instructions": "Connect phrases; play without stopping; revisit prior songs if time remains."
+      }
+    ],
+    "focus": "Change accent every bar; extend bouts as tolerated; clap groove then add pitches.",
+    "assessment": null,
+    "low_intensity": false
+  },
+  {
+    "id": "2027-02-11",
+    "date": "2027-02-11",
+    "block_id": "B05",
+    "day_in_block": 11,
+    "technique": "fingerstyle",
+    "stage": "integrate",
+    "minutes": 60,
+    "tasks": [
+      {
+        "id": "2027-02-11-warmup",
+        "category": "warmup",
+        "exercise_id": "A3",
+        "minutes": 5
+      },
+      {
+        "id": "2027-02-11-fretboard",
+        "category": "fretboard",
+        "exercise_id": "D5",
+        "minutes": 10
+      },
+      {
+        "id": "2027-02-11-technique",
+        "category": "technique",
+        "exercise_id": "C4",
+        "minutes": 10
+      },
+      {
+        "id": "2027-02-11-rhythm",
+        "category": "rhythm",
+        "exercise_id": "R5",
+        "minutes": 10
+      },
+      {
+        "id": "2027-02-11-ear",
+        "category": "ear",
+        "exercise_id": "F5",
+        "minutes": 10
+      },
+      {
+        "id": "2027-02-11-repertoire",
+        "category": "repertoire",
+        "song_id": "damaged_goods",
+        "minutes": 15,
+        "instructions": "Connect phrases; play without stopping; revisit prior songs if time remains."
+      }
+    ],
+    "focus": "Change accent every bar; extend bouts as tolerated; clap groove then add pitches.",
+    "assessment": null,
+    "low_intensity": false
+  },
+  {
+    "id": "2027-02-12",
+    "date": "2027-02-12",
+    "block_id": "B05",
+    "day_in_block": 12,
+    "technique": "pick",
+    "stage": "integrate",
+    "minutes": 60,
+    "tasks": [
+      {
+        "id": "2027-02-12-warmup",
+        "category": "warmup",
+        "exercise_id": "A3",
+        "minutes": 5
+      },
+      {
+        "id": "2027-02-12-fretboard",
+        "category": "fretboard",
+        "exercise_id": "D5",
+        "minutes": 10
+      },
+      {
+        "id": "2027-02-12-technique",
+        "category": "technique",
+        "exercise_id": "C4",
+        "minutes": 10
+      },
+      {
+        "id": "2027-02-12-rhythm",
+        "category": "rhythm",
+        "exercise_id": "R5",
+        "minutes": 10
+      },
+      {
+        "id": "2027-02-12-ear",
+        "category": "ear",
+        "exercise_id": "F5",
+        "minutes": 10
+      },
+      {
+        "id": "2027-02-12-repertoire",
+        "category": "repertoire",
+        "song_id": "damaged_goods",
+        "minutes": 15,
+        "instructions": "Connect phrases; play without stopping; revisit prior songs if time remains."
+      }
+    ],
+    "focus": "Change accent every bar; extend bouts as tolerated; clap groove then add pitches.",
+    "assessment": null,
+    "low_intensity": false
+  },
+  {
+    "id": "2027-02-13",
+    "date": "2027-02-13",
+    "block_id": "B05",
+    "day_in_block": 13,
+    "technique": "mixed",
+    "stage": "integrate",
+    "minutes": 60,
+    "tasks": [
+      {
+        "id": "2027-02-13-warmup",
+        "category": "warmup",
+        "exercise_id": "A3",
+        "minutes": 5
+      },
+      {
+        "id": "2027-02-13-fretboard",
+        "category": "fretboard",
+        "exercise_id": "D5",
+        "minutes": 10
+      },
+      {
+        "id": "2027-02-13-technique",
+        "category": "technique",
+        "exercise_id": "C4",
+        "minutes": 10
+      },
+      {
+        "id": "2027-02-13-rhythm",
+        "category": "rhythm",
+        "exercise_id": "R5",
+        "minutes": 10
+      },
+      {
+        "id": "2027-02-13-ear",
+        "category": "ear",
+        "exercise_id": "F5",
+        "minutes": 10
+      },
+      {
+        "id": "2027-02-13-repertoire",
+        "category": "repertoire",
+        "song_id": "damaged_goods",
+        "minutes": 15,
+        "instructions": "Connect phrases; play without stopping; revisit prior songs if time remains."
+      }
+    ],
+    "focus": "Change accent every bar; extend bouts as tolerated; clap groove then add pitches.",
+    "assessment": null,
+    "low_intensity": false
+  },
+  {
+    "id": "2027-02-14",
+    "date": "2027-02-14",
+    "block_id": "B05",
+    "day_in_block": 14,
+    "technique": "light mixed",
+    "stage": "assessment",
+    "minutes": 60,
+    "tasks": [
+      {
+        "id": "2027-02-14-warmup",
+        "category": "warmup",
+        "exercise_id": "A3",
+        "minutes": 5
+      },
+      {
+        "id": "2027-02-14-fretboard",
+        "category": "fretboard",
+        "exercise_id": "D5",
+        "minutes": 10
+      },
+      {
+        "id": "2027-02-14-technique",
+        "category": "technique",
+        "exercise_id": "C4",
+        "minutes": 10
+      },
+      {
+        "id": "2027-02-14-rhythm",
+        "category": "rhythm",
+        "exercise_id": "R5",
+        "minutes": 10
+      },
+      {
+        "id": "2027-02-14-ear",
+        "category": "ear",
+        "exercise_id": "F5",
+        "minutes": 10
+      },
+      {
+        "id": "2027-02-14-repertoire",
+        "category": "repertoire",
+        "song_id": "damaged_goods",
+        "minutes": 15,
+        "instructions": "Test from memory first; record results and note the most difficult transition."
+      }
+    ],
+    "focus": "Change accent every bar; extend bouts as tolerated; clap groove then add pitches.",
+    "assessment": "All accent positions controlled; two-minute eighth-note passage; principal groove.",
+    "low_intensity": true
+  },
+  {
+    "id": "2027-02-15",
+    "date": "2027-02-15",
+    "block_id": "B06",
+    "day_in_block": 1,
+    "technique": "fingerstyle",
+    "stage": "acquire",
+    "minutes": 60,
+    "tasks": [
+      {
+        "id": "2027-02-15-warmup",
+        "category": "warmup",
+        "exercise_id": "A3",
+        "minutes": 5
+      },
+      {
+        "id": "2027-02-15-fretboard",
+        "category": "fretboard",
+        "exercise_id": "D6",
+        "minutes": 10
+      },
+      {
+        "id": "2027-02-15-technique",
+        "category": "technique",
+        "exercise_id": "C5",
+        "minutes": 10
+      },
+      {
+        "id": "2027-02-15-rhythm",
+        "category": "rhythm",
+        "exercise_id": "R6",
+        "minutes": 10
+      },
+      {
+        "id": "2027-02-15-ear",
+        "category": "ear",
+        "exercise_id": "F6",
+        "minutes": 10
+      },
+      {
+        "id": "2027-02-15-repertoire",
+        "category": "repertoire",
+        "song_id": "age_of_consent",
+        "minutes": 15,
+        "instructions": "Learn or refine short phrases; record and review."
+      }
+    ],
+    "focus": "Major/minor triads; slides and hammer-ons; backbeat click.",
+    "assessment": null,
+    "low_intensity": false
+  },
+  {
+    "id": "2027-02-16",
+    "date": "2027-02-16",
+    "block_id": "B06",
+    "day_in_block": 2,
+    "technique": "pick",
+    "stage": "acquire",
+    "minutes": 60,
+    "tasks": [
+      {
+        "id": "2027-02-16-warmup",
+        "category": "warmup",
+        "exercise_id": "A3",
+        "minutes": 5
+      },
+      {
+        "id": "2027-02-16-fretboard",
+        "category": "fretboard",
+        "exercise_id": "D6",
+        "minutes": 10
+      },
+      {
+        "id": "2027-02-16-technique",
+        "category": "technique",
+        "exercise_id": "C5",
+        "minutes": 10
+      },
+      {
+        "id": "2027-02-16-rhythm",
+        "category": "rhythm",
+        "exercise_id": "R6",
+        "minutes": 10
+      },
+      {
+        "id": "2027-02-16-ear",
+        "category": "ear",
+        "exercise_id": "F6",
+        "minutes": 10
+      },
+      {
+        "id": "2027-02-16-repertoire",
+        "category": "repertoire",
+        "song_id": "age_of_consent",
+        "minutes": 15,
+        "instructions": "Learn or refine short phrases; record and review."
+      }
+    ],
+    "focus": "Major/minor triads; slides and hammer-ons; backbeat click.",
+    "assessment": null,
+    "low_intensity": false
+  },
+  {
+    "id": "2027-02-17",
+    "date": "2027-02-17",
+    "block_id": "B06",
+    "day_in_block": 3,
+    "technique": "slap",
+    "stage": "acquire",
+    "minutes": 60,
+    "tasks": [
+      {
+        "id": "2027-02-17-warmup",
+        "category": "warmup",
+        "exercise_id": "A3",
+        "minutes": 5
+      },
+      {
+        "id": "2027-02-17-fretboard",
+        "category": "fretboard",
+        "exercise_id": "D6",
+        "minutes": 10
+      },
+      {
+        "id": "2027-02-17-technique",
+        "category": "technique",
+        "exercise_id": "C5",
+        "minutes": 10
+      },
+      {
+        "id": "2027-02-17-rhythm",
+        "category": "rhythm",
+        "exercise_id": "R6",
+        "minutes": 10
+      },
+      {
+        "id": "2027-02-17-ear",
+        "category": "ear",
+        "exercise_id": "F6",
+        "minutes": 10
+      },
+      {
+        "id": "2027-02-17-repertoire",
+        "category": "repertoire",
+        "song_id": "age_of_consent",
+        "minutes": 15,
+        "instructions": "Learn or refine short phrases; record and review."
+      }
+    ],
+    "focus": "Major/minor triads; slides and hammer-ons; backbeat click.",
+    "assessment": null,
+    "low_intensity": false
+  },
+  {
+    "id": "2027-02-18",
+    "date": "2027-02-18",
+    "block_id": "B06",
+    "day_in_block": 4,
+    "technique": "fingerstyle",
+    "stage": "repeat",
+    "minutes": 60,
+    "tasks": [
+      {
+        "id": "2027-02-18-warmup",
+        "category": "warmup",
+        "exercise_id": "A3",
+        "minutes": 5
+      },
+      {
+        "id": "2027-02-18-fretboard",
+        "category": "fretboard",
+        "exercise_id": "D6",
+        "minutes": 10
+      },
+      {
+        "id": "2027-02-18-technique",
+        "category": "technique",
+        "exercise_id": "C5",
+        "minutes": 10
+      },
+      {
+        "id": "2027-02-18-rhythm",
+        "category": "rhythm",
+        "exercise_id": "R6",
+        "minutes": 10
+      },
+      {
+        "id": "2027-02-18-ear",
+        "category": "ear",
+        "exercise_id": "F6",
+        "minutes": 10
+      },
+      {
+        "id": "2027-02-18-repertoire",
+        "category": "repertoire",
+        "song_id": "age_of_consent",
+        "minutes": 15,
+        "instructions": "Learn or refine short phrases; record and review."
+      }
+    ],
+    "focus": "Major/minor triads; slides and hammer-ons; backbeat click.",
+    "assessment": null,
+    "low_intensity": false
+  },
+  {
+    "id": "2027-02-19",
+    "date": "2027-02-19",
+    "block_id": "B06",
+    "day_in_block": 5,
+    "technique": "pick",
+    "stage": "repeat",
+    "minutes": 60,
+    "tasks": [
+      {
+        "id": "2027-02-19-warmup",
+        "category": "warmup",
+        "exercise_id": "A3",
+        "minutes": 5
+      },
+      {
+        "id": "2027-02-19-fretboard",
+        "category": "fretboard",
+        "exercise_id": "D6",
+        "minutes": 10
+      },
+      {
+        "id": "2027-02-19-technique",
+        "category": "technique",
+        "exercise_id": "C5",
+        "minutes": 10
+      },
+      {
+        "id": "2027-02-19-rhythm",
+        "category": "rhythm",
+        "exercise_id": "R6",
+        "minutes": 10
+      },
+      {
+        "id": "2027-02-19-ear",
+        "category": "ear",
+        "exercise_id": "F6",
+        "minutes": 10
+      },
+      {
+        "id": "2027-02-19-repertoire",
+        "category": "repertoire",
+        "song_id": "age_of_consent",
+        "minutes": 15,
+        "instructions": "Learn or refine short phrases; record and review."
+      }
+    ],
+    "focus": "Major/minor triads; slides and hammer-ons; backbeat click.",
+    "assessment": null,
+    "low_intensity": false
+  },
+  {
+    "id": "2027-02-20",
+    "date": "2027-02-20",
+    "block_id": "B06",
+    "day_in_block": 6,
+    "technique": "mixed",
+    "stage": "repeat",
+    "minutes": 60,
+    "tasks": [
+      {
+        "id": "2027-02-20-warmup",
+        "category": "warmup",
+        "exercise_id": "A3",
+        "minutes": 5
+      },
+      {
+        "id": "2027-02-20-fretboard",
+        "category": "fretboard",
+        "exercise_id": "D6",
+        "minutes": 10
+      },
+      {
+        "id": "2027-02-20-technique",
+        "category": "technique",
+        "exercise_id": "C5",
+        "minutes": 10
+      },
+      {
+        "id": "2027-02-20-rhythm",
+        "category": "rhythm",
+        "exercise_id": "R6",
+        "minutes": 10
+      },
+      {
+        "id": "2027-02-20-ear",
+        "category": "ear",
+        "exercise_id": "F6",
+        "minutes": 10
+      },
+      {
+        "id": "2027-02-20-repertoire",
+        "category": "repertoire",
+        "song_id": "age_of_consent",
+        "minutes": 15,
+        "instructions": "Learn or refine short phrases; record and review."
+      }
+    ],
+    "focus": "Major/minor triads; slides and hammer-ons; backbeat click.",
+    "assessment": null,
+    "low_intensity": false
+  },
+  {
+    "id": "2027-02-21",
+    "date": "2027-02-21",
+    "block_id": "B06",
+    "day_in_block": 7,
+    "technique": "light mixed",
+    "stage": "retention",
+    "minutes": 60,
+    "tasks": [
+      {
+        "id": "2027-02-21-warmup",
+        "category": "warmup",
+        "exercise_id": "A3",
+        "minutes": 5
+      },
+      {
+        "id": "2027-02-21-fretboard",
+        "category": "fretboard",
+        "exercise_id": "D6",
+        "minutes": 10
+      },
+      {
+        "id": "2027-02-21-technique",
+        "category": "technique",
+        "exercise_id": "C5",
+        "minutes": 10
+      },
+      {
+        "id": "2027-02-21-rhythm",
+        "category": "rhythm",
+        "exercise_id": "R6",
+        "minutes": 10
+      },
+      {
+        "id": "2027-02-21-ear",
+        "category": "ear",
+        "exercise_id": "F6",
+        "minutes": 10
+      },
+      {
+        "id": "2027-02-21-repertoire",
+        "category": "repertoire",
+        "song_id": "age_of_consent",
+        "minutes": 15,
+        "instructions": "Test from memory first; record results and note the most difficult transition."
+      }
+    ],
+    "focus": "Major/minor triads; slides and hammer-ons; backbeat click.",
+    "assessment": null,
+    "low_intensity": true
+  },
+  {
+    "id": "2027-02-22",
+    "date": "2027-02-22",
+    "block_id": "B06",
+    "day_in_block": 8,
+    "technique": "fingerstyle",
+    "stage": "progress",
+    "minutes": 60,
+    "tasks": [
+      {
+        "id": "2027-02-22-warmup",
+        "category": "warmup",
+        "exercise_id": "A3",
+        "minutes": 5
+      },
+      {
+        "id": "2027-02-22-fretboard",
+        "category": "fretboard",
+        "exercise_id": "D6",
+        "minutes": 10
+      },
+      {
+        "id": "2027-02-22-technique",
+        "category": "technique",
+        "exercise_id": "C5",
+        "minutes": 10
+      },
+      {
+        "id": "2027-02-22-rhythm",
+        "category": "rhythm",
+        "exercise_id": "R6",
+        "minutes": 10
+      },
+      {
+        "id": "2027-02-22-ear",
+        "category": "ear",
+        "exercise_id": "F6",
+        "minutes": 10
+      },
+      {
+        "id": "2027-02-22-repertoire",
+        "category": "repertoire",
+        "song_id": "age_of_consent",
+        "minutes": 15,
+        "instructions": "Connect phrases; play without stopping; revisit prior songs if time remains."
+      }
+    ],
+    "focus": "Three lines over Am F C G: roots, chord tones, high melody.",
+    "assessment": null,
+    "low_intensity": false
+  },
+  {
+    "id": "2027-02-23",
+    "date": "2027-02-23",
+    "block_id": "B06",
+    "day_in_block": 9,
+    "technique": "pick",
+    "stage": "progress",
+    "minutes": 60,
+    "tasks": [
+      {
+        "id": "2027-02-23-warmup",
+        "category": "warmup",
+        "exercise_id": "A3",
+        "minutes": 5
+      },
+      {
+        "id": "2027-02-23-fretboard",
+        "category": "fretboard",
+        "exercise_id": "D6",
+        "minutes": 10
+      },
+      {
+        "id": "2027-02-23-technique",
+        "category": "technique",
+        "exercise_id": "C5",
+        "minutes": 10
+      },
+      {
+        "id": "2027-02-23-rhythm",
+        "category": "rhythm",
+        "exercise_id": "R6",
+        "minutes": 10
+      },
+      {
+        "id": "2027-02-23-ear",
+        "category": "ear",
+        "exercise_id": "F6",
+        "minutes": 10
+      },
+      {
+        "id": "2027-02-23-repertoire",
+        "category": "repertoire",
+        "song_id": "age_of_consent",
+        "minutes": 15,
+        "instructions": "Connect phrases; play without stopping; revisit prior songs if time remains."
+      }
+    ],
+    "focus": "Three lines over Am F C G: roots, chord tones, high melody.",
+    "assessment": null,
+    "low_intensity": false
+  },
+  {
+    "id": "2027-02-24",
+    "date": "2027-02-24",
+    "block_id": "B06",
+    "day_in_block": 10,
+    "technique": "slap",
+    "stage": "progress",
+    "minutes": 60,
+    "tasks": [
+      {
+        "id": "2027-02-24-warmup",
+        "category": "warmup",
+        "exercise_id": "A3",
+        "minutes": 5
+      },
+      {
+        "id": "2027-02-24-fretboard",
+        "category": "fretboard",
+        "exercise_id": "D6",
+        "minutes": 10
+      },
+      {
+        "id": "2027-02-24-technique",
+        "category": "technique",
+        "exercise_id": "C5",
+        "minutes": 10
+      },
+      {
+        "id": "2027-02-24-rhythm",
+        "category": "rhythm",
+        "exercise_id": "R6",
+        "minutes": 10
+      },
+      {
+        "id": "2027-02-24-ear",
+        "category": "ear",
+        "exercise_id": "F6",
+        "minutes": 10
+      },
+      {
+        "id": "2027-02-24-repertoire",
+        "category": "repertoire",
+        "song_id": "age_of_consent",
+        "minutes": 15,
+        "instructions": "Connect phrases; play without stopping; revisit prior songs if time remains."
+      }
+    ],
+    "focus": "Three lines over Am F C G: roots, chord tones, high melody.",
+    "assessment": null,
+    "low_intensity": false
+  },
+  {
+    "id": "2027-02-25",
+    "date": "2027-02-25",
+    "block_id": "B06",
+    "day_in_block": 11,
+    "technique": "fingerstyle",
+    "stage": "integrate",
+    "minutes": 60,
+    "tasks": [
+      {
+        "id": "2027-02-25-warmup",
+        "category": "warmup",
+        "exercise_id": "A3",
+        "minutes": 5
+      },
+      {
+        "id": "2027-02-25-fretboard",
+        "category": "fretboard",
+        "exercise_id": "D6",
+        "minutes": 10
+      },
+      {
+        "id": "2027-02-25-technique",
+        "category": "technique",
+        "exercise_id": "C5",
+        "minutes": 10
+      },
+      {
+        "id": "2027-02-25-rhythm",
+        "category": "rhythm",
+        "exercise_id": "R6",
+        "minutes": 10
+      },
+      {
+        "id": "2027-02-25-ear",
+        "category": "ear",
+        "exercise_id": "F6",
+        "minutes": 10
+      },
+      {
+        "id": "2027-02-25-repertoire",
+        "category": "repertoire",
+        "song_id": "age_of_consent",
+        "minutes": 15,
+        "instructions": "Connect phrases; play without stopping; revisit prior songs if time remains."
+      }
+    ],
+    "focus": "Three lines over Am F C G: roots, chord tones, high melody.",
+    "assessment": null,
+    "low_intensity": false
+  },
+  {
+    "id": "2027-02-26",
+    "date": "2027-02-26",
+    "block_id": "B06",
+    "day_in_block": 12,
+    "technique": "pick",
+    "stage": "integrate",
+    "minutes": 60,
+    "tasks": [
+      {
+        "id": "2027-02-26-warmup",
+        "category": "warmup",
+        "exercise_id": "A3",
+        "minutes": 5
+      },
+      {
+        "id": "2027-02-26-fretboard",
+        "category": "fretboard",
+        "exercise_id": "D6",
+        "minutes": 10
+      },
+      {
+        "id": "2027-02-26-technique",
+        "category": "technique",
+        "exercise_id": "C5",
+        "minutes": 10
+      },
+      {
+        "id": "2027-02-26-rhythm",
+        "category": "rhythm",
+        "exercise_id": "R6",
+        "minutes": 10
+      },
+      {
+        "id": "2027-02-26-ear",
+        "category": "ear",
+        "exercise_id": "F6",
+        "minutes": 10
+      },
+      {
+        "id": "2027-02-26-repertoire",
+        "category": "repertoire",
+        "song_id": "age_of_consent",
+        "minutes": 15,
+        "instructions": "Connect phrases; play without stopping; revisit prior songs if time remains."
+      }
+    ],
+    "focus": "Three lines over Am F C G: roots, chord tones, high melody.",
+    "assessment": null,
+    "low_intensity": false
+  },
+  {
+    "id": "2027-02-27",
+    "date": "2027-02-27",
+    "block_id": "B06",
+    "day_in_block": 13,
+    "technique": "mixed",
+    "stage": "integrate",
+    "minutes": 60,
+    "tasks": [
+      {
+        "id": "2027-02-27-warmup",
+        "category": "warmup",
+        "exercise_id": "A3",
+        "minutes": 5
+      },
+      {
+        "id": "2027-02-27-fretboard",
+        "category": "fretboard",
+        "exercise_id": "D6",
+        "minutes": 10
+      },
+      {
+        "id": "2027-02-27-technique",
+        "category": "technique",
+        "exercise_id": "C5",
+        "minutes": 10
+      },
+      {
+        "id": "2027-02-27-rhythm",
+        "category": "rhythm",
+        "exercise_id": "R6",
+        "minutes": 10
+      },
+      {
+        "id": "2027-02-27-ear",
+        "category": "ear",
+        "exercise_id": "F6",
+        "minutes": 10
+      },
+      {
+        "id": "2027-02-27-repertoire",
+        "category": "repertoire",
+        "song_id": "age_of_consent",
+        "minutes": 15,
+        "instructions": "Connect phrases; play without stopping; revisit prior songs if time remains."
+      }
+    ],
+    "focus": "Three lines over Am F C G: roots, chord tones, high melody.",
+    "assessment": null,
+    "low_intensity": false
+  },
+  {
+    "id": "2027-02-28",
+    "date": "2027-02-28",
+    "block_id": "B06",
+    "day_in_block": 14,
+    "technique": "light mixed",
+    "stage": "assessment",
+    "minutes": 60,
+    "tasks": [
+      {
+        "id": "2027-02-28-warmup",
+        "category": "warmup",
+        "exercise_id": "A3",
+        "minutes": 5
+      },
+      {
+        "id": "2027-02-28-fretboard",
+        "category": "fretboard",
+        "exercise_id": "D6",
+        "minutes": 10
+      },
+      {
+        "id": "2027-02-28-technique",
+        "category": "technique",
+        "exercise_id": "C5",
+        "minutes": 10
+      },
+      {
+        "id": "2027-02-28-rhythm",
+        "category": "rhythm",
+        "exercise_id": "R6",
+        "minutes": 10
+      },
+      {
+        "id": "2027-02-28-ear",
+        "category": "ear",
+        "exercise_id": "F6",
+        "minutes": 10
+      },
+      {
+        "id": "2027-02-28-repertoire",
+        "category": "repertoire",
+        "song_id": "age_of_consent",
+        "minutes": 15,
+        "instructions": "Test from memory first; record results and note the most difficult transition."
+      }
+    ],
+    "focus": "Three lines over Am F C G: roots, chord tones, high melody.",
+    "assessment": "Locate assigned triad tones; compose short melodic line.",
+    "low_intensity": true
+  },
+  {
+    "id": "2027-03-01",
+    "date": "2027-03-01",
+    "block_id": "B07",
+    "day_in_block": 1,
+    "technique": "fingerstyle",
+    "stage": "acquire",
+    "minutes": 60,
+    "tasks": [
+      {
+        "id": "2027-03-01-warmup",
+        "category": "warmup",
+        "exercise_id": "A4",
+        "minutes": 5
+      },
+      {
+        "id": "2027-03-01-fretboard",
+        "category": "fretboard",
+        "exercise_id": "D7",
+        "minutes": 10
+      },
+      {
+        "id": "2027-03-01-technique",
+        "category": "technique",
+        "exercise_id": "C6",
+        "minutes": 10
+      },
+      {
+        "id": "2027-03-01-rhythm",
+        "category": "rhythm",
+        "exercise_id": "R7",
+        "minutes": 10
+      },
+      {
+        "id": "2027-03-01-ear",
+        "category": "ear",
+        "exercise_id": "F7",
+        "minutes": 10
+      },
+      {
+        "id": "2027-03-01-repertoire",
+        "category": "repertoire",
+        "song_id": "damaged_goods",
+        "minutes": 15,
+        "instructions": "Learn or refine short phrases; record and review."
+      }
+    ],
+    "focus": "Ghost notes as eighths; sounded rhythm before dead notes.",
+    "assessment": null,
+    "low_intensity": false
+  },
+  {
+    "id": "2027-03-02",
+    "date": "2027-03-02",
+    "block_id": "B07",
+    "day_in_block": 2,
+    "technique": "pick",
+    "stage": "acquire",
+    "minutes": 60,
+    "tasks": [
+      {
+        "id": "2027-03-02-warmup",
+        "category": "warmup",
+        "exercise_id": "A4",
+        "minutes": 5
+      },
+      {
+        "id": "2027-03-02-fretboard",
+        "category": "fretboard",
+        "exercise_id": "D7",
+        "minutes": 10
+      },
+      {
+        "id": "2027-03-02-technique",
+        "category": "technique",
+        "exercise_id": "C6",
+        "minutes": 10
+      },
+      {
+        "id": "2027-03-02-rhythm",
+        "category": "rhythm",
+        "exercise_id": "R7",
+        "minutes": 10
+      },
+      {
+        "id": "2027-03-02-ear",
+        "category": "ear",
+        "exercise_id": "F7",
+        "minutes": 10
+      },
+      {
+        "id": "2027-03-02-repertoire",
+        "category": "repertoire",
+        "song_id": "damaged_goods",
+        "minutes": 15,
+        "instructions": "Learn or refine short phrases; record and review."
+      }
+    ],
+    "focus": "Ghost notes as eighths; sounded rhythm before dead notes.",
+    "assessment": null,
+    "low_intensity": false
+  },
+  {
+    "id": "2027-03-03",
+    "date": "2027-03-03",
+    "block_id": "B07",
+    "day_in_block": 3,
+    "technique": "slap",
+    "stage": "acquire",
+    "minutes": 60,
+    "tasks": [
+      {
+        "id": "2027-03-03-warmup",
+        "category": "warmup",
+        "exercise_id": "A4",
+        "minutes": 5
+      },
+      {
+        "id": "2027-03-03-fretboard",
+        "category": "fretboard",
+        "exercise_id": "D7",
+        "minutes": 10
+      },
+      {
+        "id": "2027-03-03-technique",
+        "category": "technique",
+        "exercise_id": "C6",
+        "minutes": 10
+      },
+      {
+        "id": "2027-03-03-rhythm",
+        "category": "rhythm",
+        "exercise_id": "R7",
+        "minutes": 10
+      },
+      {
+        "id": "2027-03-03-ear",
+        "category": "ear",
+        "exercise_id": "F7",
+        "minutes": 10
+      },
+      {
+        "id": "2027-03-03-repertoire",
+        "category": "repertoire",
+        "song_id": "damaged_goods",
+        "minutes": 15,
+        "instructions": "Learn or refine short phrases; record and review."
+      }
+    ],
+    "focus": "Ghost notes as eighths; sounded rhythm before dead notes.",
+    "assessment": null,
+    "low_intensity": false
+  },
+  {
+    "id": "2027-03-04",
+    "date": "2027-03-04",
+    "block_id": "B07",
+    "day_in_block": 4,
+    "technique": "fingerstyle",
+    "stage": "repeat",
+    "minutes": 60,
+    "tasks": [
+      {
+        "id": "2027-03-04-warmup",
+        "category": "warmup",
+        "exercise_id": "A4",
+        "minutes": 5
+      },
+      {
+        "id": "2027-03-04-fretboard",
+        "category": "fretboard",
+        "exercise_id": "D7",
+        "minutes": 10
+      },
+      {
+        "id": "2027-03-04-technique",
+        "category": "technique",
+        "exercise_id": "C6",
+        "minutes": 10
+      },
+      {
+        "id": "2027-03-04-rhythm",
+        "category": "rhythm",
+        "exercise_id": "R7",
+        "minutes": 10
+      },
+      {
+        "id": "2027-03-04-ear",
+        "category": "ear",
+        "exercise_id": "F7",
+        "minutes": 10
+      },
+      {
+        "id": "2027-03-04-repertoire",
+        "category": "repertoire",
+        "song_id": "damaged_goods",
+        "minutes": 15,
+        "instructions": "Learn or refine short phrases; record and review."
+      }
+    ],
+    "focus": "Ghost notes as eighths; sounded rhythm before dead notes.",
+    "assessment": null,
+    "low_intensity": false
+  },
+  {
+    "id": "2027-03-05",
+    "date": "2027-03-05",
+    "block_id": "B07",
+    "day_in_block": 5,
+    "technique": "pick",
+    "stage": "repeat",
+    "minutes": 60,
+    "tasks": [
+      {
+        "id": "2027-03-05-warmup",
+        "category": "warmup",
+        "exercise_id": "A4",
+        "minutes": 5
+      },
+      {
+        "id": "2027-03-05-fretboard",
+        "category": "fretboard",
+        "exercise_id": "D7",
+        "minutes": 10
+      },
+      {
+        "id": "2027-03-05-technique",
+        "category": "technique",
+        "exercise_id": "C6",
+        "minutes": 10
+      },
+      {
+        "id": "2027-03-05-rhythm",
+        "category": "rhythm",
+        "exercise_id": "R7",
+        "minutes": 10
+      },
+      {
+        "id": "2027-03-05-ear",
+        "category": "ear",
+        "exercise_id": "F7",
+        "minutes": 10
+      },
+      {
+        "id": "2027-03-05-repertoire",
+        "category": "repertoire",
+        "song_id": "damaged_goods",
+        "minutes": 15,
+        "instructions": "Learn or refine short phrases; record and review."
+      }
+    ],
+    "focus": "Ghost notes as eighths; sounded rhythm before dead notes.",
+    "assessment": null,
+    "low_intensity": false
+  },
+  {
+    "id": "2027-03-06",
+    "date": "2027-03-06",
+    "block_id": "B07",
+    "day_in_block": 6,
+    "technique": "mixed",
+    "stage": "repeat",
+    "minutes": 60,
+    "tasks": [
+      {
+        "id": "2027-03-06-warmup",
+        "category": "warmup",
+        "exercise_id": "A4",
+        "minutes": 5
+      },
+      {
+        "id": "2027-03-06-fretboard",
+        "category": "fretboard",
+        "exercise_id": "D7",
+        "minutes": 10
+      },
+      {
+        "id": "2027-03-06-technique",
+        "category": "technique",
+        "exercise_id": "C6",
+        "minutes": 10
+      },
+      {
+        "id": "2027-03-06-rhythm",
+        "category": "rhythm",
+        "exercise_id": "R7",
+        "minutes": 10
+      },
+      {
+        "id": "2027-03-06-ear",
+        "category": "ear",
+        "exercise_id": "F7",
+        "minutes": 10
+      },
+      {
+        "id": "2027-03-06-repertoire",
+        "category": "repertoire",
+        "song_id": "damaged_goods",
+        "minutes": 15,
+        "instructions": "Learn or refine short phrases; record and review."
+      }
+    ],
+    "focus": "Ghost notes as eighths; sounded rhythm before dead notes.",
+    "assessment": null,
+    "low_intensity": false
+  },
+  {
+    "id": "2027-03-07",
+    "date": "2027-03-07",
+    "block_id": "B07",
+    "day_in_block": 7,
+    "technique": "light mixed",
+    "stage": "retention",
+    "minutes": 60,
+    "tasks": [
+      {
+        "id": "2027-03-07-warmup",
+        "category": "warmup",
+        "exercise_id": "A4",
+        "minutes": 5
+      },
+      {
+        "id": "2027-03-07-fretboard",
+        "category": "fretboard",
+        "exercise_id": "D7",
+        "minutes": 10
+      },
+      {
+        "id": "2027-03-07-technique",
+        "category": "technique",
+        "exercise_id": "C6",
+        "minutes": 10
+      },
+      {
+        "id": "2027-03-07-rhythm",
+        "category": "rhythm",
+        "exercise_id": "R7",
+        "minutes": 10
+      },
+      {
+        "id": "2027-03-07-ear",
+        "category": "ear",
+        "exercise_id": "F7",
+        "minutes": 10
+      },
+      {
+        "id": "2027-03-07-repertoire",
+        "category": "repertoire",
+        "song_id": "damaged_goods",
+        "minutes": 15,
+        "instructions": "Test from memory first; record results and note the most difficult transition."
+      }
+    ],
+    "focus": "Ghost notes as eighths; sounded rhythm before dead notes.",
+    "assessment": null,
+    "low_intensity": true
+  },
+  {
+    "id": "2027-03-08",
+    "date": "2027-03-08",
+    "block_id": "B07",
+    "day_in_block": 8,
+    "technique": "fingerstyle",
+    "stage": "progress",
+    "minutes": 60,
+    "tasks": [
+      {
+        "id": "2027-03-08-warmup",
+        "category": "warmup",
+        "exercise_id": "A4",
+        "minutes": 5
+      },
+      {
+        "id": "2027-03-08-fretboard",
+        "category": "fretboard",
+        "exercise_id": "D7",
+        "minutes": 10
+      },
+      {
+        "id": "2027-03-08-technique",
+        "category": "technique",
+        "exercise_id": "C6",
+        "minutes": 10
+      },
+      {
+        "id": "2027-03-08-rhythm",
+        "category": "rhythm",
+        "exercise_id": "R7",
+        "minutes": 10
+      },
+      {
+        "id": "2027-03-08-ear",
+        "category": "ear",
+        "exercise_id": "F7",
+        "minutes": 10
+      },
+      {
+        "id": "2027-03-08-repertoire",
+        "category": "repertoire",
+        "song_id": "damaged_goods",
+        "minutes": 15,
+        "instructions": "Connect phrases; play without stopping; revisit prior songs if time remains."
+      }
+    ],
+    "focus": "Try sixteenths at new baseline; alternate slap and fingerstyle/pick.",
+    "assessment": null,
+    "low_intensity": false
+  },
+  {
+    "id": "2027-03-09",
+    "date": "2027-03-09",
+    "block_id": "B07",
+    "day_in_block": 9,
+    "technique": "pick",
+    "stage": "progress",
+    "minutes": 60,
+    "tasks": [
+      {
+        "id": "2027-03-09-warmup",
+        "category": "warmup",
+        "exercise_id": "A4",
+        "minutes": 5
+      },
+      {
+        "id": "2027-03-09-fretboard",
+        "category": "fretboard",
+        "exercise_id": "D7",
+        "minutes": 10
+      },
+      {
+        "id": "2027-03-09-technique",
+        "category": "technique",
+        "exercise_id": "C6",
+        "minutes": 10
+      },
+      {
+        "id": "2027-03-09-rhythm",
+        "category": "rhythm",
+        "exercise_id": "R7",
+        "minutes": 10
+      },
+      {
+        "id": "2027-03-09-ear",
+        "category": "ear",
+        "exercise_id": "F7",
+        "minutes": 10
+      },
+      {
+        "id": "2027-03-09-repertoire",
+        "category": "repertoire",
+        "song_id": "damaged_goods",
+        "minutes": 15,
+        "instructions": "Connect phrases; play without stopping; revisit prior songs if time remains."
+      }
+    ],
+    "focus": "Try sixteenths at new baseline; alternate slap and fingerstyle/pick.",
+    "assessment": null,
+    "low_intensity": false
+  },
+  {
+    "id": "2027-03-10",
+    "date": "2027-03-10",
+    "block_id": "B07",
+    "day_in_block": 10,
+    "technique": "slap",
+    "stage": "progress",
+    "minutes": 60,
+    "tasks": [
+      {
+        "id": "2027-03-10-warmup",
+        "category": "warmup",
+        "exercise_id": "A4",
+        "minutes": 5
+      },
+      {
+        "id": "2027-03-10-fretboard",
+        "category": "fretboard",
+        "exercise_id": "D7",
+        "minutes": 10
+      },
+      {
+        "id": "2027-03-10-technique",
+        "category": "technique",
+        "exercise_id": "C6",
+        "minutes": 10
+      },
+      {
+        "id": "2027-03-10-rhythm",
+        "category": "rhythm",
+        "exercise_id": "R7",
+        "minutes": 10
+      },
+      {
+        "id": "2027-03-10-ear",
+        "category": "ear",
+        "exercise_id": "F7",
+        "minutes": 10
+      },
+      {
+        "id": "2027-03-10-repertoire",
+        "category": "repertoire",
+        "song_id": "damaged_goods",
+        "minutes": 15,
+        "instructions": "Connect phrases; play without stopping; revisit prior songs if time remains."
+      }
+    ],
+    "focus": "Try sixteenths at new baseline; alternate slap and fingerstyle/pick.",
+    "assessment": null,
+    "low_intensity": false
+  },
+  {
+    "id": "2027-03-11",
+    "date": "2027-03-11",
+    "block_id": "B07",
+    "day_in_block": 11,
+    "technique": "fingerstyle",
+    "stage": "integrate",
+    "minutes": 60,
+    "tasks": [
+      {
+        "id": "2027-03-11-warmup",
+        "category": "warmup",
+        "exercise_id": "A4",
+        "minutes": 5
+      },
+      {
+        "id": "2027-03-11-fretboard",
+        "category": "fretboard",
+        "exercise_id": "D7",
+        "minutes": 10
+      },
+      {
+        "id": "2027-03-11-technique",
+        "category": "technique",
+        "exercise_id": "C6",
+        "minutes": 10
+      },
+      {
+        "id": "2027-03-11-rhythm",
+        "category": "rhythm",
+        "exercise_id": "R7",
+        "minutes": 10
+      },
+      {
+        "id": "2027-03-11-ear",
+        "category": "ear",
+        "exercise_id": "F7",
+        "minutes": 10
+      },
+      {
+        "id": "2027-03-11-repertoire",
+        "category": "repertoire",
+        "song_id": "damaged_goods",
+        "minutes": 15,
+        "instructions": "Connect phrases; play without stopping; revisit prior songs if time remains."
+      }
+    ],
+    "focus": "Try sixteenths at new baseline; alternate slap and fingerstyle/pick.",
+    "assessment": null,
+    "low_intensity": false
+  },
+  {
+    "id": "2027-03-12",
+    "date": "2027-03-12",
+    "block_id": "B07",
+    "day_in_block": 12,
+    "technique": "pick",
+    "stage": "integrate",
+    "minutes": 60,
+    "tasks": [
+      {
+        "id": "2027-03-12-warmup",
+        "category": "warmup",
+        "exercise_id": "A4",
+        "minutes": 5
+      },
+      {
+        "id": "2027-03-12-fretboard",
+        "category": "fretboard",
+        "exercise_id": "D7",
+        "minutes": 10
+      },
+      {
+        "id": "2027-03-12-technique",
+        "category": "technique",
+        "exercise_id": "C6",
+        "minutes": 10
+      },
+      {
+        "id": "2027-03-12-rhythm",
+        "category": "rhythm",
+        "exercise_id": "R7",
+        "minutes": 10
+      },
+      {
+        "id": "2027-03-12-ear",
+        "category": "ear",
+        "exercise_id": "F7",
+        "minutes": 10
+      },
+      {
+        "id": "2027-03-12-repertoire",
+        "category": "repertoire",
+        "song_id": "damaged_goods",
+        "minutes": 15,
+        "instructions": "Connect phrases; play without stopping; revisit prior songs if time remains."
+      }
+    ],
+    "focus": "Try sixteenths at new baseline; alternate slap and fingerstyle/pick.",
+    "assessment": null,
+    "low_intensity": false
+  },
+  {
+    "id": "2027-03-13",
+    "date": "2027-03-13",
+    "block_id": "B07",
+    "day_in_block": 13,
+    "technique": "mixed",
+    "stage": "integrate",
+    "minutes": 60,
+    "tasks": [
+      {
+        "id": "2027-03-13-warmup",
+        "category": "warmup",
+        "exercise_id": "A4",
+        "minutes": 5
+      },
+      {
+        "id": "2027-03-13-fretboard",
+        "category": "fretboard",
+        "exercise_id": "D7",
+        "minutes": 10
+      },
+      {
+        "id": "2027-03-13-technique",
+        "category": "technique",
+        "exercise_id": "C6",
+        "minutes": 10
+      },
+      {
+        "id": "2027-03-13-rhythm",
+        "category": "rhythm",
+        "exercise_id": "R7",
+        "minutes": 10
+      },
+      {
+        "id": "2027-03-13-ear",
+        "category": "ear",
+        "exercise_id": "F7",
+        "minutes": 10
+      },
+      {
+        "id": "2027-03-13-repertoire",
+        "category": "repertoire",
+        "song_id": "damaged_goods",
+        "minutes": 15,
+        "instructions": "Connect phrases; play without stopping; revisit prior songs if time remains."
+      }
+    ],
+    "focus": "Try sixteenths at new baseline; alternate slap and fingerstyle/pick.",
+    "assessment": null,
+    "low_intensity": false
+  },
+  {
+    "id": "2027-03-14",
+    "date": "2027-03-14",
+    "block_id": "B07",
+    "day_in_block": 14,
+    "technique": "light mixed",
+    "stage": "assessment",
+    "minutes": 60,
+    "tasks": [
+      {
+        "id": "2027-03-14-warmup",
+        "category": "warmup",
+        "exercise_id": "A4",
+        "minutes": 5
+      },
+      {
+        "id": "2027-03-14-fretboard",
+        "category": "fretboard",
+        "exercise_id": "D7",
+        "minutes": 10
+      },
+      {
+        "id": "2027-03-14-technique",
+        "category": "technique",
+        "exercise_id": "C6",
+        "minutes": 10
+      },
+      {
+        "id": "2027-03-14-rhythm",
+        "category": "rhythm",
+        "exercise_id": "R7",
+        "minutes": 10
+      },
+      {
+        "id": "2027-03-14-ear",
+        "category": "ear",
+        "exercise_id": "F7",
+        "minutes": 10
+      },
+      {
+        "id": "2027-03-14-repertoire",
+        "category": "repertoire",
+        "song_id": "damaged_goods",
+        "minutes": 15,
+        "instructions": "Test from memory first; record results and note the most difficult transition."
+      }
+    ],
+    "focus": "Try sixteenths at new baseline; alternate slap and fingerstyle/pick.",
+    "assessment": "Balanced thumb/pop/ghost notes with clean muting.",
+    "low_intensity": true
+  },
+  {
+    "id": "2027-03-15",
+    "date": "2027-03-15",
+    "block_id": "B08",
+    "day_in_block": 1,
+    "technique": "fingerstyle",
+    "stage": "acquire",
+    "minutes": 60,
+    "tasks": [
+      {
+        "id": "2027-03-15-warmup",
+        "category": "warmup",
+        "exercise_id": "A4",
+        "minutes": 5
+      },
+      {
+        "id": "2027-03-15-fretboard",
+        "category": "fretboard",
+        "exercise_id": "D8",
+        "minutes": 5
+      },
+      {
+        "id": "2027-03-15-technique",
+        "category": "technique",
+        "exercise_id": "C7",
+        "minutes": 10
+      },
+      {
+        "id": "2027-03-15-rhythm",
+        "category": "rhythm",
+        "exercise_id": "R8",
+        "minutes": 10
+      },
+      {
+        "id": "2027-03-15-ear",
+        "category": "ear",
+        "exercise_id": "F8",
+        "minutes": 15
+      },
+      {
+        "id": "2027-03-15-repertoire",
+        "category": "repertoire",
+        "song_id": "obstacle_1",
+        "minutes": 15,
+        "instructions": "Learn or refine short phrases; record and review."
+      }
+    ],
+    "focus": "Transcribe short phrases; half-time click.",
+    "assessment": null,
+    "low_intensity": false
+  },
+  {
+    "id": "2027-03-16",
+    "date": "2027-03-16",
+    "block_id": "B08",
+    "day_in_block": 2,
+    "technique": "pick",
+    "stage": "acquire",
+    "minutes": 60,
+    "tasks": [
+      {
+        "id": "2027-03-16-warmup",
+        "category": "warmup",
+        "exercise_id": "A4",
+        "minutes": 5
+      },
+      {
+        "id": "2027-03-16-fretboard",
+        "category": "fretboard",
+        "exercise_id": "D8",
+        "minutes": 5
+      },
+      {
+        "id": "2027-03-16-technique",
+        "category": "technique",
+        "exercise_id": "C7",
+        "minutes": 10
+      },
+      {
+        "id": "2027-03-16-rhythm",
+        "category": "rhythm",
+        "exercise_id": "R8",
+        "minutes": 10
+      },
+      {
+        "id": "2027-03-16-ear",
+        "category": "ear",
+        "exercise_id": "F8",
+        "minutes": 15
+      },
+      {
+        "id": "2027-03-16-repertoire",
+        "category": "repertoire",
+        "song_id": "obstacle_1",
+        "minutes": 15,
+        "instructions": "Learn or refine short phrases; record and review."
+      }
+    ],
+    "focus": "Transcribe short phrases; half-time click.",
+    "assessment": null,
+    "low_intensity": false
+  },
+  {
+    "id": "2027-03-17",
+    "date": "2027-03-17",
+    "block_id": "B08",
+    "day_in_block": 3,
+    "technique": "slap",
+    "stage": "acquire",
+    "minutes": 60,
+    "tasks": [
+      {
+        "id": "2027-03-17-warmup",
+        "category": "warmup",
+        "exercise_id": "A4",
+        "minutes": 5
+      },
+      {
+        "id": "2027-03-17-fretboard",
+        "category": "fretboard",
+        "exercise_id": "D8",
+        "minutes": 5
+      },
+      {
+        "id": "2027-03-17-technique",
+        "category": "technique",
+        "exercise_id": "C7",
+        "minutes": 10
+      },
+      {
+        "id": "2027-03-17-rhythm",
+        "category": "rhythm",
+        "exercise_id": "R8",
+        "minutes": 10
+      },
+      {
+        "id": "2027-03-17-ear",
+        "category": "ear",
+        "exercise_id": "F8",
+        "minutes": 15
+      },
+      {
+        "id": "2027-03-17-repertoire",
+        "category": "repertoire",
+        "song_id": "obstacle_1",
+        "minutes": 15,
+        "instructions": "Learn or refine short phrases; record and review."
+      }
+    ],
+    "focus": "Transcribe short phrases; half-time click.",
+    "assessment": null,
+    "low_intensity": false
+  },
+  {
+    "id": "2027-03-18",
+    "date": "2027-03-18",
+    "block_id": "B08",
+    "day_in_block": 4,
+    "technique": "fingerstyle",
+    "stage": "repeat",
+    "minutes": 60,
+    "tasks": [
+      {
+        "id": "2027-03-18-warmup",
+        "category": "warmup",
+        "exercise_id": "A4",
+        "minutes": 5
+      },
+      {
+        "id": "2027-03-18-fretboard",
+        "category": "fretboard",
+        "exercise_id": "D8",
+        "minutes": 5
+      },
+      {
+        "id": "2027-03-18-technique",
+        "category": "technique",
+        "exercise_id": "C7",
+        "minutes": 10
+      },
+      {
+        "id": "2027-03-18-rhythm",
+        "category": "rhythm",
+        "exercise_id": "R8",
+        "minutes": 10
+      },
+      {
+        "id": "2027-03-18-ear",
+        "category": "ear",
+        "exercise_id": "F8",
+        "minutes": 15
+      },
+      {
+        "id": "2027-03-18-repertoire",
+        "category": "repertoire",
+        "song_id": "obstacle_1",
+        "minutes": 15,
+        "instructions": "Learn or refine short phrases; record and review."
+      }
+    ],
+    "focus": "Transcribe short phrases; half-time click.",
+    "assessment": null,
+    "low_intensity": false
+  },
+  {
+    "id": "2027-03-19",
+    "date": "2027-03-19",
+    "block_id": "B08",
+    "day_in_block": 5,
+    "technique": "pick",
+    "stage": "repeat",
+    "minutes": 60,
+    "tasks": [
+      {
+        "id": "2027-03-19-warmup",
+        "category": "warmup",
+        "exercise_id": "A4",
+        "minutes": 5
+      },
+      {
+        "id": "2027-03-19-fretboard",
+        "category": "fretboard",
+        "exercise_id": "D8",
+        "minutes": 5
+      },
+      {
+        "id": "2027-03-19-technique",
+        "category": "technique",
+        "exercise_id": "C7",
+        "minutes": 10
+      },
+      {
+        "id": "2027-03-19-rhythm",
+        "category": "rhythm",
+        "exercise_id": "R8",
+        "minutes": 10
+      },
+      {
+        "id": "2027-03-19-ear",
+        "category": "ear",
+        "exercise_id": "F8",
+        "minutes": 15
+      },
+      {
+        "id": "2027-03-19-repertoire",
+        "category": "repertoire",
+        "song_id": "obstacle_1",
+        "minutes": 15,
+        "instructions": "Learn or refine short phrases; record and review."
+      }
+    ],
+    "focus": "Transcribe short phrases; half-time click.",
+    "assessment": null,
+    "low_intensity": false
+  },
+  {
+    "id": "2027-03-20",
+    "date": "2027-03-20",
+    "block_id": "B08",
+    "day_in_block": 6,
+    "technique": "mixed",
+    "stage": "repeat",
+    "minutes": 60,
+    "tasks": [
+      {
+        "id": "2027-03-20-warmup",
+        "category": "warmup",
+        "exercise_id": "A4",
+        "minutes": 5
+      },
+      {
+        "id": "2027-03-20-fretboard",
+        "category": "fretboard",
+        "exercise_id": "D8",
+        "minutes": 5
+      },
+      {
+        "id": "2027-03-20-technique",
+        "category": "technique",
+        "exercise_id": "C7",
+        "minutes": 10
+      },
+      {
+        "id": "2027-03-20-rhythm",
+        "category": "rhythm",
+        "exercise_id": "R8",
+        "minutes": 10
+      },
+      {
+        "id": "2027-03-20-ear",
+        "category": "ear",
+        "exercise_id": "F8",
+        "minutes": 15
+      },
+      {
+        "id": "2027-03-20-repertoire",
+        "category": "repertoire",
+        "song_id": "obstacle_1",
+        "minutes": 15,
+        "instructions": "Learn or refine short phrases; record and review."
+      }
+    ],
+    "focus": "Transcribe short phrases; half-time click.",
+    "assessment": null,
+    "low_intensity": false
+  },
+  {
+    "id": "2027-03-21",
+    "date": "2027-03-21",
+    "block_id": "B08",
+    "day_in_block": 7,
+    "technique": "light mixed",
+    "stage": "retention",
+    "minutes": 60,
+    "tasks": [
+      {
+        "id": "2027-03-21-warmup",
+        "category": "warmup",
+        "exercise_id": "A4",
+        "minutes": 5
+      },
+      {
+        "id": "2027-03-21-fretboard",
+        "category": "fretboard",
+        "exercise_id": "D8",
+        "minutes": 5
+      },
+      {
+        "id": "2027-03-21-technique",
+        "category": "technique",
+        "exercise_id": "C7",
+        "minutes": 10
+      },
+      {
+        "id": "2027-03-21-rhythm",
+        "category": "rhythm",
+        "exercise_id": "R8",
+        "minutes": 10
+      },
+      {
+        "id": "2027-03-21-ear",
+        "category": "ear",
+        "exercise_id": "F8",
+        "minutes": 15
+      },
+      {
+        "id": "2027-03-21-repertoire",
+        "category": "repertoire",
+        "song_id": "obstacle_1",
+        "minutes": 15,
+        "instructions": "Test from memory first; record results and note the most difficult transition."
+      }
+    ],
+    "focus": "Transcribe short phrases; half-time click.",
+    "assessment": null,
+    "low_intensity": true
+  },
+  {
+    "id": "2027-03-22",
+    "date": "2027-03-22",
+    "block_id": "B08",
+    "day_in_block": 8,
+    "technique": "fingerstyle",
+    "stage": "progress",
+    "minutes": 60,
+    "tasks": [
+      {
+        "id": "2027-03-22-warmup",
+        "category": "warmup",
+        "exercise_id": "A4",
+        "minutes": 5
+      },
+      {
+        "id": "2027-03-22-fretboard",
+        "category": "fretboard",
+        "exercise_id": "D8",
+        "minutes": 5
+      },
+      {
+        "id": "2027-03-22-technique",
+        "category": "technique",
+        "exercise_id": "C7",
+        "minutes": 10
+      },
+      {
+        "id": "2027-03-22-rhythm",
+        "category": "rhythm",
+        "exercise_id": "R8",
+        "minutes": 10
+      },
+      {
+        "id": "2027-03-22-ear",
+        "category": "ear",
+        "exercise_id": "F8",
+        "minutes": 15
+      },
+      {
+        "id": "2027-03-22-repertoire",
+        "category": "repertoire",
+        "song_id": "obstacle_1",
+        "minutes": 15,
+        "instructions": "Connect phrases; play without stopping; revisit prior songs if time remains."
+      }
+    ],
+    "focus": "Four-bar transcription; try one click per bar if ready.",
+    "assessment": null,
+    "low_intensity": false
+  },
+  {
+    "id": "2027-03-23",
+    "date": "2027-03-23",
+    "block_id": "B08",
+    "day_in_block": 9,
+    "technique": "pick",
+    "stage": "progress",
+    "minutes": 60,
+    "tasks": [
+      {
+        "id": "2027-03-23-warmup",
+        "category": "warmup",
+        "exercise_id": "A4",
+        "minutes": 5
+      },
+      {
+        "id": "2027-03-23-fretboard",
+        "category": "fretboard",
+        "exercise_id": "D8",
+        "minutes": 5
+      },
+      {
+        "id": "2027-03-23-technique",
+        "category": "technique",
+        "exercise_id": "C7",
+        "minutes": 10
+      },
+      {
+        "id": "2027-03-23-rhythm",
+        "category": "rhythm",
+        "exercise_id": "R8",
+        "minutes": 10
+      },
+      {
+        "id": "2027-03-23-ear",
+        "category": "ear",
+        "exercise_id": "F8",
+        "minutes": 15
+      },
+      {
+        "id": "2027-03-23-repertoire",
+        "category": "repertoire",
+        "song_id": "obstacle_1",
+        "minutes": 15,
+        "instructions": "Connect phrases; play without stopping; revisit prior songs if time remains."
+      }
+    ],
+    "focus": "Four-bar transcription; try one click per bar if ready.",
+    "assessment": null,
+    "low_intensity": false
+  },
+  {
+    "id": "2027-03-24",
+    "date": "2027-03-24",
+    "block_id": "B08",
+    "day_in_block": 10,
+    "technique": "slap",
+    "stage": "progress",
+    "minutes": 60,
+    "tasks": [
+      {
+        "id": "2027-03-24-warmup",
+        "category": "warmup",
+        "exercise_id": "A4",
+        "minutes": 5
+      },
+      {
+        "id": "2027-03-24-fretboard",
+        "category": "fretboard",
+        "exercise_id": "D8",
+        "minutes": 5
+      },
+      {
+        "id": "2027-03-24-technique",
+        "category": "technique",
+        "exercise_id": "C7",
+        "minutes": 10
+      },
+      {
+        "id": "2027-03-24-rhythm",
+        "category": "rhythm",
+        "exercise_id": "R8",
+        "minutes": 10
+      },
+      {
+        "id": "2027-03-24-ear",
+        "category": "ear",
+        "exercise_id": "F8",
+        "minutes": 15
+      },
+      {
+        "id": "2027-03-24-repertoire",
+        "category": "repertoire",
+        "song_id": "obstacle_1",
+        "minutes": 15,
+        "instructions": "Connect phrases; play without stopping; revisit prior songs if time remains."
+      }
+    ],
+    "focus": "Four-bar transcription; try one click per bar if ready.",
+    "assessment": null,
+    "low_intensity": false
+  },
+  {
+    "id": "2027-03-25",
+    "date": "2027-03-25",
+    "block_id": "B08",
+    "day_in_block": 11,
+    "technique": "fingerstyle",
+    "stage": "integrate",
+    "minutes": 60,
+    "tasks": [
+      {
+        "id": "2027-03-25-warmup",
+        "category": "warmup",
+        "exercise_id": "A4",
+        "minutes": 5
+      },
+      {
+        "id": "2027-03-25-fretboard",
+        "category": "fretboard",
+        "exercise_id": "D8",
+        "minutes": 5
+      },
+      {
+        "id": "2027-03-25-technique",
+        "category": "technique",
+        "exercise_id": "C7",
+        "minutes": 10
+      },
+      {
+        "id": "2027-03-25-rhythm",
+        "category": "rhythm",
+        "exercise_id": "R8",
+        "minutes": 10
+      },
+      {
+        "id": "2027-03-25-ear",
+        "category": "ear",
+        "exercise_id": "F8",
+        "minutes": 15
+      },
+      {
+        "id": "2027-03-25-repertoire",
+        "category": "repertoire",
+        "song_id": "obstacle_1",
+        "minutes": 15,
+        "instructions": "Connect phrases; play without stopping; revisit prior songs if time remains."
+      }
+    ],
+    "focus": "Four-bar transcription; try one click per bar if ready.",
+    "assessment": null,
+    "low_intensity": false
+  },
+  {
+    "id": "2027-03-26",
+    "date": "2027-03-26",
+    "block_id": "B08",
+    "day_in_block": 12,
+    "technique": "pick",
+    "stage": "integrate",
+    "minutes": 60,
+    "tasks": [
+      {
+        "id": "2027-03-26-warmup",
+        "category": "warmup",
+        "exercise_id": "A4",
+        "minutes": 5
+      },
+      {
+        "id": "2027-03-26-fretboard",
+        "category": "fretboard",
+        "exercise_id": "D8",
+        "minutes": 5
+      },
+      {
+        "id": "2027-03-26-technique",
+        "category": "technique",
+        "exercise_id": "C7",
+        "minutes": 10
+      },
+      {
+        "id": "2027-03-26-rhythm",
+        "category": "rhythm",
+        "exercise_id": "R8",
+        "minutes": 10
+      },
+      {
+        "id": "2027-03-26-ear",
+        "category": "ear",
+        "exercise_id": "F8",
+        "minutes": 15
+      },
+      {
+        "id": "2027-03-26-repertoire",
+        "category": "repertoire",
+        "song_id": "obstacle_1",
+        "minutes": 15,
+        "instructions": "Connect phrases; play without stopping; revisit prior songs if time remains."
+      }
+    ],
+    "focus": "Four-bar transcription; try one click per bar if ready.",
+    "assessment": null,
+    "low_intensity": false
+  },
+  {
+    "id": "2027-03-27",
+    "date": "2027-03-27",
+    "block_id": "B08",
+    "day_in_block": 13,
+    "technique": "mixed",
+    "stage": "integrate",
+    "minutes": 60,
+    "tasks": [
+      {
+        "id": "2027-03-27-warmup",
+        "category": "warmup",
+        "exercise_id": "A4",
+        "minutes": 5
+      },
+      {
+        "id": "2027-03-27-fretboard",
+        "category": "fretboard",
+        "exercise_id": "D8",
+        "minutes": 5
+      },
+      {
+        "id": "2027-03-27-technique",
+        "category": "technique",
+        "exercise_id": "C7",
+        "minutes": 10
+      },
+      {
+        "id": "2027-03-27-rhythm",
+        "category": "rhythm",
+        "exercise_id": "R8",
+        "minutes": 10
+      },
+      {
+        "id": "2027-03-27-ear",
+        "category": "ear",
+        "exercise_id": "F8",
+        "minutes": 15
+      },
+      {
+        "id": "2027-03-27-repertoire",
+        "category": "repertoire",
+        "song_id": "obstacle_1",
+        "minutes": 15,
+        "instructions": "Connect phrases; play without stopping; revisit prior songs if time remains."
+      }
+    ],
+    "focus": "Four-bar transcription; try one click per bar if ready.",
+    "assessment": null,
+    "low_intensity": false
+  },
+  {
+    "id": "2027-03-28",
+    "date": "2027-03-28",
+    "block_id": "B08",
+    "day_in_block": 14,
+    "technique": "light mixed",
+    "stage": "assessment",
+    "minutes": 60,
+    "tasks": [
+      {
+        "id": "2027-03-28-warmup",
+        "category": "warmup",
+        "exercise_id": "A4",
+        "minutes": 5
+      },
+      {
+        "id": "2027-03-28-fretboard",
+        "category": "fretboard",
+        "exercise_id": "D8",
+        "minutes": 5
+      },
+      {
+        "id": "2027-03-28-technique",
+        "category": "technique",
+        "exercise_id": "C7",
+        "minutes": 10
+      },
+      {
+        "id": "2027-03-28-rhythm",
+        "category": "rhythm",
+        "exercise_id": "R8",
+        "minutes": 10
+      },
+      {
+        "id": "2027-03-28-ear",
+        "category": "ear",
+        "exercise_id": "F8",
+        "minutes": 15
+      },
+      {
+        "id": "2027-03-28-repertoire",
+        "category": "repertoire",
+        "song_id": "obstacle_1",
+        "minutes": 15,
+        "instructions": "Test from memory first; record results and note the most difficult transition."
+      }
+    ],
+    "focus": "Four-bar transcription; try one click per bar if ready.",
+    "assessment": "Four bars accurate; half-time click; independent complete section.",
+    "low_intensity": true
+  },
+  {
+    "id": "2027-03-29",
+    "date": "2027-03-29",
+    "block_id": "B09",
+    "day_in_block": 1,
+    "technique": "fingerstyle",
+    "stage": "acquire",
+    "minutes": 60,
+    "tasks": [
+      {
+        "id": "2027-03-29-warmup",
+        "category": "warmup",
+        "exercise_id": "A5",
+        "minutes": 5
+      },
+      {
+        "id": "2027-03-29-fretboard",
+        "category": "fretboard",
+        "exercise_id": "D7",
+        "minutes": 5
+      },
+      {
+        "id": "2027-03-29-technique",
+        "category": "technique",
+        "exercise_id": "D9",
+        "minutes": 10
+      },
+      {
+        "id": "2027-03-29-rhythm",
+        "category": "rhythm",
+        "exercise_id": "R9",
+        "minutes": 10
+      },
+      {
+        "id": "2027-03-29-ear",
+        "category": "ear",
+        "exercise_id": "F9",
+        "minutes": 10
+      },
+      {
+        "id": "2027-03-29-repertoire",
+        "category": "repertoire",
+        "song_id": "barbarism",
+        "minutes": 20,
+        "instructions": "Learn or refine short phrases; record and review."
+      }
+    ],
+    "focus": "Approach chord roots from below; learn one measure at a time.",
+    "assessment": null,
+    "low_intensity": false
+  },
+  {
+    "id": "2027-03-30",
+    "date": "2027-03-30",
+    "block_id": "B09",
+    "day_in_block": 2,
+    "technique": "pick",
+    "stage": "acquire",
+    "minutes": 60,
+    "tasks": [
+      {
+        "id": "2027-03-30-warmup",
+        "category": "warmup",
+        "exercise_id": "A5",
+        "minutes": 5
+      },
+      {
+        "id": "2027-03-30-fretboard",
+        "category": "fretboard",
+        "exercise_id": "D7",
+        "minutes": 5
+      },
+      {
+        "id": "2027-03-30-technique",
+        "category": "technique",
+        "exercise_id": "D9",
+        "minutes": 10
+      },
+      {
+        "id": "2027-03-30-rhythm",
+        "category": "rhythm",
+        "exercise_id": "R9",
+        "minutes": 10
+      },
+      {
+        "id": "2027-03-30-ear",
+        "category": "ear",
+        "exercise_id": "F9",
+        "minutes": 10
+      },
+      {
+        "id": "2027-03-30-repertoire",
+        "category": "repertoire",
+        "song_id": "barbarism",
+        "minutes": 20,
+        "instructions": "Learn or refine short phrases; record and review."
+      }
+    ],
+    "focus": "Approach chord roots from below; learn one measure at a time.",
+    "assessment": null,
+    "low_intensity": false
+  },
+  {
+    "id": "2027-03-31",
+    "date": "2027-03-31",
+    "block_id": "B09",
+    "day_in_block": 3,
+    "technique": "slap",
+    "stage": "acquire",
+    "minutes": 60,
+    "tasks": [
+      {
+        "id": "2027-03-31-warmup",
+        "category": "warmup",
+        "exercise_id": "A5",
+        "minutes": 5
+      },
+      {
+        "id": "2027-03-31-fretboard",
+        "category": "fretboard",
+        "exercise_id": "D7",
+        "minutes": 5
+      },
+      {
+        "id": "2027-03-31-technique",
+        "category": "technique",
+        "exercise_id": "D9",
+        "minutes": 10
+      },
+      {
+        "id": "2027-03-31-rhythm",
+        "category": "rhythm",
+        "exercise_id": "R9",
+        "minutes": 10
+      },
+      {
+        "id": "2027-03-31-ear",
+        "category": "ear",
+        "exercise_id": "F9",
+        "minutes": 10
+      },
+      {
+        "id": "2027-03-31-repertoire",
+        "category": "repertoire",
+        "song_id": "barbarism",
+        "minutes": 20,
+        "instructions": "Learn or refine short phrases; record and review."
+      }
+    ],
+    "focus": "Approach chord roots from below; learn one measure at a time.",
+    "assessment": null,
+    "low_intensity": false
+  },
+  {
+    "id": "2027-04-01",
+    "date": "2027-04-01",
+    "block_id": "B09",
+    "day_in_block": 4,
+    "technique": "fingerstyle",
+    "stage": "repeat",
+    "minutes": 60,
+    "tasks": [
+      {
+        "id": "2027-04-01-warmup",
+        "category": "warmup",
+        "exercise_id": "A5",
+        "minutes": 5
+      },
+      {
+        "id": "2027-04-01-fretboard",
+        "category": "fretboard",
+        "exercise_id": "D7",
+        "minutes": 5
+      },
+      {
+        "id": "2027-04-01-technique",
+        "category": "technique",
+        "exercise_id": "D9",
+        "minutes": 10
+      },
+      {
+        "id": "2027-04-01-rhythm",
+        "category": "rhythm",
+        "exercise_id": "R9",
+        "minutes": 10
+      },
+      {
+        "id": "2027-04-01-ear",
+        "category": "ear",
+        "exercise_id": "F9",
+        "minutes": 10
+      },
+      {
+        "id": "2027-04-01-repertoire",
+        "category": "repertoire",
+        "song_id": "barbarism",
+        "minutes": 20,
+        "instructions": "Learn or refine short phrases; record and review."
+      }
+    ],
+    "focus": "Approach chord roots from below; learn one measure at a time.",
+    "assessment": null,
+    "low_intensity": false
+  },
+  {
+    "id": "2027-04-02",
+    "date": "2027-04-02",
+    "block_id": "B09",
+    "day_in_block": 5,
+    "technique": "pick",
+    "stage": "repeat",
+    "minutes": 60,
+    "tasks": [
+      {
+        "id": "2027-04-02-warmup",
+        "category": "warmup",
+        "exercise_id": "A5",
+        "minutes": 5
+      },
+      {
+        "id": "2027-04-02-fretboard",
+        "category": "fretboard",
+        "exercise_id": "D7",
+        "minutes": 5
+      },
+      {
+        "id": "2027-04-02-technique",
+        "category": "technique",
+        "exercise_id": "D9",
+        "minutes": 10
+      },
+      {
+        "id": "2027-04-02-rhythm",
+        "category": "rhythm",
+        "exercise_id": "R9",
+        "minutes": 10
+      },
+      {
+        "id": "2027-04-02-ear",
+        "category": "ear",
+        "exercise_id": "F9",
+        "minutes": 10
+      },
+      {
+        "id": "2027-04-02-repertoire",
+        "category": "repertoire",
+        "song_id": "barbarism",
+        "minutes": 20,
+        "instructions": "Learn or refine short phrases; record and review."
+      }
+    ],
+    "focus": "Approach chord roots from below; learn one measure at a time.",
+    "assessment": null,
+    "low_intensity": false
+  },
+  {
+    "id": "2027-04-03",
+    "date": "2027-04-03",
+    "block_id": "B09",
+    "day_in_block": 6,
+    "technique": "mixed",
+    "stage": "repeat",
+    "minutes": 60,
+    "tasks": [
+      {
+        "id": "2027-04-03-warmup",
+        "category": "warmup",
+        "exercise_id": "A5",
+        "minutes": 5
+      },
+      {
+        "id": "2027-04-03-fretboard",
+        "category": "fretboard",
+        "exercise_id": "D7",
+        "minutes": 5
+      },
+      {
+        "id": "2027-04-03-technique",
+        "category": "technique",
+        "exercise_id": "D9",
+        "minutes": 10
+      },
+      {
+        "id": "2027-04-03-rhythm",
+        "category": "rhythm",
+        "exercise_id": "R9",
+        "minutes": 10
+      },
+      {
+        "id": "2027-04-03-ear",
+        "category": "ear",
+        "exercise_id": "F9",
+        "minutes": 10
+      },
+      {
+        "id": "2027-04-03-repertoire",
+        "category": "repertoire",
+        "song_id": "barbarism",
+        "minutes": 20,
+        "instructions": "Learn or refine short phrases; record and review."
+      }
+    ],
+    "focus": "Approach chord roots from below; learn one measure at a time.",
+    "assessment": null,
+    "low_intensity": false
+  },
+  {
+    "id": "2027-04-04",
+    "date": "2027-04-04",
+    "block_id": "B09",
+    "day_in_block": 7,
+    "technique": "light mixed",
+    "stage": "retention",
+    "minutes": 60,
+    "tasks": [
+      {
+        "id": "2027-04-04-warmup",
+        "category": "warmup",
+        "exercise_id": "A5",
+        "minutes": 5
+      },
+      {
+        "id": "2027-04-04-fretboard",
+        "category": "fretboard",
+        "exercise_id": "D7",
+        "minutes": 5
+      },
+      {
+        "id": "2027-04-04-technique",
+        "category": "technique",
+        "exercise_id": "D9",
+        "minutes": 10
+      },
+      {
+        "id": "2027-04-04-rhythm",
+        "category": "rhythm",
+        "exercise_id": "R9",
+        "minutes": 10
+      },
+      {
+        "id": "2027-04-04-ear",
+        "category": "ear",
+        "exercise_id": "F9",
+        "minutes": 10
+      },
+      {
+        "id": "2027-04-04-repertoire",
+        "category": "repertoire",
+        "song_id": "barbarism",
+        "minutes": 20,
+        "instructions": "Test from memory first; record results and note the most difficult transition."
+      }
+    ],
+    "focus": "Approach chord roots from below; learn one measure at a time.",
+    "assessment": null,
+    "low_intensity": true
+  },
+  {
+    "id": "2027-04-05",
+    "date": "2027-04-05",
+    "block_id": "B09",
+    "day_in_block": 8,
+    "technique": "fingerstyle",
+    "stage": "progress",
+    "minutes": 60,
+    "tasks": [
+      {
+        "id": "2027-04-05-warmup",
+        "category": "warmup",
+        "exercise_id": "A5",
+        "minutes": 5
+      },
+      {
+        "id": "2027-04-05-fretboard",
+        "category": "fretboard",
+        "exercise_id": "D7",
+        "minutes": 5
+      },
+      {
+        "id": "2027-04-05-technique",
+        "category": "technique",
+        "exercise_id": "D9",
+        "minutes": 10
+      },
+      {
+        "id": "2027-04-05-rhythm",
+        "category": "rhythm",
+        "exercise_id": "R9",
+        "minutes": 10
+      },
+      {
+        "id": "2027-04-05-ear",
+        "category": "ear",
+        "exercise_id": "F9",
+        "minutes": 10
+      },
+      {
+        "id": "2027-04-05-repertoire",
+        "category": "repertoire",
+        "song_id": "barbarism",
+        "minutes": 20,
+        "instructions": "Connect phrases; play without stopping; revisit prior songs if time remains."
+      }
+    ],
+    "focus": "Approach above/below; target thirds/fifths; connect phrase.",
+    "assessment": null,
+    "low_intensity": false
+  },
+  {
+    "id": "2027-04-06",
+    "date": "2027-04-06",
+    "block_id": "B09",
+    "day_in_block": 9,
+    "technique": "pick",
+    "stage": "progress",
+    "minutes": 60,
+    "tasks": [
+      {
+        "id": "2027-04-06-warmup",
+        "category": "warmup",
+        "exercise_id": "A5",
+        "minutes": 5
+      },
+      {
+        "id": "2027-04-06-fretboard",
+        "category": "fretboard",
+        "exercise_id": "D7",
+        "minutes": 5
+      },
+      {
+        "id": "2027-04-06-technique",
+        "category": "technique",
+        "exercise_id": "D9",
+        "minutes": 10
+      },
+      {
+        "id": "2027-04-06-rhythm",
+        "category": "rhythm",
+        "exercise_id": "R9",
+        "minutes": 10
+      },
+      {
+        "id": "2027-04-06-ear",
+        "category": "ear",
+        "exercise_id": "F9",
+        "minutes": 10
+      },
+      {
+        "id": "2027-04-06-repertoire",
+        "category": "repertoire",
+        "song_id": "barbarism",
+        "minutes": 20,
+        "instructions": "Connect phrases; play without stopping; revisit prior songs if time remains."
+      }
+    ],
+    "focus": "Approach above/below; target thirds/fifths; connect phrase.",
+    "assessment": null,
+    "low_intensity": false
+  },
+  {
+    "id": "2027-04-07",
+    "date": "2027-04-07",
+    "block_id": "B09",
+    "day_in_block": 10,
+    "technique": "slap",
+    "stage": "progress",
+    "minutes": 60,
+    "tasks": [
+      {
+        "id": "2027-04-07-warmup",
+        "category": "warmup",
+        "exercise_id": "A5",
+        "minutes": 5
+      },
+      {
+        "id": "2027-04-07-fretboard",
+        "category": "fretboard",
+        "exercise_id": "D7",
+        "minutes": 5
+      },
+      {
+        "id": "2027-04-07-technique",
+        "category": "technique",
+        "exercise_id": "D9",
+        "minutes": 10
+      },
+      {
+        "id": "2027-04-07-rhythm",
+        "category": "rhythm",
+        "exercise_id": "R9",
+        "minutes": 10
+      },
+      {
+        "id": "2027-04-07-ear",
+        "category": "ear",
+        "exercise_id": "F9",
+        "minutes": 10
+      },
+      {
+        "id": "2027-04-07-repertoire",
+        "category": "repertoire",
+        "song_id": "barbarism",
+        "minutes": 20,
+        "instructions": "Connect phrases; play without stopping; revisit prior songs if time remains."
+      }
+    ],
+    "focus": "Approach above/below; target thirds/fifths; connect phrase.",
+    "assessment": null,
+    "low_intensity": false
+  },
+  {
+    "id": "2027-04-08",
+    "date": "2027-04-08",
+    "block_id": "B09",
+    "day_in_block": 11,
+    "technique": "fingerstyle",
+    "stage": "integrate",
+    "minutes": 60,
+    "tasks": [
+      {
+        "id": "2027-04-08-warmup",
+        "category": "warmup",
+        "exercise_id": "A5",
+        "minutes": 5
+      },
+      {
+        "id": "2027-04-08-fretboard",
+        "category": "fretboard",
+        "exercise_id": "D7",
+        "minutes": 5
+      },
+      {
+        "id": "2027-04-08-technique",
+        "category": "technique",
+        "exercise_id": "D9",
+        "minutes": 10
+      },
+      {
+        "id": "2027-04-08-rhythm",
+        "category": "rhythm",
+        "exercise_id": "R9",
+        "minutes": 10
+      },
+      {
+        "id": "2027-04-08-ear",
+        "category": "ear",
+        "exercise_id": "F9",
+        "minutes": 10
+      },
+      {
+        "id": "2027-04-08-repertoire",
+        "category": "repertoire",
+        "song_id": "barbarism",
+        "minutes": 20,
+        "instructions": "Connect phrases; play without stopping; revisit prior songs if time remains."
+      }
+    ],
+    "focus": "Approach above/below; target thirds/fifths; connect phrase.",
+    "assessment": null,
+    "low_intensity": false
+  },
+  {
+    "id": "2027-04-09",
+    "date": "2027-04-09",
+    "block_id": "B09",
+    "day_in_block": 12,
+    "technique": "pick",
+    "stage": "integrate",
+    "minutes": 60,
+    "tasks": [
+      {
+        "id": "2027-04-09-warmup",
+        "category": "warmup",
+        "exercise_id": "A5",
+        "minutes": 5
+      },
+      {
+        "id": "2027-04-09-fretboard",
+        "category": "fretboard",
+        "exercise_id": "D7",
+        "minutes": 5
+      },
+      {
+        "id": "2027-04-09-technique",
+        "category": "technique",
+        "exercise_id": "D9",
+        "minutes": 10
+      },
+      {
+        "id": "2027-04-09-rhythm",
+        "category": "rhythm",
+        "exercise_id": "R9",
+        "minutes": 10
+      },
+      {
+        "id": "2027-04-09-ear",
+        "category": "ear",
+        "exercise_id": "F9",
+        "minutes": 10
+      },
+      {
+        "id": "2027-04-09-repertoire",
+        "category": "repertoire",
+        "song_id": "barbarism",
+        "minutes": 20,
+        "instructions": "Connect phrases; play without stopping; revisit prior songs if time remains."
+      }
+    ],
+    "focus": "Approach above/below; target thirds/fifths; connect phrase.",
+    "assessment": null,
+    "low_intensity": false
+  },
+  {
+    "id": "2027-04-10",
+    "date": "2027-04-10",
+    "block_id": "B09",
+    "day_in_block": 13,
+    "technique": "mixed",
+    "stage": "integrate",
+    "minutes": 60,
+    "tasks": [
+      {
+        "id": "2027-04-10-warmup",
+        "category": "warmup",
+        "exercise_id": "A5",
+        "minutes": 5
+      },
+      {
+        "id": "2027-04-10-fretboard",
+        "category": "fretboard",
+        "exercise_id": "D7",
+        "minutes": 5
+      },
+      {
+        "id": "2027-04-10-technique",
+        "category": "technique",
+        "exercise_id": "D9",
+        "minutes": 10
+      },
+      {
+        "id": "2027-04-10-rhythm",
+        "category": "rhythm",
+        "exercise_id": "R9",
+        "minutes": 10
+      },
+      {
+        "id": "2027-04-10-ear",
+        "category": "ear",
+        "exercise_id": "F9",
+        "minutes": 10
+      },
+      {
+        "id": "2027-04-10-repertoire",
+        "category": "repertoire",
+        "song_id": "barbarism",
+        "minutes": 20,
+        "instructions": "Connect phrases; play without stopping; revisit prior songs if time remains."
+      }
+    ],
+    "focus": "Approach above/below; target thirds/fifths; connect phrase.",
+    "assessment": null,
+    "low_intensity": false
+  },
+  {
+    "id": "2027-04-11",
+    "date": "2027-04-11",
+    "block_id": "B09",
+    "day_in_block": 14,
+    "technique": "light mixed",
+    "stage": "assessment",
+    "minutes": 60,
+    "tasks": [
+      {
+        "id": "2027-04-11-warmup",
+        "category": "warmup",
+        "exercise_id": "A5",
+        "minutes": 5
+      },
+      {
+        "id": "2027-04-11-fretboard",
+        "category": "fretboard",
+        "exercise_id": "D7",
+        "minutes": 5
+      },
+      {
+        "id": "2027-04-11-technique",
+        "category": "technique",
+        "exercise_id": "D9",
+        "minutes": 10
+      },
+      {
+        "id": "2027-04-11-rhythm",
+        "category": "rhythm",
+        "exercise_id": "R9",
+        "minutes": 10
+      },
+      {
+        "id": "2027-04-11-ear",
+        "category": "ear",
+        "exercise_id": "F9",
+        "minutes": 10
+      },
+      {
+        "id": "2027-04-11-repertoire",
+        "category": "repertoire",
+        "song_id": "barbarism",
+        "minutes": 20,
+        "instructions": "Test from memory first; record results and note the most difficult transition."
+      }
+    ],
+    "focus": "Approach above/below; target thirds/fifths; connect phrase.",
+    "assessment": "Identify chord progression and approach notes; principal phrase at clean tempo.",
+    "low_intensity": true
+  },
+  {
+    "id": "2027-04-12",
+    "date": "2027-04-12",
+    "block_id": "B10",
+    "day_in_block": 1,
+    "technique": "fingerstyle",
+    "stage": "acquire",
+    "minutes": 60,
+    "tasks": [
+      {
+        "id": "2027-04-12-warmup",
+        "category": "warmup",
+        "exercise_id": "A5",
+        "minutes": 5
+      },
+      {
+        "id": "2027-04-12-fretboard",
+        "category": "fretboard",
+        "exercise_id": "D8",
+        "minutes": 5
+      },
+      {
+        "id": "2027-04-12-technique",
+        "category": "technique",
+        "exercise_id": "D10",
+        "minutes": 10
+      },
+      {
+        "id": "2027-04-12-rhythm",
+        "category": "rhythm",
+        "exercise_id": "R10",
+        "minutes": 5
+      },
+      {
+        "id": "2027-04-12-ear",
+        "category": "ear",
+        "exercise_id": "F10",
+        "minutes": 10
+      },
+      {
+        "id": "2027-04-12-repertoire",
+        "category": "repertoire",
+        "song_id": "pda",
+        "minutes": 25,
+        "instructions": "Learn or refine short phrases; record and review."
+      }
+    ],
+    "focus": "Four improvisation passes; learn song sections; review weak drills.",
+    "assessment": null,
+    "low_intensity": false
+  },
+  {
+    "id": "2027-04-13",
+    "date": "2027-04-13",
+    "block_id": "B10",
+    "day_in_block": 2,
+    "technique": "pick",
+    "stage": "acquire",
+    "minutes": 60,
+    "tasks": [
+      {
+        "id": "2027-04-13-warmup",
+        "category": "warmup",
+        "exercise_id": "A5",
+        "minutes": 5
+      },
+      {
+        "id": "2027-04-13-fretboard",
+        "category": "fretboard",
+        "exercise_id": "D8",
+        "minutes": 5
+      },
+      {
+        "id": "2027-04-13-technique",
+        "category": "technique",
+        "exercise_id": "D10",
+        "minutes": 10
+      },
+      {
+        "id": "2027-04-13-rhythm",
+        "category": "rhythm",
+        "exercise_id": "R10",
+        "minutes": 5
+      },
+      {
+        "id": "2027-04-13-ear",
+        "category": "ear",
+        "exercise_id": "F10",
+        "minutes": 10
+      },
+      {
+        "id": "2027-04-13-repertoire",
+        "category": "repertoire",
+        "song_id": "pda",
+        "minutes": 25,
+        "instructions": "Learn or refine short phrases; record and review."
+      }
+    ],
+    "focus": "Four improvisation passes; learn song sections; review weak drills.",
+    "assessment": null,
+    "low_intensity": false
+  },
+  {
+    "id": "2027-04-14",
+    "date": "2027-04-14",
+    "block_id": "B10",
+    "day_in_block": 3,
+    "technique": "slap",
+    "stage": "acquire",
+    "minutes": 60,
+    "tasks": [
+      {
+        "id": "2027-04-14-warmup",
+        "category": "warmup",
+        "exercise_id": "A5",
+        "minutes": 5
+      },
+      {
+        "id": "2027-04-14-fretboard",
+        "category": "fretboard",
+        "exercise_id": "D8",
+        "minutes": 5
+      },
+      {
+        "id": "2027-04-14-technique",
+        "category": "technique",
+        "exercise_id": "D10",
+        "minutes": 10
+      },
+      {
+        "id": "2027-04-14-rhythm",
+        "category": "rhythm",
+        "exercise_id": "R10",
+        "minutes": 5
+      },
+      {
+        "id": "2027-04-14-ear",
+        "category": "ear",
+        "exercise_id": "F10",
+        "minutes": 10
+      },
+      {
+        "id": "2027-04-14-repertoire",
+        "category": "repertoire",
+        "song_id": "pda",
+        "minutes": 25,
+        "instructions": "Learn or refine short phrases; record and review."
+      }
+    ],
+    "focus": "Four improvisation passes; learn song sections; review weak drills.",
+    "assessment": null,
+    "low_intensity": false
+  },
+  {
+    "id": "2027-04-15",
+    "date": "2027-04-15",
+    "block_id": "B10",
+    "day_in_block": 4,
+    "technique": "fingerstyle",
+    "stage": "repeat",
+    "minutes": 60,
+    "tasks": [
+      {
+        "id": "2027-04-15-warmup",
+        "category": "warmup",
+        "exercise_id": "A5",
+        "minutes": 5
+      },
+      {
+        "id": "2027-04-15-fretboard",
+        "category": "fretboard",
+        "exercise_id": "D8",
+        "minutes": 5
+      },
+      {
+        "id": "2027-04-15-technique",
+        "category": "technique",
+        "exercise_id": "D10",
+        "minutes": 10
+      },
+      {
+        "id": "2027-04-15-rhythm",
+        "category": "rhythm",
+        "exercise_id": "R10",
+        "minutes": 5
+      },
+      {
+        "id": "2027-04-15-ear",
+        "category": "ear",
+        "exercise_id": "F10",
+        "minutes": 10
+      },
+      {
+        "id": "2027-04-15-repertoire",
+        "category": "repertoire",
+        "song_id": "pda",
+        "minutes": 25,
+        "instructions": "Learn or refine short phrases; record and review."
+      }
+    ],
+    "focus": "Four improvisation passes; learn song sections; review weak drills.",
+    "assessment": null,
+    "low_intensity": false
+  },
+  {
+    "id": "2027-04-16",
+    "date": "2027-04-16",
+    "block_id": "B10",
+    "day_in_block": 5,
+    "technique": "pick",
+    "stage": "repeat",
+    "minutes": 60,
+    "tasks": [
+      {
+        "id": "2027-04-16-warmup",
+        "category": "warmup",
+        "exercise_id": "A5",
+        "minutes": 5
+      },
+      {
+        "id": "2027-04-16-fretboard",
+        "category": "fretboard",
+        "exercise_id": "D8",
+        "minutes": 5
+      },
+      {
+        "id": "2027-04-16-technique",
+        "category": "technique",
+        "exercise_id": "D10",
+        "minutes": 10
+      },
+      {
+        "id": "2027-04-16-rhythm",
+        "category": "rhythm",
+        "exercise_id": "R10",
+        "minutes": 5
+      },
+      {
+        "id": "2027-04-16-ear",
+        "category": "ear",
+        "exercise_id": "F10",
+        "minutes": 10
+      },
+      {
+        "id": "2027-04-16-repertoire",
+        "category": "repertoire",
+        "song_id": "pda",
+        "minutes": 25,
+        "instructions": "Learn or refine short phrases; record and review."
+      }
+    ],
+    "focus": "Four improvisation passes; learn song sections; review weak drills.",
+    "assessment": null,
+    "low_intensity": false
+  },
+  {
+    "id": "2027-04-17",
+    "date": "2027-04-17",
+    "block_id": "B10",
+    "day_in_block": 6,
+    "technique": "mixed",
+    "stage": "repeat",
+    "minutes": 60,
+    "tasks": [
+      {
+        "id": "2027-04-17-warmup",
+        "category": "warmup",
+        "exercise_id": "A5",
+        "minutes": 5
+      },
+      {
+        "id": "2027-04-17-fretboard",
+        "category": "fretboard",
+        "exercise_id": "D8",
+        "minutes": 5
+      },
+      {
+        "id": "2027-04-17-technique",
+        "category": "technique",
+        "exercise_id": "D10",
+        "minutes": 10
+      },
+      {
+        "id": "2027-04-17-rhythm",
+        "category": "rhythm",
+        "exercise_id": "R10",
+        "minutes": 5
+      },
+      {
+        "id": "2027-04-17-ear",
+        "category": "ear",
+        "exercise_id": "F10",
+        "minutes": 10
+      },
+      {
+        "id": "2027-04-17-repertoire",
+        "category": "repertoire",
+        "song_id": "pda",
+        "minutes": 25,
+        "instructions": "Learn or refine short phrases; record and review."
+      }
+    ],
+    "focus": "Four improvisation passes; learn song sections; review weak drills.",
+    "assessment": null,
+    "low_intensity": false
+  },
+  {
+    "id": "2027-04-18",
+    "date": "2027-04-18",
+    "block_id": "B10",
+    "day_in_block": 7,
+    "technique": "light mixed",
+    "stage": "retention",
+    "minutes": 60,
+    "tasks": [
+      {
+        "id": "2027-04-18-warmup",
+        "category": "warmup",
+        "exercise_id": "A5",
+        "minutes": 5
+      },
+      {
+        "id": "2027-04-18-fretboard",
+        "category": "fretboard",
+        "exercise_id": "D8",
+        "minutes": 5
+      },
+      {
+        "id": "2027-04-18-technique",
+        "category": "technique",
+        "exercise_id": "D10",
+        "minutes": 10
+      },
+      {
+        "id": "2027-04-18-rhythm",
+        "category": "rhythm",
+        "exercise_id": "R10",
+        "minutes": 5
+      },
+      {
+        "id": "2027-04-18-ear",
+        "category": "ear",
+        "exercise_id": "F10",
+        "minutes": 10
+      },
+      {
+        "id": "2027-04-18-repertoire",
+        "category": "repertoire",
+        "song_id": "pda",
+        "minutes": 25,
+        "instructions": "Test from memory first; record results and note the most difficult transition."
+      }
+    ],
+    "focus": "Four improvisation passes; learn song sections; review weak drills.",
+    "assessment": null,
+    "low_intensity": true
+  },
+  {
+    "id": "2027-04-19",
+    "date": "2027-04-19",
+    "block_id": "B10",
+    "day_in_block": 8,
+    "technique": "fingerstyle",
+    "stage": "progress",
+    "minutes": 60,
+    "tasks": [
+      {
+        "id": "2027-04-19-warmup",
+        "category": "warmup",
+        "exercise_id": "A5",
+        "minutes": 5
+      },
+      {
+        "id": "2027-04-19-fretboard",
+        "category": "fretboard",
+        "exercise_id": "D8",
+        "minutes": 5
+      },
+      {
+        "id": "2027-04-19-technique",
+        "category": "technique",
+        "exercise_id": "D10",
+        "minutes": 10
+      },
+      {
+        "id": "2027-04-19-rhythm",
+        "category": "rhythm",
+        "exercise_id": "R10",
+        "minutes": 5
+      },
+      {
+        "id": "2027-04-19-ear",
+        "category": "ear",
+        "exercise_id": "F10",
+        "minutes": 10
+      },
+      {
+        "id": "2027-04-19-repertoire",
+        "category": "repertoire",
+        "song_id": "pda",
+        "minutes": 25,
+        "instructions": "Connect phrases; play without stopping; revisit prior songs if time remains."
+      }
+    ],
+    "focus": "Uninterrupted repertoire runs; recovery from errors.",
+    "assessment": null,
+    "low_intensity": false
+  },
+  {
+    "id": "2027-04-20",
+    "date": "2027-04-20",
+    "block_id": "B10",
+    "day_in_block": 9,
+    "technique": "pick",
+    "stage": "progress",
+    "minutes": 60,
+    "tasks": [
+      {
+        "id": "2027-04-20-warmup",
+        "category": "warmup",
+        "exercise_id": "A5",
+        "minutes": 5
+      },
+      {
+        "id": "2027-04-20-fretboard",
+        "category": "fretboard",
+        "exercise_id": "D8",
+        "minutes": 5
+      },
+      {
+        "id": "2027-04-20-technique",
+        "category": "technique",
+        "exercise_id": "D10",
+        "minutes": 10
+      },
+      {
+        "id": "2027-04-20-rhythm",
+        "category": "rhythm",
+        "exercise_id": "R10",
+        "minutes": 5
+      },
+      {
+        "id": "2027-04-20-ear",
+        "category": "ear",
+        "exercise_id": "F10",
+        "minutes": 10
+      },
+      {
+        "id": "2027-04-20-repertoire",
+        "category": "repertoire",
+        "song_id": "pda",
+        "minutes": 25,
+        "instructions": "Connect phrases; play without stopping; revisit prior songs if time remains."
+      }
+    ],
+    "focus": "Uninterrupted repertoire runs; recovery from errors.",
+    "assessment": null,
+    "low_intensity": false
+  },
+  {
+    "id": "2027-04-21",
+    "date": "2027-04-21",
+    "block_id": "B10",
+    "day_in_block": 10,
+    "technique": "slap",
+    "stage": "progress",
+    "minutes": 60,
+    "tasks": [
+      {
+        "id": "2027-04-21-warmup",
+        "category": "warmup",
+        "exercise_id": "A5",
+        "minutes": 5
+      },
+      {
+        "id": "2027-04-21-fretboard",
+        "category": "fretboard",
+        "exercise_id": "D8",
+        "minutes": 5
+      },
+      {
+        "id": "2027-04-21-technique",
+        "category": "technique",
+        "exercise_id": "D10",
+        "minutes": 10
+      },
+      {
+        "id": "2027-04-21-rhythm",
+        "category": "rhythm",
+        "exercise_id": "R10",
+        "minutes": 5
+      },
+      {
+        "id": "2027-04-21-ear",
+        "category": "ear",
+        "exercise_id": "F10",
+        "minutes": 10
+      },
+      {
+        "id": "2027-04-21-repertoire",
+        "category": "repertoire",
+        "song_id": "pda",
+        "minutes": 25,
+        "instructions": "Connect phrases; play without stopping; revisit prior songs if time remains."
+      }
+    ],
+    "focus": "Uninterrupted repertoire runs; recovery from errors.",
+    "assessment": null,
+    "low_intensity": false
+  },
+  {
+    "id": "2027-04-22",
+    "date": "2027-04-22",
+    "block_id": "B10",
+    "day_in_block": 11,
+    "technique": "fingerstyle",
+    "stage": "integrate",
+    "minutes": 60,
+    "tasks": [
+      {
+        "id": "2027-04-22-warmup",
+        "category": "warmup",
+        "exercise_id": "A5",
+        "minutes": 5
+      },
+      {
+        "id": "2027-04-22-fretboard",
+        "category": "fretboard",
+        "exercise_id": "D8",
+        "minutes": 5
+      },
+      {
+        "id": "2027-04-22-technique",
+        "category": "technique",
+        "exercise_id": "D10",
+        "minutes": 10
+      },
+      {
+        "id": "2027-04-22-rhythm",
+        "category": "rhythm",
+        "exercise_id": "R10",
+        "minutes": 5
+      },
+      {
+        "id": "2027-04-22-ear",
+        "category": "ear",
+        "exercise_id": "F10",
+        "minutes": 10
+      },
+      {
+        "id": "2027-04-22-repertoire",
+        "category": "repertoire",
+        "song_id": "pda",
+        "minutes": 25,
+        "instructions": "Connect phrases; play without stopping; revisit prior songs if time remains."
+      }
+    ],
+    "focus": "Uninterrupted repertoire runs; recovery from errors.",
+    "assessment": null,
+    "low_intensity": false
+  },
+  {
+    "id": "2027-04-23",
+    "date": "2027-04-23",
+    "block_id": "B10",
+    "day_in_block": 12,
+    "technique": "pick",
+    "stage": "integrate",
+    "minutes": 60,
+    "tasks": [
+      {
+        "id": "2027-04-23-warmup",
+        "category": "warmup",
+        "exercise_id": "A5",
+        "minutes": 5
+      },
+      {
+        "id": "2027-04-23-fretboard",
+        "category": "fretboard",
+        "exercise_id": "D8",
+        "minutes": 5
+      },
+      {
+        "id": "2027-04-23-technique",
+        "category": "technique",
+        "exercise_id": "D10",
+        "minutes": 10
+      },
+      {
+        "id": "2027-04-23-rhythm",
+        "category": "rhythm",
+        "exercise_id": "R10",
+        "minutes": 5
+      },
+      {
+        "id": "2027-04-23-ear",
+        "category": "ear",
+        "exercise_id": "F10",
+        "minutes": 10
+      },
+      {
+        "id": "2027-04-23-repertoire",
+        "category": "repertoire",
+        "song_id": "pda",
+        "minutes": 25,
+        "instructions": "Connect phrases; play without stopping; revisit prior songs if time remains."
+      }
+    ],
+    "focus": "Uninterrupted repertoire runs; recovery from errors.",
+    "assessment": null,
+    "low_intensity": false
+  },
+  {
+    "id": "2027-04-24",
+    "date": "2027-04-24",
+    "block_id": "B10",
+    "day_in_block": 13,
+    "technique": "mixed",
+    "stage": "integrate",
+    "minutes": 60,
+    "tasks": [
+      {
+        "id": "2027-04-24-warmup",
+        "category": "warmup",
+        "exercise_id": "A5",
+        "minutes": 5
+      },
+      {
+        "id": "2027-04-24-fretboard",
+        "category": "fretboard",
+        "exercise_id": "D8",
+        "minutes": 5
+      },
+      {
+        "id": "2027-04-24-technique",
+        "category": "technique",
+        "exercise_id": "D10",
+        "minutes": 10
+      },
+      {
+        "id": "2027-04-24-rhythm",
+        "category": "rhythm",
+        "exercise_id": "R10",
+        "minutes": 5
+      },
+      {
+        "id": "2027-04-24-ear",
+        "category": "ear",
+        "exercise_id": "F10",
+        "minutes": 10
+      },
+      {
+        "id": "2027-04-24-repertoire",
+        "category": "repertoire",
+        "song_id": "pda",
+        "minutes": 25,
+        "instructions": "Connect phrases; play without stopping; revisit prior songs if time remains."
+      }
+    ],
+    "focus": "Uninterrupted repertoire runs; recovery from errors.",
+    "assessment": null,
+    "low_intensity": false
+  },
+  {
+    "id": "2027-04-25",
+    "date": "2027-04-25",
+    "block_id": "B10",
+    "day_in_block": 14,
+    "technique": "light mixed",
+    "stage": "assessment",
+    "minutes": 60,
+    "tasks": [
+      {
+        "id": "2027-04-25-warmup",
+        "category": "warmup",
+        "exercise_id": "A5",
+        "minutes": 5
+      },
+      {
+        "id": "2027-04-25-fretboard",
+        "category": "fretboard",
+        "exercise_id": "D8",
+        "minutes": 5
+      },
+      {
+        "id": "2027-04-25-technique",
+        "category": "technique",
+        "exercise_id": "D10",
+        "minutes": 10
+      },
+      {
+        "id": "2027-04-25-rhythm",
+        "category": "rhythm",
+        "exercise_id": "R10",
+        "minutes": 5
+      },
+      {
+        "id": "2027-04-25-ear",
+        "category": "ear",
+        "exercise_id": "F10",
+        "minutes": 10
+      },
+      {
+        "id": "2027-04-25-repertoire",
+        "category": "repertoire",
+        "song_id": "pda",
+        "minutes": 25,
+        "instructions": "Test from memory first; record results and note the most difficult transition."
+      }
+    ],
+    "focus": "Uninterrupted repertoire runs; recovery from errors.",
+    "assessment": "20-minute uninterrupted set with natural recovery.",
+    "low_intensity": true
+  },
+  {
+    "id": "2027-04-26",
+    "date": "2027-04-26",
+    "block_id": "B11",
+    "day_in_block": 1,
+    "technique": "mixed",
+    "stage": "final_assessment",
+    "minutes": 60,
+    "focus": "Fretboard and fretting",
+    "tasks": [
+      {
+        "id": "2027-04-26-warmup",
+        "category": "warmup",
+        "minutes": 5,
+        "instructions": "A1"
+      },
+      {
+        "id": "2027-04-26-fretboard",
+        "category": "fretboard",
+        "minutes": 20,
+        "instructions": "Repeat 20-note baseline and all-string recall."
+      },
+      {
+        "id": "2027-04-26-technique",
+        "category": "technique",
+        "minutes": 15,
+        "instructions": "A1–A5 at comfortable tempo."
+      },
+      {
+        "id": "2027-04-26-ear",
+        "category": "ear",
+        "minutes": 10,
+        "instructions": "F3 interval review."
+      },
+      {
+        "id": "2027-04-26-repertoire",
+        "category": "repertoire",
+        "minutes": 10,
+        "instructions": "Play familiar song."
+      }
+    ],
+    "low_intensity": false
+  },
+  {
+    "id": "2027-04-27",
+    "date": "2027-04-27",
+    "block_id": "B11",
+    "day_in_block": 2,
+    "technique": "fingerstyle",
+    "stage": "final_assessment",
+    "minutes": 60,
+    "focus": "Fingerstyle",
+    "tasks": [
+      {
+        "id": "2027-04-27-warmup",
+        "category": "warmup",
+        "minutes": 5,
+        "instructions": "A1"
+      },
+      {
+        "id": "2027-04-27-technique",
+        "category": "technique",
+        "minutes": 25,
+        "instructions": "Repeat baseline eighths/sixteenths; endurance test; record."
+      },
+      {
+        "id": "2027-04-27-rhythm",
+        "category": "rhythm",
+        "minutes": 10,
+        "instructions": "R5 accents"
+      },
+      {
+        "id": "2027-04-27-ear",
+        "category": "ear",
+        "minutes": 10,
+        "instructions": "F8"
+      },
+      {
+        "id": "2027-04-27-repertoire",
+        "category": "repertoire",
+        "minutes": 10,
+        "instructions": "Fingerstyle song."
+      }
+    ],
+    "low_intensity": false
+  },
+  {
+    "id": "2027-04-28",
+    "date": "2027-04-28",
+    "block_id": "B11",
+    "day_in_block": 3,
+    "technique": "pick",
+    "stage": "final_assessment",
+    "minutes": 60,
+    "focus": "Pick",
+    "tasks": [
+      {
+        "id": "2027-04-28-warmup",
+        "category": "warmup",
+        "minutes": 5,
+        "instructions": "A1"
+      },
+      {
+        "id": "2027-04-28-technique",
+        "category": "technique",
+        "minutes": 25,
+        "instructions": "Repeat baseline pick tests; endurance; record."
+      },
+      {
+        "id": "2027-04-28-rhythm",
+        "category": "rhythm",
+        "minutes": 10,
+        "instructions": "R5"
+      },
+      {
+        "id": "2027-04-28-ear",
+        "category": "ear",
+        "minutes": 10,
+        "instructions": "F8"
+      },
+      {
+        "id": "2027-04-28-repertoire",
+        "category": "repertoire",
+        "minutes": 10,
+        "instructions": "Pick song."
+      }
+    ],
+    "low_intensity": false
+  },
+  {
+    "id": "2027-04-29",
+    "date": "2027-04-29",
+    "block_id": "B11",
+    "day_in_block": 4,
+    "technique": "slap",
+    "stage": "final_assessment",
+    "minutes": 60,
+    "focus": "Slap",
+    "tasks": [
+      {
+        "id": "2027-04-29-warmup",
+        "category": "warmup",
+        "minutes": 5,
+        "instructions": "A1"
+      },
+      {
+        "id": "2027-04-29-technique",
+        "category": "technique",
+        "minutes": 25,
+        "instructions": "Repeat thumb test; C2 and C6; record."
+      },
+      {
+        "id": "2027-04-29-rhythm",
+        "category": "rhythm",
+        "minutes": 10,
+        "instructions": "R7"
+      },
+      {
+        "id": "2027-04-29-ear",
+        "category": "ear",
+        "minutes": 10,
+        "instructions": "F3"
+      },
+      {
+        "id": "2027-04-29-repertoire",
+        "category": "repertoire",
+        "minutes": 10,
+        "instructions": "Adapt familiar riff; label adaptation."
+      }
+    ],
+    "low_intensity": false
+  },
+  {
+    "id": "2027-04-30",
+    "date": "2027-04-30",
+    "block_id": "B11",
+    "day_in_block": 5,
+    "technique": "mixed",
+    "stage": "final_assessment",
+    "minutes": 60,
+    "focus": "Rhythm",
+    "tasks": [
+      {
+        "id": "2027-04-30-warmup",
+        "category": "warmup",
+        "minutes": 5,
+        "instructions": "A1"
+      },
+      {
+        "id": "2027-04-30-rhythm",
+        "category": "rhythm",
+        "minutes": 25,
+        "instructions": "R1 R3 R5 R8 R10; record drift."
+      },
+      {
+        "id": "2027-04-30-fretboard",
+        "category": "fretboard",
+        "minutes": 10,
+        "instructions": "D8"
+      },
+      {
+        "id": "2027-04-30-ear",
+        "category": "ear",
+        "minutes": 10,
+        "instructions": "F7"
+      },
+      {
+        "id": "2027-04-30-repertoire",
+        "category": "repertoire",
+        "minutes": 10,
+        "instructions": "Perform groove."
+      }
+    ],
+    "low_intensity": false
+  },
+  {
+    "id": "2027-05-01",
+    "date": "2027-05-01",
+    "block_id": "B11",
+    "day_in_block": 6,
+    "technique": "light mixed",
+    "stage": "final_assessment",
+    "minutes": 60,
+    "focus": "Ear training",
+    "tasks": [
+      {
+        "id": "2027-05-01-warmup",
+        "category": "warmup",
+        "minutes": 5,
+        "instructions": "A1"
+      },
+      {
+        "id": "2027-05-01-ear",
+        "category": "ear",
+        "minutes": 30,
+        "instructions": "Repeat eight-note test with comparable unfamiliar phrase; transcribe four bars."
+      },
+      {
+        "id": "2027-05-01-fretboard",
+        "category": "fretboard",
+        "minutes": 10,
+        "instructions": "D7"
+      },
+      {
+        "id": "2027-05-01-repertoire",
+        "category": "repertoire",
+        "minutes": 15,
+        "instructions": "Verify transcription."
+      }
+    ],
+    "low_intensity": false
+  },
+  {
+    "id": "2027-05-02",
+    "date": "2027-05-02",
+    "block_id": "B11",
+    "day_in_block": 7,
+    "technique": "mixed",
+    "stage": "final_assessment",
+    "minutes": 60,
+    "focus": "Final performance",
+    "tasks": [
+      {
+        "id": "2027-05-02-warmup",
+        "category": "warmup",
+        "minutes": 5,
+        "instructions": "A1"
+      },
+      {
+        "id": "2027-05-02-fretboard",
+        "category": "fretboard",
+        "minutes": 5,
+        "instructions": "D8"
+      },
+      {
+        "id": "2027-05-02-technique",
+        "category": "technique",
+        "minutes": 10,
+        "instructions": "Weakest drills"
+      },
+      {
+        "id": "2027-05-02-performance",
+        "category": "performance",
+        "minutes": 30,
+        "instructions": "Record five selected songs or uninterrupted excerpts; include driving, melodic and syncopated pieces."
+      },
+      {
+        "id": "2027-05-02-review",
+        "category": "review",
+        "minutes": 10,
+        "instructions": "Replay December 7 passage and compare recordings; summarize metrics."
+      }
+    ],
+    "low_intensity": false
+  }
+]

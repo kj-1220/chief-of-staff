@@ -1,0 +1,513 @@
+[
+  {
+    "id": "A1",
+    "title": "Chromatic coordination",
+    "instructions": "At fret 5, play 5-6-7-8 on E,A,D,G; reverse on G,D,A,E. Minute 1 quarters; minutes 2–3 eighths; minute 4 primary technique (fingerstyle on slap days); minute 5 slow with minimal pressure. Do not force fingers to remain planted.",
+    "pattern": "E5 E6 E7 E8 A5 A6 A7 A8 D5 D6 D7 D8 G5 G6 G7 G8",
+    "metric": "clean BPM",
+    "techniques": [
+      "fingerstyle",
+      "pick"
+    ]
+  },
+  {
+    "id": "A2",
+    "title": "Chromatic variation 2",
+    "instructions": "Use A1 protocol, replacing ascending order with 5 7 6 8. Reverse on descent; maintain relaxed movement.",
+    "pattern": "5 7 6 8",
+    "metric": "clean BPM",
+    "techniques": [
+      "fingerstyle",
+      "pick"
+    ]
+  },
+  {
+    "id": "A3",
+    "title": "Chromatic variation 3",
+    "instructions": "Use A1 protocol, replacing ascending order with 5 8 6 7. Reverse on descent; maintain relaxed movement.",
+    "pattern": "5 8 6 7",
+    "metric": "clean BPM",
+    "techniques": [
+      "fingerstyle",
+      "pick"
+    ]
+  },
+  {
+    "id": "A4",
+    "title": "Chromatic variation 4",
+    "instructions": "Use A1 protocol, replacing ascending order with 6 8 5 7. Reverse on descent; maintain relaxed movement.",
+    "pattern": "6 8 5 7",
+    "metric": "clean BPM",
+    "techniques": [
+      "fingerstyle",
+      "pick"
+    ]
+  },
+  {
+    "id": "A5",
+    "title": "Chromatic variation 5",
+    "instructions": "Use A1 protocol, replacing ascending order with alternate prior patterns and positions. Reverse on descent; maintain relaxed movement.",
+    "pattern": "alternate prior patterns and positions",
+    "metric": "clean BPM",
+    "techniques": [
+      "fingerstyle",
+      "pick"
+    ]
+  },
+  {
+    "id": "B1",
+    "title": "Single-string control",
+    "instructions": "For fingerstyle alternate index/middle; for pick alternate down/up. Play four bars eighth notes and one bar rest, four passes: even volume, accent 2/4, even volume again, short notes. Split 15 minutes: 5 open strings, 5 fretted, 5 note endings. Slap: quarters, relaxed thumb near fretboard end, alternate open E and E5; mute after each attack.",
+    "pattern": "E5 repeated",
+    "metric": "clean BPM and note length",
+    "techniques": [
+      "fingerstyle",
+      "pick",
+      "slap"
+    ]
+  },
+  {
+    "id": "C1",
+    "title": "Adjacent-string crossings",
+    "instructions": "Four eighth notes on each string; ascend and descend E,A,D,G four times. Week 2 reduce to two then one note per string. Slap days: 10 min thumb E/A, 5 min isolated pops D/G.",
+    "pattern": "E5 x4 A5 x4 D5 x4 G5 x4",
+    "metric": "clean crossings",
+    "techniques": [
+      "fingerstyle",
+      "pick",
+      "slap"
+    ]
+  },
+  {
+    "id": "C2",
+    "title": "String skipping and octaves",
+    "instructions": "Alternate E5 D5 A5 G5, then E5 D7 E5 D7 A5 G7 A5 G7. Four cycles per pattern. Play root-fifth-octave E5 A7 D7; transpose roots E3/E7. Slap thumb lower note, pop upper; quarters then eighths.",
+    "pattern": "E5 D7 E5 D7 A5 G7 A5 G7",
+    "metric": "clean octave BPM",
+    "techniques": [
+      "fingerstyle",
+      "pick",
+      "slap"
+    ]
+  },
+  {
+    "id": "C3",
+    "title": "Position shifts",
+    "instructions": "Play D E F G A on A5 A7 A8 A10 A12, then G A B C on D5 D7 D9 D10; shift hand rather than stretch. Repeat ascending and descending. Fingerstyle/pick alternate; on slap day retain C2 for half the time.",
+    "pattern": "A5 A7 A8 A10 A12 D5 D7 D9 D10",
+    "metric": "clean shifts",
+    "techniques": [
+      "fingerstyle",
+      "pick",
+      "slap"
+    ]
+  },
+  {
+    "id": "C4",
+    "title": "Endurance and dynamics",
+    "instructions": "Three 45-second eighth-note bouts, 30 seconds rest between. Repeat at working tempo with accents on beats 2/4 then short notes. Week 2 extend bouts toward 60–120 seconds as tolerated. Slap: C2 with varied accents.",
+    "pattern": "E5 repeated",
+    "metric": "clean sustained seconds",
+    "techniques": [
+      "fingerstyle",
+      "pick",
+      "slap"
+    ]
+  },
+  {
+    "id": "C5",
+    "title": "Melodic articulation",
+    "instructions": "On A5–A7 and D5–D7, alternate slide, hammer-on, pull-off and separately attacked notes. Four slow repetitions each; match volume and duration. On slap day retain thumb/pop and add a controlled hammer-on.",
+    "pattern": "A5 A7 A5 D5 D7 D5",
+    "metric": "clean articulation",
+    "techniques": [
+      "fingerstyle",
+      "pick",
+      "slap"
+    ]
+  },
+  {
+    "id": "C6",
+    "title": "Ghost notes",
+    "instructions": "Lightly touch without fretting. Play eighth-note pattern E5 Ex D7 Ex E5 Ex D7 Ex; thumb E and pop D on slap days. First omit dead notes, then add them; week 2 try sixteenths at a new baseline.",
+    "pattern": "E5 Ex D7 Ex E5 Ex D7 Ex",
+    "metric": "clean ghost-note BPM",
+    "techniques": [
+      "fingerstyle",
+      "pick",
+      "slap"
+    ]
+  },
+  {
+    "id": "C7",
+    "title": "Crossing and shifting review",
+    "instructions": "Five minutes C2 and five minutes C3, choosing the hardest clean variation. Keep attacks even and mute unused strings.",
+    "pattern": "See C2/C3",
+    "metric": "clean BPM",
+    "techniques": [
+      "fingerstyle",
+      "pick",
+      "slap"
+    ]
+  },
+  {
+    "id": "D1",
+    "title": "Natural-note recall E/A",
+    "instructions": "2 min find a named natural note on E/A; 2 min second note; 2 min name random frets before playing; 2 min compare same pitch where available; 2 min timed quiz. Use frets 0–12.",
+    "pattern": "C D E F G A B",
+    "metric": "correct /20",
+    "techniques": [
+      "fingerstyle",
+      "pick",
+      "slap"
+    ]
+  },
+  {
+    "id": "D2",
+    "title": "Natural-note recall all strings",
+    "instructions": "Use D1 on D/G first, then randomize all four strings. Name notes before playing.",
+    "pattern": "E A D G; frets 0–12",
+    "metric": "correct /20",
+    "techniques": [
+      "fingerstyle",
+      "pick",
+      "slap"
+    ]
+  },
+  {
+    "id": "D3",
+    "title": "Chromatic notes and octaves",
+    "instructions": "Find all 12 pitch classes, then locate octave pairs E5/D7 and A5/G7; transpose. Alternate note naming and interval naming.",
+    "pattern": "C C# D D# E F F# G G# A A# B",
+    "metric": "correct /20",
+    "techniques": [
+      "fingerstyle",
+      "pick",
+      "slap"
+    ]
+  },
+  {
+    "id": "D4",
+    "title": "Natural minor positions",
+    "instructions": "A minor lower: E5 E7 E8 A5 A7 A8 D5 D7. Upper: A12 A14 A15 D12 D14 D15 G12 G14. Ascend lower, descend upper, reverse. Name notes and scale degrees.",
+    "pattern": "A B C D E F G A",
+    "metric": "correct notes",
+    "techniques": [
+      "fingerstyle",
+      "pick",
+      "slap"
+    ]
+  },
+  {
+    "id": "D5",
+    "title": "Major/minor comparison",
+    "instructions": "Play A natural minor and A major; name degrees 1–7; identify changed 3rd, 6th, 7th. Transpose to D and E; shift rather than stretch.",
+    "pattern": "A major: A B C# D E F# G# A",
+    "metric": "correct degrees",
+    "techniques": [
+      "fingerstyle",
+      "pick",
+      "slap"
+    ]
+  },
+  {
+    "id": "D6",
+    "title": "Triads",
+    "instructions": "Play A minor E5 E8 A7 D7; A major E5 E9 A7 D7. Transpose to D and E. Over Am F C G, one bar each, first roots then fifths then thirds. Name functions.",
+    "pattern": "Am: A C E; F: F A C; C: C E G; G: G B D",
+    "metric": "correct chord tones",
+    "techniques": [
+      "fingerstyle",
+      "pick",
+      "slap"
+    ]
+  },
+  {
+    "id": "D7",
+    "title": "Chord tone retrieval",
+    "instructions": "Randomly choose Am F C G or a major/minor triad; locate root, third, fifth and octave without a diagram. Connect nearest chord tones across changes.",
+    "pattern": "Am F C G",
+    "metric": "correct /20",
+    "techniques": [
+      "fingerstyle",
+      "pick",
+      "slap"
+    ]
+  },
+  {
+    "id": "D8",
+    "title": "Random fretboard recall",
+    "instructions": "Mix note-to-fret and fret-to-note prompts on all strings, then name the third and fifth of random roots.",
+    "pattern": "frets 0–12",
+    "metric": "correct /20",
+    "techniques": [
+      "fingerstyle",
+      "pick",
+      "slap"
+    ]
+  },
+  {
+    "id": "D9",
+    "title": "Chromatic approaches",
+    "instructions": "Over Am F C G, play target root on beat 1. Play preceding eighth note a semitone below target (G# E B F# respectively). Week 2 approach from above too, then target thirds/fifths. Create four bars with chord tone on beat 1, at least one rest per bar, step or chromatic approach at changes.",
+    "pattern": "Am F C G",
+    "metric": "clean transitions",
+    "techniques": [
+      "fingerstyle",
+      "pick",
+      "slap"
+    ]
+  },
+  {
+    "id": "D10",
+    "title": "Improvisation",
+    "instructions": "Four passes over Am F C G, one bar per chord: roots/fifths; add thirds/passing notes; high-register melody; percussive ghost-note groove. Rotate technique by day.",
+    "pattern": "Am F C G",
+    "metric": "four uninterrupted passes",
+    "techniques": [
+      "fingerstyle",
+      "pick",
+      "slap"
+    ]
+  },
+  {
+    "id": "R1",
+    "title": "Quarter/eighth pulse",
+    "instructions": "On E5 count 1 & 2 & 3 & 4 &. Clap 1 min, one note 2 min, alternate two notes 2 min, alternate patterns 3 min, record/review 2 min. Week 2 switch subdivisions without stopping.",
+    "pattern": "quarters/eighths",
+    "metric": "clean bars",
+    "techniques": [
+      "fingerstyle",
+      "pick",
+      "slap"
+    ]
+  },
+  {
+    "id": "R2",
+    "title": "Note duration",
+    "instructions": "Use R1 rhythm; alternate bars of sustained notes and staccato notes, without changing onset times. Record silence between attacks.",
+    "pattern": "quarters/eighths",
+    "metric": "clean bars",
+    "techniques": [
+      "fingerstyle",
+      "pick",
+      "slap"
+    ]
+  },
+  {
+    "id": "R3",
+    "title": "Offbeats and rests",
+    "instructions": "Use R1 protocol with offbeats, broken eighths and syncopation. Count all subdivisions aloud, including silence.",
+    "pattern": "offbeats/broken_eighths/syncopation",
+    "metric": "clean bars",
+    "techniques": [
+      "fingerstyle",
+      "pick",
+      "slap"
+    ]
+  },
+  {
+    "id": "R4",
+    "title": "Sixteenth subdivisions",
+    "instructions": "Count 1 e & a 2 e & a 3 e & a 4 e & a; alternate one bar eighths with one bar sixteenths. Establish separate baseline.",
+    "pattern": "eighths / sixteenths",
+    "metric": "clean BPM",
+    "techniques": [
+      "fingerstyle",
+      "pick",
+      "slap"
+    ]
+  },
+  {
+    "id": "R5",
+    "title": "Displaced accents",
+    "instructions": "Play continuous sixteenths; accent 1, then e, then &, then a, one pattern at a time. Week 2 change accent each bar. Keep other attacks equal.",
+    "pattern": "16 attacks per bar; accent indices 0,1,2,3 modulo 4",
+    "metric": "clean bars",
+    "techniques": [
+      "fingerstyle",
+      "pick",
+      "slap"
+    ]
+  },
+  {
+    "id": "R6",
+    "title": "Backbeat metronome",
+    "instructions": "Set click to half underlying quarter-note tempo; hear clicks as beats 2 and 4. Count a full bar before entering. Alternate quarters/eighths and play chord tones.",
+    "pattern": "click half tempo",
+    "metric": "clean bars",
+    "techniques": [
+      "fingerstyle",
+      "pick",
+      "slap"
+    ]
+  },
+  {
+    "id": "R7",
+    "title": "Ghost-note rhythm",
+    "instructions": "Count sixteenths. Play sounded notes and rests first, then add ghost notes using grid. Repeat four bars per take.",
+    "pattern": "ghosts",
+    "metric": "clean bars",
+    "techniques": [
+      "fingerstyle",
+      "pick",
+      "slap"
+    ]
+  },
+  {
+    "id": "R8",
+    "title": "Sparse click",
+    "instructions": "At underlying 80 BPM (or chosen working tempo): every quarter, then 40 on 2/4, then 40 on 1/3, then 20 on beat 1 if supported. Record and check alignment; no rushing before click.",
+    "pattern": "quarter / half / bar",
+    "metric": "clean bars",
+    "techniques": [
+      "fingerstyle",
+      "pick",
+      "slap"
+    ]
+  },
+  {
+    "id": "R9",
+    "title": "Syncopation with sparse click",
+    "instructions": "Use R3/R7 patterns and R8 half-time clicks, then apply to chord transitions.",
+    "pattern": "syncopation/ghosts",
+    "metric": "clean bars",
+    "techniques": [
+      "fingerstyle",
+      "pick",
+      "slap"
+    ]
+  },
+  {
+    "id": "R10",
+    "title": "Internal time",
+    "instructions": "Play a familiar groove for four bars with click, four bars without, then restore click on beat 1. Repeat and record drift.",
+    "pattern": "4 on / 4 off",
+    "metric": "timing drift",
+    "techniques": [
+      "fingerstyle",
+      "pick",
+      "slap"
+    ]
+  },
+  {
+    "id": "F1",
+    "title": "Pitch matching",
+    "instructions": "Play note, stop, hum, find same pitch on another string where available. Repeat with random notes.",
+    "pattern": "",
+    "metric": "correct matches",
+    "techniques": [
+      "fingerstyle",
+      "pick",
+      "slap"
+    ]
+  },
+  {
+    "id": "F2",
+    "title": "Melodic direction",
+    "instructions": "Listen to short song fragments; hum then classify upward/downward/same. Verify on bass.",
+    "pattern": "",
+    "metric": "correct /10",
+    "techniques": [
+      "fingerstyle",
+      "pick",
+      "slap"
+    ]
+  },
+  {
+    "id": "F3",
+    "title": "Octaves and fifths",
+    "instructions": "Play reference, sing octave or fifth, then verify on bass. Randomize root; app may play randomized interval for blind test.",
+    "pattern": "",
+    "metric": "correct /10",
+    "techniques": [
+      "fingerstyle",
+      "pick",
+      "slap"
+    ]
+  },
+  {
+    "id": "F4",
+    "title": "Short phrases",
+    "instructions": "Listen to two-second fragments, hum, find first note, reproduce remaining notes. Include minor/major third recognition.",
+    "pattern": "",
+    "metric": "correct notes",
+    "techniques": [
+      "fingerstyle",
+      "pick",
+      "slap"
+    ]
+  },
+  {
+    "id": "F5",
+    "title": "Root motion",
+    "instructions": "Listen to chord changes in song; hum and locate bass roots. Verify with recording.",
+    "pattern": "",
+    "metric": "correct roots",
+    "techniques": [
+      "fingerstyle",
+      "pick",
+      "slap"
+    ]
+  },
+  {
+    "id": "F6",
+    "title": "Chord quality",
+    "instructions": "Play or hear major/minor triads; sing third and identify quality, verify on bass.",
+    "pattern": "",
+    "metric": "correct /10",
+    "techniques": [
+      "fingerstyle",
+      "pick",
+      "slap"
+    ]
+  },
+  {
+    "id": "F7",
+    "title": "Rhythmic transcription",
+    "instructions": "Tap pulse, clap short phrase, write subdivisions/rests, play on one pitch, compare recording.",
+    "pattern": "",
+    "metric": "correct attacks",
+    "techniques": [
+      "fingerstyle",
+      "pick",
+      "slap"
+    ]
+  },
+  {
+    "id": "F8",
+    "title": "Four-bar transcription",
+    "instructions": "3 min listen/tap; 2 min hum; 3 min locate pitches; 4 min write notes and rhythm; 3 min compare/correct. No tabs first.",
+    "pattern": "",
+    "metric": "correct notes and rhythms",
+    "techniques": [
+      "fingerstyle",
+      "pick",
+      "slap"
+    ]
+  },
+  {
+    "id": "F9",
+    "title": "Melodic analysis",
+    "instructions": "Transcribe a short section; label roots, thirds, fifths, passing and approach notes; check against recording.",
+    "pattern": "",
+    "metric": "correct notes/functions",
+    "techniques": [
+      "fingerstyle",
+      "pick",
+      "slap"
+    ]
+  },
+  {
+    "id": "F10",
+    "title": "Independent learning",
+    "instructions": "Transcribe a new phrase or section from a recording, verify by playing along; retain previous phrase from memory.",
+    "pattern": "",
+    "metric": "correct notes",
+    "techniques": [
+      "fingerstyle",
+      "pick",
+      "slap"
+    ]
+  }
+]

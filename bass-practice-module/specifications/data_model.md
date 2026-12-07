@@ -1,0 +1,7 @@
+# Data model (logical, adapt to existing storage)
+
+Seed entities: training_block (id, dates, title, exercise IDs, songs, weekly focus, advancement); daily_session (date ID, block ID, tasks, technique, stage, focus, low intensity); exercise (id, title, instructions, pattern, techniques, metric); song (id, artist, title, rationale, optional verified tempo/tuning/link); assessment definition; rhythm pattern.
+
+User entities: practice_session (user, seed session ID, status planned/in_progress/completed/skipped, actual seconds, notes, timestamps); practice_task (session, stable seed task ID, status, elapsed seconds, notes); measurement (user, date, exercise ID or test ID, technique, subdivision, BPM, value, denominator, unit, notes); song_progress (user, song ID, mastery 0–5, sections, recording reference, verified tempo/tuning); quiz_attempt (type, prompt, response, correct, response_ms, date); tempo_override (user, exercise, technique, subdivision, accepted working BPM); external_task_link (user, date, external system, external ID, stable idempotency key).
+
+Unique constraints on user+seed session, user+session+task, external system+stable key. Seed data immutable/versioned; user data separate. Dates ISO YYYY-MM-DD interpreted in user timezone. Measurements nullable, preserve test conditions. No averaging unrelated BPM tests. Actual minutes derived from logged seconds, not checkbox counts. Use migrations appropriate to repo. Recordings are optional user references; handle private files under existing auth/storage policy.

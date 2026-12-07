@@ -1,0 +1,21 @@
+{
+  "sessions": 147,
+  "blocks": 11,
+  "exercises": 43,
+  "songs": 8,
+  "planned_minutes": 8820,
+  "planned_hours": 147,
+  "first_date": "2026-12-07",
+  "last_date": "2027-05-02",
+  "checks": [
+    "unique contiguous dates",
+    "60 minutes per session",
+    "exercise references valid",
+    "song references valid"
+  ],
+  "limitations": [
+    "App implementation not included or tested",
+    "Song BPM and arrangements not independently verified",
+    "Daily expansions and progression heuristics are authored design choices"
+  ]
+}

@@ -1,0 +1,548 @@
+[
+  {
+    "id": "01",
+    "name": "Contract Definition Checker",
+    "category": "Mini-project",
+    "estimate": "4–8 hours",
+    "feasibility": "10/10",
+    "usefulness": "8/10",
+    "score": "9.0/10",
+    "sections": [
+      {
+        "title": "Purpose",
+        "body": "Identify drafting errors and inconsistencies in legal agreements."
+      },
+      {
+        "title": "Intended users",
+        "body": "Corporate attorneys, paralegals, contract managers."
+      },
+      {
+        "title": "Core functionality",
+        "body": "- Identify undefined capitalized terms\n- Identify unused defined terms\n- Detect conflicting and circular definitions\n- Identify broken section references\n- Highlight errors in the original document"
+      },
+      {
+        "title": "Data requirements",
+        "body": "Public SEC EDGAR contracts."
+      },
+      {
+        "title": "Deliverable",
+        "body": "Interactive drafting error report."
+      },
+      {
+        "title": "Development timeline",
+        "body": "1. Parse definitions and references\n2. Implement deterministic checks\n3. Build report and test against sample contracts"
+      },
+      {
+        "title": "Dependencies, limitations and overlap",
+        "body": "Can become a Contract Review Workbench module. Legal drafting conventions may cause false positives."
+      }
+    ]
+  },
+  {
+    "id": "02",
+    "name": "Legal Deadline Extractor",
+    "category": "Mini-project",
+    "estimate": "1–2 days",
+    "feasibility": "9/10",
+    "usefulness": "8/10",
+    "score": "8.5/10",
+    "sections": [
+      {
+        "title": "Purpose",
+        "body": "Extract contractual deadlines, obligations and triggering events, including relative and conditional deadlines."
+      },
+      {
+        "title": "Intended users",
+        "body": "Paralegals, litigation attorneys, contract managers."
+      },
+      {
+        "title": "Core functionality",
+        "body": "- Extract explicit dates and relative deadlines\n- Identify triggering events and responsible parties\n- Distinguish calendar days from business days\n- Generate deadline calendar with supporting citations\n- Flag ambiguous or conditional deadlines for review"
+      },
+      {
+        "title": "Data requirements",
+        "body": "Public contracts and court orders."
+      },
+      {
+        "title": "Deliverable",
+        "body": "Interactive obligations table and calendar with citations."
+      },
+      {
+        "title": "Development timeline",
+        "body": "1. Extract dates, events and obligations\n2. Implement date rules and ambiguity flags\n3. Build calendar and test examples"
+      },
+      {
+        "title": "Dependencies, limitations and overlap",
+        "body": "Can be reused by Contract Review Workbench and Matter Intelligence. Jurisdiction-specific rules and holidays need validation; do not silently calculate uncertain deadlines."
+      }
+    ]
+  },
+  {
+    "id": "03",
+    "name": "NDA Clause Finder",
+    "category": "Mini-project",
+    "estimate": "1–2 days",
+    "feasibility": "10/10",
+    "usefulness": "7/10",
+    "score": "8.5/10",
+    "sections": [
+      {
+        "title": "Purpose",
+        "body": "Automate initial review of nondisclosure agreements by identifying important provisions and missing or unusual protections."
+      },
+      {
+        "title": "Intended users",
+        "body": "Corporate attorneys, business development teams."
+      },
+      {
+        "title": "Core functionality",
+        "body": "- Identify confidentiality obligations\n- Extract duration and termination provisions\n- Identify confidentiality exclusions\n- Distinguish mutual and unilateral agreements\n- Identify permitted disclosures\n- Compare provisions across NDAs"
+      },
+      {
+        "title": "Data requirements",
+        "body": "ContractNLI, CUAD, public NDA templates."
+      },
+      {
+        "title": "Deliverable",
+        "body": "Structured NDA review report with source links."
+      },
+      {
+        "title": "Development timeline",
+        "body": "1. Prepare annotated sample agreements\n2. Implement clause extraction and comparison\n3. Build review report and test accuracy"
+      },
+      {
+        "title": "Dependencies, limitations and overlap",
+        "body": "Can become a Contract Review Workbench module. Missing or unusual clauses should be flags, not definitive legal conclusions."
+      }
+    ]
+  },
+  {
+    "id": "04",
+    "name": "AI Claim and Citation Verification",
+    "category": "Mini-project",
+    "estimate": "2–3 days",
+    "feasibility": "9/10",
+    "usefulness": "9/10",
+    "score": "9.0/10",
+    "sections": [
+      {
+        "title": "Purpose",
+        "body": "Determine whether generated legal statements are supported by their cited sources."
+      },
+      {
+        "title": "Intended users",
+        "body": "Attorneys, legal researchers, AI governance teams."
+      },
+      {
+        "title": "Core functionality",
+        "body": "- Break memoranda into verifiable claims\n- Match claims against supporting passages\n- Detect nonexistent citations where source access permits\n- Identify misrepresented or partially supported evidence\n- Classify claims as supported, contradicted or unverified\n- Generate a verification report"
+      },
+      {
+        "title": "Data requirements",
+        "body": "Public judicial opinions, legal memoranda, benchmark datasets."
+      },
+      {
+        "title": "Deliverable",
+        "body": "Claim-by-claim evidence review and verification report."
+      },
+      {
+        "title": "Development timeline",
+        "body": "1. Implement claim and citation extraction\n2. Implement evidence matching and support classification\n3. Build review interface and test against labeled examples"
+      },
+      {
+        "title": "Dependencies, limitations and overlap",
+        "body": "Reusable across all applications, particularly Matter Intelligence and AI Reliability. Source availability and legal entailment require careful evaluation."
+      }
+    ]
+  },
+  {
+    "id": "05",
+    "name": "Evidence Timeline Builder",
+    "category": "Mini-project",
+    "estimate": "3–5 days",
+    "feasibility": "8/10",
+    "usefulness": "8/10",
+    "score": "8.0/10",
+    "sections": [
+      {
+        "title": "Purpose",
+        "body": "Reconstruct the sequence of events underlying a legal dispute from documents."
+      },
+      {
+        "title": "Intended users",
+        "body": "Litigation attorneys, investigators, paralegals."
+      },
+      {
+        "title": "Core functionality",
+        "body": "- Extract dated events across documents\n- Identify people, organizations and locations\n- Consolidate duplicate event descriptions\n- Detect conflicting accounts\n- Distinguish allegations from documented facts\n- Display supporting evidence for each entry"
+      },
+      {
+        "title": "Data requirements",
+        "body": "Public court filings and simulated discovery materials."
+      },
+      {
+        "title": "Deliverable",
+        "body": "Interactive case chronology with filters and source citations."
+      },
+      {
+        "title": "Development timeline",
+        "body": "1. Prepare sample case documents\n2. Extract events and entities\n3. Implement normalization, deduplication and conflict flags\n4. Build timeline interface and test citations"
+      },
+      {
+        "title": "Dependencies, limitations and overlap",
+        "body": "Can become a Matter Intelligence module. Public filings are incomplete and allegations must not be treated as established facts."
+      }
+    ]
+  },
+  {
+    "id": "06",
+    "name": "Legal RAG Benchmark",
+    "category": "Research",
+    "estimate": "2–4 weeks",
+    "feasibility": "9/10",
+    "usefulness": "9/10",
+    "score": "9.0/10",
+    "sections": [
+      {
+        "title": "Purpose",
+        "body": "Experimentally determine which retrieval architectures work best for legal documents, especially where evidence spans definitions, exceptions and references."
+      },
+      {
+        "title": "Intended users",
+        "body": "Legal AI engineers, data scientists."
+      },
+      {
+        "title": "Core functionality",
+        "body": "- Compare fixed-size and structure-aware chunking\n- Compare keyword, semantic and hybrid retrieval\n- Evaluate embeddings and reranking\n- Test hierarchical and cross-reference retrieval\n- Compare local and hosted models\n- Measure recall, ranking, citation accuracy, unsupported claims, latency and cost\n- Conduct statistical comparisons and error analysis"
+      },
+      {
+        "title": "Data requirements",
+        "body": "LegalBench-RAG, CUAD, ContractNLI, MAUD."
+      },
+      {
+        "title": "Deliverable",
+        "body": "Reproducible notebooks, technical research paper and interactive benchmark dashboard."
+      },
+      {
+        "title": "Development timeline",
+        "body": "1. Week 1: Dataset preparation and baseline experiments\n2. Week 2: Alternative retrieval architectures\n3. Week 3: Model comparisons and statistical evaluation\n4. Week 4: Error analysis, documentation and dashboard"
+      },
+      {
+        "title": "Dependencies, limitations and overlap",
+        "body": "Shared research foundation. Extracted-text benchmarks do not validate scanned PDF parsing or physical page citations; add original-document tests."
+      }
+    ]
+  },
+  {
+    "id": "07",
+    "name": "AI Reliability and Audit Platform",
+    "category": "Infrastructure",
+    "estimate": "3–5 weeks",
+    "feasibility": "8/10",
+    "usefulness": "8/10",
+    "score": "8.0/10",
+    "sections": [
+      {
+        "title": "Purpose",
+        "body": "Monitor legal AI accuracy, reliability and adherence to internal operating policies."
+      },
+      {
+        "title": "Intended users",
+        "body": "Law firm technology directors, governance teams, legal AI engineers."
+      },
+      {
+        "title": "Core functionality",
+        "body": "- Log requests, responses and retrieved evidence with appropriate redaction and access controls\n- Track hallucination and citation error rates\n- Monitor performance across legal tasks\n- Detect changes after model updates\n- Track attorney corrections and approvals\n- Compare models against test sets\n- Produce audit reports"
+      },
+      {
+        "title": "Data requirements",
+        "body": "Public benchmarks and logs from KJ Legal Lab applications."
+      },
+      {
+        "title": "Deliverable",
+        "body": "Administrative evaluation and monitoring dashboard."
+      },
+      {
+        "title": "Development timeline",
+        "body": "1. Week 1: Logging infrastructure and evaluation framework\n2. Week 2: Automated reliability and citation checks\n3. Week 3: Monitoring dashboard\n4. Week 4: Regression testing and model comparisons\n5. Week 5: Audit reporting and application integration"
+      },
+      {
+        "title": "Dependencies, limitations and overlap",
+        "body": "Shared infrastructure; meaningful monitoring requires representative workloads and reliable evaluation labels."
+      }
+    ]
+  },
+  {
+    "id": "08",
+    "name": "Judge Intelligence",
+    "category": "Specialized application",
+    "estimate": "4–6 weeks",
+    "feasibility": "8/10",
+    "usefulness": "9/10",
+    "score": "8.5/10",
+    "sections": [
+      {
+        "title": "Purpose",
+        "body": "Help litigation attorneys research judges through biographies, opinions, notable cases and legal reasoning."
+      },
+      {
+        "title": "Intended users",
+        "body": "Litigation attorneys."
+      },
+      {
+        "title": "Core functionality",
+        "body": "- Judicial biography and professional background\n- Searchable judicial opinions\n- Notable cases organized by subject\n- Recent decisions by dispute type\n- Evidence-backed analysis of recurring legal reasoning\n- Compare opinions addressing similar legal questions\n- Judge-specific research assistant with citations"
+      },
+      {
+        "title": "Data requirements",
+        "body": "CourtListener, Federal Judicial Center, official court records."
+      },
+      {
+        "title": "Deliverable",
+        "body": "Searchable judicial research platform with individual judge profiles; initial scope is the previously selected 22 Northern District of Illinois judges."
+      },
+      {
+        "title": "Development timeline",
+        "body": "1. Week 1: Judicial data collection\n2. Week 2: Opinion processing and classification\n3. Week 3: Judge profiles and case exploration\n4. Week 4: Retrieval and research assistant\n5. Week 5: Citation verification and testing\n6. Week 6: Interface refinement and deployment"
+      },
+      {
+        "title": "Dependencies, limitations and overlap",
+        "body": "Previously established scope: evidence-backed research only; no outcome prediction, ideological scoring or win probabilities. Verify the initial judge list and current implementation status."
+      }
+    ]
+  },
+  {
+    "id": "09",
+    "name": "Contract Redlining Agent",
+    "category": "Specialized application",
+    "estimate": "4–6 weeks",
+    "feasibility": "7/10",
+    "usefulness": "10/10",
+    "score": "8.5/10",
+    "sections": [
+      {
+        "title": "Purpose",
+        "body": "Evaluate proposed contract modifications against configurable legal negotiation policies, inspired by Uber’s redlining agent."
+      },
+      {
+        "title": "Intended users",
+        "body": "In-house counsel, commercial contract attorneys."
+      },
+      {
+        "title": "Core functionality",
+        "body": "- Parse Microsoft Word tracked changes\n- Classify changes by clause type and risk\n- Compare changes against legal playbooks\n- Recommend accept, reject, modify or escalate\n- Draft alternative contractual language\n- Explain recommendations\n- Record attorney feedback and approvals"
+      },
+      {
+        "title": "Data requirements",
+        "body": "Public commercial contracts, simulated negotiations, sample legal playbooks."
+      },
+      {
+        "title": "Deliverable",
+        "body": "Contract redlining interface with reviewable recommendations."
+      },
+      {
+        "title": "Development timeline",
+        "body": "1. Week 1: DOCX parsing and redline extraction\n2. Week 2: Legal playbook and policy engine\n3. Week 3: AI recommendation system\n4. Week 4: Attorney review interface\n5. Week 5: Evaluation and feedback capture\n6. Week 6: Document export and deployment"
+      },
+      {
+        "title": "Dependencies, limitations and overlap",
+        "body": "Potential module within Contract Review Workbench. Authentic negotiation histories and attorney-reviewed playbooks are difficult to obtain; synthetic examples cannot establish legal reliability."
+      }
+    ]
+  },
+  {
+    "id": "10",
+    "name": "Contract Review Workbench",
+    "category": "Specialized application",
+    "estimate": "6–8 weeks",
+    "feasibility": "7/10",
+    "usefulness": "10/10",
+    "score": "8.5/10",
+    "sections": [
+      {
+        "title": "Purpose",
+        "body": "Provide an integrated workspace for commercial contract review from initial receipt through negotiation, covering the full agreement rather than only changes."
+      },
+      {
+        "title": "Intended users",
+        "body": "Corporate legal departments, commercial law firms."
+      },
+      {
+        "title": "Core functionality",
+        "body": "- Contract upload and classification\n- Clause extraction and risk identification\n- Missing provision detection\n- Definition and deadline checking\n- Comparison against legal playbooks\n- Comparison against prior versions\n- Redlining and suggested amendments\n- Review history and attorney approval workflow"
+      },
+      {
+        "title": "Data requirements",
+        "body": "SEC EDGAR, CUAD, public SaaS agreements, simulated negotiations."
+      },
+      {
+        "title": "Deliverable",
+        "body": "Integrated commercial contract review application."
+      },
+      {
+        "title": "Development timeline",
+        "body": "1. Weeks 1–2: Document processing and clause classification\n2. Week 3: Risk assessment and playbook integration\n3. Week 4: Definition and obligation tools\n4. Weeks 5–6: Redlining and review workflow\n5. Week 7: Evaluation and reporting\n6. Week 8: Deployment and refinement"
+      },
+      {
+        "title": "Dependencies, limitations and overlap",
+        "body": "Potential parent for Redlining Agent, Definition Checker, NDA Clause Finder and Deadline Extractor. Estimate assumes tightly scoped MVP, not production-ready Word integration."
+      }
+    ]
+  },
+  {
+    "id": "11",
+    "name": "Collective Bargaining Intelligence",
+    "category": "Specialized application",
+    "estimate": "3–5 weeks",
+    "feasibility": "8/10",
+    "usefulness": "9/10",
+    "score": "8.5/10",
+    "sections": [
+      {
+        "title": "Purpose",
+        "body": "Help users research complex collective bargaining agreements containing exceptions, amendments and rules that vary by employee classification."
+      },
+      {
+        "title": "Intended users",
+        "body": "Labor attorneys, union representatives, HR departments."
+      },
+      {
+        "title": "Core functionality",
+        "body": "- Structure-aware agreement processing\n- Search across articles and sections\n- Grievance procedure and deadline extraction\n- Seniority and overtime provision analysis\n- Disciplinary procedure research\n- Cross-reference resolution\n- Compare successive agreement versions\n- Evidence-backed question answering"
+      },
+      {
+        "title": "Data requirements",
+        "body": "Public collective bargaining agreements, especially public-sector agreements."
+      },
+      {
+        "title": "Deliverable",
+        "body": "Specialized labor agreement research application with verifiable citations."
+      },
+      {
+        "title": "Development timeline",
+        "body": "1. Week 1: Agreement collection and parsing\n2. Week 2: Hierarchical retrieval and cross-references\n3. Week 3: Domain-specific research interface\n4. Week 4: Agreement comparison and deadline extraction\n5. Week 5: Accuracy evaluation and deployment"
+      },
+      {
+        "title": "Dependencies, limitations and overlap",
+        "body": "Reuse RAG benchmark findings and deadline extraction. Local inference is an optional experiment, not an initial requirement."
+      }
+    ]
+  },
+  {
+    "id": "12",
+    "name": "Secure Firm Knowledge System",
+    "category": "Enterprise application",
+    "estimate": "6–10 weeks",
+    "feasibility": "5/10",
+    "usefulness": "10/10",
+    "score": "7.5/10",
+    "sections": [
+      {
+        "title": "Purpose",
+        "body": "Enable attorneys to search accumulated firm knowledge without compromising confidential client information."
+      },
+      {
+        "title": "Intended users",
+        "body": "Law firm CIOs, technology directors, knowledge management teams."
+      },
+      {
+        "title": "Core functionality",
+        "body": "- Ingest internal legal documents\n- Enforce user and matter-level permissions before retrieval\n- Establish confidentiality barriers between matters\n- Search prior legal research and approved templates\n- Support private or local model deployment\n- Verify citations and maintain audit logs\n- Test unauthorized information retrieval"
+      },
+      {
+        "title": "Data requirements",
+        "body": "Simulated firm documents, synthetic permissions, public legal materials."
+      },
+      {
+        "title": "Deliverable",
+        "body": "Private multi-user legal research platform demonstrating secure retrieval."
+      },
+      {
+        "title": "Development timeline",
+        "body": "1. Weeks 1–2: Security architecture and permission model\n2. Weeks 3–4: Document ingestion and secure retrieval\n3. Weeks 5–6: Research interface and private inference\n4. Weeks 7–8: Access control and information leakage testing\n5. Weeks 9–10: Audit reporting and deployment"
+      },
+      {
+        "title": "Dependencies, limitations and overlap",
+        "body": "No access to actual firm document management infrastructure; simulated tests cannot establish production security or compliance."
+      }
+    ]
+  },
+  {
+    "id": "13",
+    "name": "Matter Intelligence",
+    "category": "Enterprise application",
+    "estimate": "6–10 weeks",
+    "feasibility": "5/10",
+    "usefulness": "9/10",
+    "score": "7.0/10",
+    "sections": [
+      {
+        "title": "Purpose",
+        "body": "Create a centralized workspace for active legal matters, focused on case facts, evidence and documents rather than a judge’s historical record."
+      },
+      {
+        "title": "Intended users",
+        "body": "Litigation teams, paralegals."
+      },
+      {
+        "title": "Core functionality",
+        "body": "- Organize documents by matter\n- Generate case summaries\n- Identify parties and witnesses\n- Build evidence timelines\n- Detect conflicting statements\n- Track legal and factual issues\n- Associate evidence with specific claims\n- Provide matter-specific research with citations"
+      },
+      {
+        "title": "Data requirements",
+        "body": "Public litigation records and simulated discovery documents."
+      },
+      {
+        "title": "Deliverable",
+        "body": "Interactive case dashboard with document exploration, timelines and evidence mapping."
+      },
+      {
+        "title": "Development timeline",
+        "body": "1. Weeks 1–2: Matter data model and document processing\n2. Weeks 3–4: Entity, event and claim extraction\n3. Weeks 5–6: Evidence mapping and research interface\n4. Weeks 7–8: Contradiction detection and verification\n5. Weeks 9–10: Permissions, testing and deployment"
+      },
+      {
+        "title": "Dependencies, limitations and overlap",
+        "body": "Potential parent for Evidence Timeline Builder, Deadline Extractor and Claim Verification. Public court records rarely capture the complete evidentiary record."
+      }
+    ]
+  },
+  {
+    "id": "14",
+    "name": "M&A Transaction Diligence",
+    "category": "Enterprise application",
+    "estimate": "6–10 weeks",
+    "feasibility": "5/10",
+    "usefulness": "9/10",
+    "score": "7.0/10",
+    "sections": [
+      {
+        "title": "Purpose",
+        "body": "Automate portions of legal due diligence by identifying contractual obligations, restrictions and risks affecting an acquisition."
+      },
+      {
+        "title": "Intended users",
+        "body": "M&A attorneys, private equity teams, corporate development departments."
+      },
+      {
+        "title": "Core functionality",
+        "body": "- Classify transaction data room documents\n- Extract change-of-control provisions\n- Identify third-party consent requirements\n- Detect assignment restrictions\n- Identify termination rights and outstanding obligations\n- Aggregate contractual risks across agreements\n- Generate evidence-backed diligence reports"
+      },
+      {
+        "title": "Data requirements",
+        "body": "MAUD, CUAD, SEC merger agreements, simulated data rooms."
+      },
+      {
+        "title": "Deliverable",
+        "body": "Transaction diligence dashboard with document findings and consolidated risk reports."
+      },
+      {
+        "title": "Development timeline",
+        "body": "1. Weeks 1–2: Dataset preparation and classification\n2. Weeks 3–4: Clause and obligation extraction\n3. Weeks 5–6: Risk rules and transaction-level aggregation\n4. Weeks 7–8: Diligence reporting interface\n5. Weeks 9–10: Evaluation and deployment"
+      },
+      {
+        "title": "Dependencies, limitations and overlap",
+        "body": "Public merger agreements do not represent the full contents of private acquisition data rooms; attorney validation is required."
+      }
+    ]
+  }
+]

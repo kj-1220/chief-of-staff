@@ -1,0 +1,138 @@
+[
+  {
+    "id": "transmission",
+    "artist": "Joy Division",
+    "title": "Transmission",
+    "rationale": "Repeated-note attack, timing and endurance.",
+    "mastery_scale": [
+      "not started",
+      "individual phrases slowly",
+      "connected phrases",
+      "sections from memory",
+      "whole song at original tempo",
+      "controlled dynamics and articulation"
+    ],
+    "original_bpm": null,
+    "recording_url": null,
+    "notes": "Use personally available recording; no supplied copyrighted tab. Verify original tuning and arrangement before practice."
+  },
+  {
+    "id": "a_forest",
+    "artist": "The Cure",
+    "title": "A Forest",
+    "rationale": "Melodic repetition and controlled note duration.",
+    "mastery_scale": [
+      "not started",
+      "individual phrases slowly",
+      "connected phrases",
+      "sections from memory",
+      "whole song at original tempo",
+      "controlled dynamics and articulation"
+    ],
+    "original_bpm": null,
+    "recording_url": null,
+    "notes": "Use personally available recording; no supplied copyrighted tab. Verify original tuning and arrangement before practice."
+  },
+  {
+    "id": "disorder",
+    "artist": "Joy Division",
+    "title": "Disorder",
+    "rationale": "Mobile melodic playing while maintaining pulse.",
+    "mastery_scale": [
+      "not started",
+      "individual phrases slowly",
+      "connected phrases",
+      "sections from memory",
+      "whole song at original tempo",
+      "controlled dynamics and articulation"
+    ],
+    "original_bpm": null,
+    "recording_url": null,
+    "notes": "Use personally available recording; no supplied copyrighted tab. Verify original tuning and arrangement before practice."
+  },
+  {
+    "id": "damaged_goods",
+    "artist": "Gang of Four",
+    "title": "Damaged Goods",
+    "rationale": "Funk-influenced articulation, rhythmic space and groove.",
+    "mastery_scale": [
+      "not started",
+      "individual phrases slowly",
+      "connected phrases",
+      "sections from memory",
+      "whole song at original tempo",
+      "controlled dynamics and articulation"
+    ],
+    "original_bpm": null,
+    "recording_url": null,
+    "notes": "Use personally available recording; no supplied copyrighted tab. Verify original tuning and arrangement before practice."
+  },
+  {
+    "id": "age_of_consent",
+    "artist": "New Order",
+    "title": "Age of Consent",
+    "rationale": "High-register melodic bass.",
+    "mastery_scale": [
+      "not started",
+      "individual phrases slowly",
+      "connected phrases",
+      "sections from memory",
+      "whole song at original tempo",
+      "controlled dynamics and articulation"
+    ],
+    "original_bpm": null,
+    "recording_url": null,
+    "notes": "Use personally available recording; no supplied copyrighted tab. Verify original tuning and arrangement before practice."
+  },
+  {
+    "id": "obstacle_1",
+    "artist": "Interpol",
+    "title": "Obstacle 1",
+    "rationale": "Independent transcription and interaction with other instruments.",
+    "mastery_scale": [
+      "not started",
+      "individual phrases slowly",
+      "connected phrases",
+      "sections from memory",
+      "whole song at original tempo",
+      "controlled dynamics and articulation"
+    ],
+    "original_bpm": null,
+    "recording_url": null,
+    "notes": "Use personally available recording; no supplied copyrighted tab. Verify original tuning and arrangement before practice."
+  },
+  {
+    "id": "barbarism",
+    "artist": "The Smiths",
+    "title": "Barbarism Begins at Home",
+    "rationale": "Chord tones, chromatic approaches and dense repeating phrases.",
+    "mastery_scale": [
+      "not started",
+      "individual phrases slowly",
+      "connected phrases",
+      "sections from memory",
+      "whole song at original tempo",
+      "controlled dynamics and articulation"
+    ],
+    "original_bpm": null,
+    "recording_url": null,
+    "notes": "Use personally available recording; no supplied copyrighted tab. Verify original tuning and arrangement before practice. Original recording may require raised tuning or a standard-tuning adaptation; verify before changing string tension."
+  },
+  {
+    "id": "pda",
+    "artist": "Interpol",
+    "title": "PDA",
+    "rationale": "Melodic movement, sustained performance and section transitions.",
+    "mastery_scale": [
+      "not started",
+      "individual phrases slowly",
+      "connected phrases",
+      "sections from memory",
+      "whole song at original tempo",
+      "controlled dynamics and articulation"
+    ],
+    "original_bpm": null,
+    "recording_url": null,
+    "notes": "Use personally available recording; no supplied copyrighted tab. Verify original tuning and arrangement before practice."
+  }
+]

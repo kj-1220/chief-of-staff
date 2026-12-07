@@ -1,0 +1,84 @@
+{
+  "baseline_date": "2026-12-07",
+  "final_dates": [
+    "2027-04-26",
+    "2027-04-27",
+    "2027-04-28",
+    "2027-04-29",
+    "2027-04-30",
+    "2027-05-01",
+    "2027-05-02"
+  ],
+  "metrics": [
+    {
+      "id": "natural_note_recall",
+      "unit": "correct/20",
+      "frequency": "weekly"
+    },
+    {
+      "id": "fingerstyle_eighths",
+      "unit": "BPM",
+      "frequency": "biweekly"
+    },
+    {
+      "id": "fingerstyle_sixteenths",
+      "unit": "BPM",
+      "frequency": "biweekly"
+    },
+    {
+      "id": "pick_eighths",
+      "unit": "BPM",
+      "frequency": "biweekly"
+    },
+    {
+      "id": "pick_sixteenths",
+      "unit": "BPM",
+      "frequency": "biweekly"
+    },
+    {
+      "id": "slap_quarters",
+      "unit": "BPM",
+      "frequency": "biweekly"
+    },
+    {
+      "id": "octave_crossing",
+      "unit": "BPM",
+      "frequency": "biweekly"
+    },
+    {
+      "id": "endurance",
+      "unit": "seconds",
+      "frequency": "biweekly"
+    },
+    {
+      "id": "ear_transcription",
+      "unit": "correct/8",
+      "frequency": "weekly"
+    },
+    {
+      "id": "song_tempo",
+      "unit": "BPM",
+      "frequency": "weekly"
+    },
+    {
+      "id": "song_mastery",
+      "unit": "0–5",
+      "frequency": "weekly"
+    }
+  ],
+  "tempo_policy": {
+    "warmup": 0.6,
+    "working": 0.8,
+    "challenge": 0.95,
+    "increment_bpm": 5,
+    "clean_takes": 3,
+    "take_seconds": 30,
+    "conditions": [
+      "no noticeable timing errors",
+      "no uncontrolled string noise",
+      "no missed notes",
+      "no increasing tension"
+    ],
+    "notes": "Coaching heuristics, not scientifically established thresholds. Separate baseline per technique, pattern and subdivision. Never auto-increase without user confirmation."
+  }
+}
