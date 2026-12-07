@@ -2,6 +2,8 @@
 
 A personal planning application for tracking scheduled work, AI projects and learning, fitness, meal plans and bass practice. The initial planning period is December 7, 2026–May 2, 2027.
 
+[Open Chief of Staff](https://chief-of-staff-kappa-two.vercel.app)
+
 ## Run locally
 
 Requirements: Node.js 22 LTS (recommended), npm, and a modern browser with Web Audio support.
@@ -11,7 +13,7 @@ npm install
 npm run dev
 ```
 
-Open http://localhost:3000. No API keys, external database or paid service are required by this source version. Network access is needed for installation and external learning links.
+Once the development server starts, open the local URL printed in your terminal.
 
 ## Application structure
 
