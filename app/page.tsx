@@ -1,6 +1,9 @@
 'use client';
+import {loadPublication} from './published-planner';
+import {plannerStorage} from './planner-storage';
 import {useEffect,useRef,useState,type FormEvent,type CSSProperties} from 'react';
 import {categories,colors,seed,planningStart,planningEnd,date,iso,add,days,weekStart,overlaps,fmt,type Activity,type Category} from './data';
+import LocalPlanner from './local-planner';
 import Fitness from './fitness';
 import Diet from './diet';
 import AIProjects from './ai-projects';
@@ -23,12 +26,25 @@ function ActivityPageLink({activity}:{activity:Activity}){
  return <a className="activity-page-link" href={`?${query}`} target="_blank" rel="noopener">Open {activity.category} in a new tab <span aria-hidden="true">↗</span></a>;
 }
 export default function App(){
+ const published = process.env.NEXT_PUBLIC_PLANNER_PUBLICATION || '';
+ const [ready,setReady] = useState(!published);
+ const [problem,setProblem] = useState(false);
+ useEffect(()=>{
+   if (!published) return;
+   try {loadPublication(window.localStorage,published);setReady(true)}
+   catch {setProblem(true)}
+ },[published]);
+ if(process.env.NEXT_PUBLIC_LOCAL_PLANNER === '1') return <LocalPlanner><Planner/></LocalPlanner>;
+ if(problem) return <p role="alert">The published planner could not be loaded. <button onClick={()=>location.reload()}>Retry</button></p>;
+ return ready ? <Planner/> : <p>Opening planner…</p>;
+}
+function Planner(){
  const openedLink=useRef(false);
  const [hiddenByPage,setHiddenByPage]=useState<Partial<Record<Page,boolean>>>({});
  useEffect(()=>{
   try {
    const saved: Partial<Record<Page,boolean>> = {};
-   for(const name of completionFilterPages) saved[name]=localStorage.getItem(completionFilterKey(name))==='true';
+   for(const name of completionFilterPages) saved[name]=plannerStorage().getItem(completionFilterKey(name))==='true';
    setHiddenByPage(saved);
   } catch { /* The filters also work in memory when browser storage is unavailable. */ }
  },[]);
@@ -36,11 +52,11 @@ export default function App(){
 
  const [bassProgress,setBassProgress]=useState<BassProgress>(emptyProgress);const [bassDate,setBassDate]=useState(sessions.some(s=>s.date===localDate())?localDate():planningStart);
  const [page,setPage]=useState<Page>('Calendar');const [activities,setActivities]=useState<Activity[]>(()=>mergeBass(seed));const [loaded,setLoaded]=useState(false);const [anchor,setAnchor]=useState(planningStart);const [view,setView]=useState<View>('Month');const [filter,setFilter]=useState<Category|'All'>('All');const [editing,setEditing]=useState<Activity|null>(null);const [error,setError]=useState('');
- useEffect(()=>{try{const stored=localStorage.getItem(storageKey);if(stored){const savedActivities=JSON.parse(stored);if(Array.isArray(savedActivities)){
- const parsed=localStorage.getItem(fitnessMigrationKey)?savedActivities:migrateFitnessDates(savedActivities);
- const supplementMigration='chief-of-staff-learning-supplements-v08';if(!localStorage.getItem(supplementMigration)){const merged=mergeLearningActivities(parsed,learningSupplementSeed);parsed.splice(0,parsed.length,...merged);localStorage.setItem(storageKey,JSON.stringify(parsed));localStorage.setItem(supplementMigration,'1')}const projectMigration='chief-of-staff-ai-projects-v06';if(!localStorage.getItem(projectMigration)){for(const a of aiProjectSeed)if(!parsed.some((x:Activity)=>x.id===a.id))parsed.push(a);localStorage.setItem(storageKey,JSON.stringify(parsed));localStorage.setItem(projectMigration,'1')}const migration='chief-of-staff-learning-schedule-v05';if(!localStorage.getItem(migration)){const updated=parsed.map((a:Activity)=>a.id==='learn-1'&&a.start==='2026-12-07'&&a.end==='2026-12-31'?{...a,title:'AI Engineering',end:'2026-12-20',notes:'Chip Huyen'}:a);for(const a of seed.filter(a=>['learn-llm','learn-agentic','learn-fde','learn-production'].includes(a.id)))if(!updated.some((x:Activity)=>x.id===a.id))updated.push(a);localStorage.setItem(storageKey,JSON.stringify(updated));localStorage.setItem(migration,'1');setActivities(mergeBass(updated))}else setActivities(mergeBass(parsed))}}}catch{setError('Saved data could not be loaded.')}try{const saved=localStorage.getItem(progressKey);if(saved)setBassProgress(stopTimer({...emptyProgress(),...JSON.parse(saved)}))}catch{setError('Bass progress could not be loaded.')}setLoaded(true)},[]);
- useEffect(()=>{if(loaded){try{localStorage.setItem(storageKey,JSON.stringify(activities));localStorage.setItem(fitnessMigrationKey,'1');localStorage.setItem('chief-of-staff-ai-projects-v06','1');localStorage.setItem('chief-of-staff-learning-supplements-v08','1')}catch{setError('Browser storage unavailable; changes may not persist.')}}},[activities,loaded]);
- useEffect(()=>{if(loaded){try{localStorage.setItem(progressKey,JSON.stringify(bassProgress))}catch{setError('Bass progress could not be saved.')}}},[loaded,bassProgress]);
+ useEffect(()=>{try{const stored=plannerStorage().getItem(storageKey);if(stored){const savedActivities=JSON.parse(stored);if(Array.isArray(savedActivities)){
+ const parsed=plannerStorage().getItem(fitnessMigrationKey)?savedActivities:migrateFitnessDates(savedActivities);
+ const supplementMigration='chief-of-staff-learning-supplements-v08';if(!plannerStorage().getItem(supplementMigration)){const merged=mergeLearningActivities(parsed,learningSupplementSeed);parsed.splice(0,parsed.length,...merged);plannerStorage().setItem(storageKey,JSON.stringify(parsed));plannerStorage().setItem(supplementMigration,'1')}const projectMigration='chief-of-staff-ai-projects-v06';if(!plannerStorage().getItem(projectMigration)){for(const a of aiProjectSeed)if(!parsed.some((x:Activity)=>x.id===a.id))parsed.push(a);plannerStorage().setItem(storageKey,JSON.stringify(parsed));plannerStorage().setItem(projectMigration,'1')}const migration='chief-of-staff-learning-schedule-v05';if(!plannerStorage().getItem(migration)){const updated=parsed.map((a:Activity)=>a.id==='learn-1'&&a.start==='2026-12-07'&&a.end==='2026-12-31'?{...a,title:'AI Engineering',end:'2026-12-20',notes:'Chip Huyen'}:a);for(const a of seed.filter(a=>['learn-llm','learn-agentic','learn-fde','learn-production'].includes(a.id)))if(!updated.some((x:Activity)=>x.id===a.id))updated.push(a);plannerStorage().setItem(storageKey,JSON.stringify(updated));plannerStorage().setItem(migration,'1');setActivities(mergeBass(updated))}else setActivities(mergeBass(parsed))}}}catch{setError('Saved data could not be loaded.')}try{const saved=plannerStorage().getItem(progressKey);if(saved)setBassProgress(stopTimer({...emptyProgress(),...JSON.parse(saved)}))}catch{setError('Bass progress could not be loaded.')}setLoaded(true)},[]);
+ useEffect(()=>{if(loaded){try{plannerStorage().setItem(storageKey,JSON.stringify(activities));plannerStorage().setItem(fitnessMigrationKey,'1');plannerStorage().setItem('chief-of-staff-ai-projects-v06','1');plannerStorage().setItem('chief-of-staff-learning-supplements-v08','1')}catch{setError('Browser storage unavailable; changes may not persist.')}}},[activities,loaded]);
+ useEffect(()=>{if(loaded){try{plannerStorage().setItem(progressKey,JSON.stringify(bassProgress))}catch{setError('Bass progress could not be saved.')}}},[loaded,bassProgress]);
  useEffect(()=>{if(loaded)setActivities(old=>old.map(a=>a.id.startsWith(bassKey)?{...a,completed:bassProgress.sessions[a.start]?.status==='completed'}:a))},[loaded,bassProgress]);
  useEffect(()=>{
   if(!loaded || openedLink.current)return;
@@ -66,8 +82,8 @@ export default function App(){
   function refresh(event:StorageEvent){
    if(event.storageArea!==localStorage || !event.newValue)return;
    try{
-    if(event.key===storageKey)setActivities(mergeBass(JSON.parse(localStorage.getItem(storageKey) || '[]')));
-    if(event.key===progressKey)setBassProgress({...emptyProgress(),...JSON.parse(localStorage.getItem(progressKey) || '{}')});
+    if(event.key===storageKey)setActivities(mergeBass(JSON.parse(plannerStorage().getItem(storageKey) || '[]')));
+    if(event.key===progressKey)setBassProgress({...emptyProgress(),...JSON.parse(plannerStorage().getItem(progressKey) || '{}')});
    }catch{setError('Updated activity or practice data could not be loaded.')}
   }
   window.addEventListener('storage',refresh);
@@ -77,7 +93,7 @@ export default function App(){
  const hideFinished=!!hiddenByPage[page];
  function changeHideFinished(checked:boolean){
   setHiddenByPage(old=>({...old,[page]:checked}));
-  try {localStorage.setItem(completionFilterKey(page),String(checked))}
+  try {plannerStorage().setItem(completionFilterKey(page),String(checked))}
   catch {setError('The filter applies for this visit. Your preference could not be saved.')}
  }
  const visible=activities.filter(a=>(filter==='All'||a.category===filter)&&(!hideFinished||!a.completed));

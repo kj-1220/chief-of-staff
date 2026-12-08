@@ -1,4 +1,5 @@
 'use client';
+import {plannerStorage} from './planner-storage';
 import {useEffect,useState,Fragment} from 'react';
 import {courses} from './learning-data';
 import {learnGenAI,legalForPhase,legalResources,exemplars,mockTiming,legalSkills} from './learning-supplements';
@@ -13,8 +14,8 @@ export default function Learning({initialActivityId,hideFinished}:{initialActivi
   c.id===initialActivityId || (isRag && c.id==='learn-llm') ||
   (isLegal && legalForPhase(c).some(m=>'legal-prep-'+m.id===initialActivityId))
  )));const [done,setDone]=useState<Record<string,boolean>>({});const [expanded,setExpanded]=useState<Record<string,boolean>>({});const [ready,setReady]=useState(false);const [error,setError]=useState('');
- useEffect(()=>{try{const saved=localStorage.getItem(key);if(saved){const parsed=JSON.parse(saved);if(parsed&&typeof parsed==='object'&&!Array.isArray(parsed))setDone(parsed)}}catch{setError('Unable to load learning progress.')}setReady(true)},[]);
- useEffect(()=>{if(ready&&!error)try{localStorage.setItem(key,JSON.stringify(done))}catch{setError('Unable to save learning progress.')}},[ready,done,error]);
+ useEffect(()=>{try{const saved=plannerStorage().getItem(key);if(saved){const parsed=JSON.parse(saved);if(parsed&&typeof parsed==='object'&&!Array.isArray(parsed))setDone(parsed)}}catch{setError('Unable to load learning progress.')}setReady(true)},[]);
+ useEffect(()=>{if(ready&&!error)try{plannerStorage().setItem(key,JSON.stringify(done))}catch{setError('Unable to save learning progress.')}},[ready,done,error]);
  const [section,setSection]=useState(isRag?"rag":isLegal?"legal":"main"); const [scores,setScores]=useState<number[]>([0,0,0,0,0,0]); const phase=courses[selected]; const prep=legalForPhase(phase); const course=section==="rag"?learnGenAI:phase;const id=(i:number)=>`${course.id}:${i}`;
  const complete=(i:number)=>{const topics=course.groups[i].topics;return topics.length?topics.every((_,j)=>!!done[`${id(i)}:${j}`]):!!done[id(i)]};
  const count=course.groups.filter((_,i)=>complete(i)).length;

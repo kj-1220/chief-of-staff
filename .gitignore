@@ -5,3 +5,4 @@ node_modules/
 .DS_Store
 .vercel/
 /chief-of-staff-v0.10.zip
+.next-local/

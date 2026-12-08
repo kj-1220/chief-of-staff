@@ -1,4 +1,5 @@
 'use client';
+import {plannerStorage} from './planner-storage';
 import {useEffect,useState} from 'react';
 import {dietPhases,totals} from './diet-data';
 const tabs=['Breakfast','Lunch','Dinner','Snacks','Grocery List'];
@@ -7,8 +8,8 @@ const key='chief-of-staff-diet-groceries-v1';
 const format=(n:number)=>n.toLocaleString('en-US',{maximumFractionDigits:0});
 export default function Diet(){
  const [p,setP]=useState(0),[m,setM]=useState(0),[checked,setChecked]=useState<Record<string,boolean>>({}),[ready,setReady]=useState(false),[error,setError]=useState(''),[copyStatus,setCopyStatus]=useState('');
- useEffect(()=>{try{const raw=localStorage.getItem(key);if(raw){const data=JSON.parse(raw);if(data&&typeof data==='object'&&!Array.isArray(data))setChecked(data)}}catch{setError('Unable to read saved grocery checklist.')}setReady(true)},[]);
- useEffect(()=>{if(ready&&!error)try{localStorage.setItem(key,JSON.stringify(checked))}catch{setError('Unable to save grocery checklist.')}},[checked,ready,error]);
+ useEffect(()=>{try{const raw=plannerStorage().getItem(key);if(raw){const data=JSON.parse(raw);if(data&&typeof data==='object'&&!Array.isArray(data))setChecked(data)}}catch{setError('Unable to read saved grocery checklist.')}setReady(true)},[]);
+ useEffect(()=>{if(ready&&!error)try{plannerStorage().setItem(key,JSON.stringify(checked))}catch{setError('Unable to save grocery checklist.')}},[checked,ready,error]);
  const phase=dietPhases[p],meal=phase.meals[m],daily=totals(phase.meals.flatMap(x=>x.foods));
  const itemKey=(name:string)=>`${phase.id}:${name}`;
  const count=phase.groceries.filter(r=>checked[itemKey(r[1])]).length;

@@ -4,6 +4,8 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
+    "local:build": "NEXT_PUBLIC_LOCAL_PLANNER=1 next build",
+    "local": "node scripts/local-planner.cjs",
     "build": "next build",
     "start": "next start",
     "typecheck": "tsc --noEmit",

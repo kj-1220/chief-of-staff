@@ -1,4 +1,5 @@
 'use client';
+import {plannerStorage} from './planner-storage';
 import {useEffect,useState} from 'react';
 import {fmt,type Activity} from './data';
 import {phaseIds,programs} from './fitness-data';
@@ -8,11 +9,11 @@ export default function Fitness({activities,initialActivityId}:{activities:Activ
  const phases=phaseIds.flatMap(id=>activities.filter(a=>a.id===id&&a.category==='Fitness'));
  const [selected,setSelected]=useState(initialActivityId || phaseIds[0]);const [day,setDay]=useState(0);
  const [weights,setWeights]=useState<Weights>({});const [ready,setReady]=useState(false);const [error,setError]=useState('');
- useEffect(()=>{try{const saved=localStorage.getItem(key);if(saved){setWeights(JSON.parse(saved))}else{ // Carry forward weights from the previous version when the phase, workout and exercise match.
- const previous=JSON.parse(localStorage.getItem('chief-of-staff-fitness-v1')||'{}');const migrated:Weights={};
+ useEffect(()=>{try{const saved=plannerStorage().getItem(key);if(saved){setWeights(JSON.parse(saved))}else{ // Carry forward weights from the previous version when the phase, workout and exercise match.
+ const previous=JSON.parse(plannerStorage().getItem('chief-of-staff-fitness-v1')||'{}');const migrated:Weights={};
  for(const [id,workouts] of Object.entries(programs))workouts.forEach((workout,i)=>workout.exercises.forEach(row=>{const prior=previous.routines?.[`${id}:${i+1}`]?.find((r:{exercise:string;weight:string})=>r.exercise.trim().toLowerCase()===row.exercise.toLowerCase());if(prior?.weight)migrated[`${id}:${i}:${row.id}`]=prior.weight}));setWeights(migrated);
  }}catch{setError('Unable to read saved fitness data.')}setReady(true)},[]);
- useEffect(()=>{if(ready&&!error)try{localStorage.setItem(key,JSON.stringify(weights))}catch{setError('Unable to save fitness data.')}},[weights,ready,error]);
+ useEffect(()=>{if(ready&&!error)try{plannerStorage().setItem(key,JSON.stringify(weights))}catch{setError('Unable to save fitness data.')}},[weights,ready,error]);
  const phase=phases.find(p=>p.id===selected)??phases[0];
  if(!phase)return <section className="panel category-panel"><p className="empty">No workout phases defined.</p></section>;
  const workouts=programs[phase.id];const activeDay=Math.min(day,workouts.length-1);const workout=workouts[activeDay];
