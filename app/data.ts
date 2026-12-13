@@ -1,9 +1,10 @@
+import type {FullChecklist} from './full-checklist';
 import {courses} from './learning-data';
 import {learnGenAI,legalModules} from './learning-supplements';
 export const categories = ['Work Projects','AI Projects','AI Learning','Fitness','Diet','Bass'] as const;
 export type Category = typeof categories[number];
 export const colors: Record<Category,string> = {'Work Projects':'#668ac5','AI Projects':'#439da8','AI Learning':'#9178bf',Fitness:'#4b9c79',Diet:'#c99b4e',Bass:'#bd7995'};
-export type Activity = {id:string; title:string; category:Category; start:string; end:string; notes:string; completed:boolean; onCalendar?:boolean; onRoadmap?:boolean; project?:string; workout?:{phaseId:string;name:string}};
+export type Activity = {id:string; title:string; category:Category; start:string; end:string; notes:string; completed:boolean; onCalendar?:boolean; onRoadmap?:boolean; project?:string; checklist?:FullChecklist; workout?:{phaseId:string;name:string}};
 export const planningStart='2026-12-07', planningEnd='2027-05-02';
 export const fitnessPhases = [
  {id:'fitness-2',title:'75Hard Full',start:'2026-12-13',end:'2027-02-25',notes:'6-day split'},

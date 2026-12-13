@@ -7,6 +7,8 @@ import LocalPlanner from './local-planner';
 import Fitness from './fitness';
 import Diet from './diet';
 import School from './school';
+import FullChecklistDialog from './full-checklist-dialog';
+import {loadFullChecklists,toggleDay,setRowDone} from './full-checklist';
 import AIProjects from './ai-projects';
 import ProjectBacklog from './project-backlog';
 import {aiProjectSeed,projectGroups,learningSupplementSeed,migrateFitnessDates} from './data';
@@ -15,10 +17,10 @@ import Learning from './learning';
 import Bass from './bass';
 import {emptyProgress,previousProgressKey,progressKey,setSessionCompletion,stopTimer,type BassProgress} from './bass-progress';
 import {mergeBass,bassKey,currentBassId,rescheduleBassProgress,localDate,bassSeed} from './bass-data';
-const workspaces=[...categories,'School'] as const;
+const workspaces=[...categories.filter(category=>category!=='Work Projects'),'School'] as const;
 const pages=['Calendar','Project Roadmap',...workspaces] as const;
 type Page=typeof pages[number]; type View='Month'|'Week'|'Day';
-const completionFilterPages: Page[] = ['Work Projects','AI Projects','AI Learning','Calendar','Project Roadmap'];
+const completionFilterPages: Page[] = ['AI Projects','AI Learning','Calendar','Project Roadmap'];
 const completionFilterKey = (page: Page) => 'chief-of-staff-hide-finished:' + page;
 const storageKey='chief-of-staff-activities-v1';
 const fitnessMigrationKey='chief-of-staff-fitness-75hard-v1';
@@ -34,6 +36,7 @@ const roadmapGridStyle={
 } as CSSProperties;
 const tint=(c:Category)=>({'--accent':colors[c]} as CSSProperties);
 function ActivityPageLink({activity}:{activity:Activity}){
+ if(activity.category==='Work Projects')return null;
  const query=new URLSearchParams({workspace:activity.category,activity:activity.id});
  return <a className="activity-page-link" href={`?${query}`} target="_blank" rel="noopener">Open {activity.category} in a new tab <span aria-hidden="true">↗</span></a>;
 }
@@ -50,6 +53,7 @@ export default function App(){
  if(problem) return <p role="alert">The published planner could not be loaded. <button onClick={()=>location.reload()}>Retry</button></p>;
  return ready ? <Planner/> : <p>Opening planner…</p>;
 }
+function loadActivities(rows:Activity[]){return loadFullChecklists(mergeBass(rows))}
 function Planner(){
  const openedLink=useRef(false);
  const [hiddenByPage,setHiddenByPage]=useState<Partial<Record<Page,boolean>>>({});
@@ -63,10 +67,10 @@ function Planner(){
  const [linkedId,setLinkedId]=useState('');
 
  const [bassProgress,setBassProgress]=useState<BassProgress>(emptyProgress);const [bassDate,setBassDate]=useState(()=>bassSeed.some(a=>a.start===localDate())?localDate():bassSeed[0].start);
- const [page,setPage]=useState<Page>('Calendar');const [activities,setActivities]=useState<Activity[]>(()=>mergeBass(seed));const [loaded,setLoaded]=useState(false);const [anchor,setAnchor]=useState(planningStart);const [view,setView]=useState<View>('Month');const [filter,setFilter]=useState<Category|'All'>('All');const [editing,setEditing]=useState<Activity|null>(null);const [error,setError]=useState('');
+ const [page,setPage]=useState<Page>('Calendar');const [activities,setActivities]=useState<Activity[]>(()=>loadActivities(seed));const [loaded,setLoaded]=useState(false);const [anchor,setAnchor]=useState(planningStart);const [view,setView]=useState<View>('Month');const [filter,setFilter]=useState<Category|'All'>('All');const [editing,setEditing]=useState<Activity|null>(null);const [error,setError]=useState('');
  useEffect(()=>{try{const stored=plannerStorage().getItem(storageKey);if(stored){const savedActivities=JSON.parse(stored);if(Array.isArray(savedActivities)){
  const parsed=plannerStorage().getItem(fitnessMigrationKey)?savedActivities:migrateFitnessDates(savedActivities);
- const supplementMigration='chief-of-staff-learning-supplements-v08';if(!plannerStorage().getItem(supplementMigration)){const merged=mergeLearningActivities(parsed,learningSupplementSeed);parsed.splice(0,parsed.length,...merged);plannerStorage().setItem(storageKey,JSON.stringify(parsed));plannerStorage().setItem(supplementMigration,'1')}const projectMigration='chief-of-staff-ai-projects-v06';if(!plannerStorage().getItem(projectMigration)){for(const a of aiProjectSeed)if(!parsed.some((x:Activity)=>x.id===a.id))parsed.push(a);plannerStorage().setItem(storageKey,JSON.stringify(parsed));plannerStorage().setItem(projectMigration,'1')}const migration='chief-of-staff-learning-schedule-v05';if(!plannerStorage().getItem(migration)){const updated=parsed.map((a:Activity)=>a.id==='learn-1'&&a.start==='2026-12-07'&&a.end==='2026-12-31'?{...a,title:'AI Engineering',end:'2026-12-20',notes:'Chip Huyen'}:a);for(const a of seed.filter(a=>['learn-llm','learn-agentic','learn-fde','learn-production'].includes(a.id)))if(!updated.some((x:Activity)=>x.id===a.id))updated.push(a);plannerStorage().setItem(storageKey,JSON.stringify(updated));plannerStorage().setItem(migration,'1');setActivities(mergeBass(updated))}else setActivities(mergeBass(parsed))}}}catch{setError('Saved data could not be loaded.')}try{const saved=plannerStorage().getItem(progressKey);if(saved)setBassProgress(stopTimer({...emptyProgress(),...JSON.parse(saved)}));else {const prior=plannerStorage().getItem(previousProgressKey);if(prior)setBassProgress(rescheduleBassProgress(stopTimer({...emptyProgress(),...JSON.parse(prior)})))}}catch{setError('Bass progress could not be loaded.')}setLoaded(true)},[]);
+ const supplementMigration='chief-of-staff-learning-supplements-v08';if(!plannerStorage().getItem(supplementMigration)){const merged=mergeLearningActivities(parsed,learningSupplementSeed);parsed.splice(0,parsed.length,...merged);plannerStorage().setItem(storageKey,JSON.stringify(parsed));plannerStorage().setItem(supplementMigration,'1')}const projectMigration='chief-of-staff-ai-projects-v06';if(!plannerStorage().getItem(projectMigration)){for(const a of aiProjectSeed)if(!parsed.some((x:Activity)=>x.id===a.id))parsed.push(a);plannerStorage().setItem(storageKey,JSON.stringify(parsed));plannerStorage().setItem(projectMigration,'1')}const migration='chief-of-staff-learning-schedule-v05';if(!plannerStorage().getItem(migration)){const updated=parsed.map((a:Activity)=>a.id==='learn-1'&&a.start==='2026-12-07'&&a.end==='2026-12-31'?{...a,title:'AI Engineering',end:'2026-12-20',notes:'Chip Huyen'}:a);for(const a of seed.filter(a=>['learn-llm','learn-agentic','learn-fde','learn-production'].includes(a.id)))if(!updated.some((x:Activity)=>x.id===a.id))updated.push(a);plannerStorage().setItem(storageKey,JSON.stringify(updated));plannerStorage().setItem(migration,'1');setActivities(loadActivities(updated))}else setActivities(loadActivities(parsed))}}}catch{setError('Saved data could not be loaded.')}try{const saved=plannerStorage().getItem(progressKey);if(saved)setBassProgress(stopTimer({...emptyProgress(),...JSON.parse(saved)}));else {const prior=plannerStorage().getItem(previousProgressKey);if(prior)setBassProgress(rescheduleBassProgress(stopTimer({...emptyProgress(),...JSON.parse(prior)})))}}catch{setError('Bass progress could not be loaded.')}setLoaded(true)},[]);
  useEffect(()=>{if(loaded){try{plannerStorage().setItem(storageKey,JSON.stringify(activities));plannerStorage().setItem(fitnessMigrationKey,'1');plannerStorage().setItem('chief-of-staff-ai-projects-v06','1');plannerStorage().setItem('chief-of-staff-learning-supplements-v08','1')}catch{setError('Browser storage unavailable; changes may not persist.')}}},[activities,loaded]);
  useEffect(()=>{if(loaded){try{plannerStorage().setItem(progressKey,JSON.stringify(bassProgress))}catch{setError('Bass progress could not be saved.')}}},[loaded,bassProgress]);
  useEffect(()=>{if(loaded)setActivities(old=>old.map(a=>a.id.startsWith(bassKey)?{...a,completed:bassProgress.sessions[a.start]?.status==='completed'}:a))},[loaded,bassProgress]);
@@ -76,12 +80,16 @@ function Planner(){
   const query=new URLSearchParams(window.location.search);
   const id=currentBassId(query.get('activity')||'');
   const activity=activities.find(a=>a.id===id);
+  if(activity?.category==='Work Projects'){
+   setEditing(activity);
+   return;
+  }
   const workspace=activity?.category ?? pages.find(name=>name===query.get('workspace'));
   if(!workspace)return;
   setPage(workspace);
   if(activity){
    setLinkedId(activity.id);
-   if(activity.completed && (workspace==='Work Projects' || workspace==='AI Projects')){
+   if(activity.completed && workspace==='AI Projects'){
     setHiddenByPage(old=>({...old,[workspace]:false}));
    }
    if(workspace==='Bass')setBassDate(activity.start);
@@ -94,7 +102,7 @@ function Planner(){
   function refresh(event:StorageEvent){
    if(event.storageArea!==localStorage || !event.newValue)return;
    try{
-    if(event.key===storageKey)setActivities(mergeBass(JSON.parse(plannerStorage().getItem(storageKey) || '[]')));
+    if(event.key===storageKey)setActivities(loadActivities(JSON.parse(plannerStorage().getItem(storageKey) || '[]')));
     if(event.key===progressKey)setBassProgress({...emptyProgress(),...JSON.parse(plannerStorage().getItem(progressKey) || '{}')});
    }catch{setError('Updated activity or practice data could not be loaded.')}
   }
@@ -131,9 +139,10 @@ function Planner(){
  function shift(n:number){if(view==='Month'){const d=date(anchor);d.setUTCDate(1);d.setUTCMonth(d.getUTCMonth()+n);setAnchor(iso(d))}else setAnchor(add(anchor,n*(view==='Week'?7:1)))}
  function create(){setEditing({id:'',title:'',category:categories.includes(page as Category)?page as Category:filter==='All'?'Work Projects':filter,start:anchor,end:anchor,notes:'',completed:false,project:page==='AI Projects'?'NCAA Tournament':undefined})}
  const calendarItem=page==='Calendar' && editing?.id ? activities.find(a=>a.id===editing.id) : undefined;
+ const checklistItem=editing?.checklist?activities.find(a=>a.id===editing.id):undefined;
  const practiceItem=calendarItem?.id.startsWith(bassKey) ? calendarItem : undefined;
  function save(e:FormEvent){e.preventDefault();if(!editing||!editing.title.trim()||editing.end<editing.start)return;const a={...editing,title:editing.title.trim(),id:editing.id||crypto.randomUUID()};setActivities(old=>[...old.filter(x=>x.id!==a.id),{...a,completed:old.find(x=>x.id===a.id)?.completed??a.completed}]);setEditing(null)}
- function toggle(id:string){if(id.startsWith(bassKey)){const d=id.slice(bassKey.length);setBassProgress(p=>setSessionCompletion(p,d,p.sessions[d]?.status!=='completed'));return}setActivities(old=>old.map(a=>a.id===id?{...a,completed:!a.completed}:a))}
+ function toggle(id:string){if(id.startsWith(bassKey)){const d=id.slice(bassKey.length);setBassProgress(p=>setSessionCompletion(p,d,p.sessions[d]?.status!=='completed'));return}setActivities(old=>old.map(a=>a.id!==id?a:a.checklist?toggleDay(a):{...a,completed:!a.completed}))}
  const monthFirst=anchor.slice(0,7)+'-01';const first=weekStart(monthFirst);const nextMonth=date(monthFirst);nextMonth.setUTCMonth(nextMonth.getUTCMonth()+1);const last=add(iso(nextMonth),-1);const weekCount=Math.ceil((days(first,last)+1)/7);
  function weekRow(start:string){const end=add(start,6);const events=visible.filter(a=>overlaps(a,start,end)).sort((a,b)=>a.start.localeCompare(b.start)||a.title.localeCompare(b.title));return <div className="calendar-week" key={start}><div className="day-grid">{Array.from({length:7},(_,i)=>{const d=add(start,i);return <button key={d} className={'day-cell '+(view==='Month'&&d.slice(0,7)!==anchor.slice(0,7)?'muted ':'')+(d===anchor?'selected':'')} onClick={()=>setAnchor(d)} aria-label={fmt(d,{dateStyle:'full'})}>{date(d).getUTCDate()}</button>})}</div><div className="event-grid">{events.map(a=><button key={a.id} className={'event '+(a.completed?'done':'')} style={{...tint(a.category),gridColumn:`${Math.max(0,days(start,a.start))+1} / ${Math.min(6,days(start,a.end))+2}`}} onClick={()=>openActivity(a)} title={a.title}>{a.title}</button>)}</div></div>}
  function task(a:Activity){return <div className="task" key={a.id}><input type="checkbox" checked={a.completed} onChange={()=>toggle(a.id)} aria-label={'Complete '+a.title}/><button className="task-text" onClick={()=>openActivity(a)}><span className={a.completed?'done':''}>{a.title}</span><small><i className="dot" style={{background:colors[a.category]}}/>{a.category}</small></button></div>}
@@ -151,7 +160,8 @@ function Planner(){
    <button className="secondary" type="submit">Add to roadmap</button>
   </form>
  </details>}</section>:page==='School'?<School/>:page==='AI Projects'?<><AIProjects activities={activities} hideFinished={hideFinished} onEdit={setEditing}/><ProjectBacklog/></>:page==='Fitness'?<Fitness activities={activities} initialActivityId={linkedId}/>:page==='Diet'?<Diet/>:page==='AI Learning'?<Learning hideFinished={hideFinished} initialActivityId={linkedId}/>:page==='Bass'?<Bass key={bassDate} progress={bassProgress} setProgress={setBassProgress} activities={activities} initialDate={bassDate} ready={loaded}/>:<section className="panel category-panel"><h2>Activities</h2>{workspaceTasks.map(a=><article key={a.id} className="activity-row" style={tint(a.category)}><input type="checkbox" checked={a.completed} onChange={()=>toggle(a.id)} aria-label={'Complete '+a.title}/><button id={'activity-'+a.id} onClick={()=>openActivity(a)}><strong className={a.completed?'done':''}>{a.title}</strong><span>{a.notes}</span></button><span className="activity-date">{fmt(a.start)} – {fmt(a.end)}</span></article>)}{!workspaceTasks.length&&<div className="empty"><p>{hideFinished?'No unfinished activities.':'No activities defined yet.'}</p><button className="secondary" onClick={create}>Add activity</button></div>}</section>}
- </main>{practiceItem?<div className="overlay" onClick={()=>setEditing(null)}>
+ </main>{checklistItem?<FullChecklistDialog activity={checklistItem} onClose={()=>setEditing(null)}
+   onCheck={(name,done)=>setActivities(old=>old.map(a=>a.id===checklistItem.id?setRowDone(a,name,done):a))}/>:practiceItem?<div className="overlay" onClick={()=>setEditing(null)}>
   <section className="dialog" role="dialog" aria-modal="true" aria-label={practiceItem.title} onClick={e=>e.stopPropagation()}>
    <div className="toolbar"><h2>{practiceItem.title}</h2><button type="button" className="secondary" onClick={()=>setEditing(null)}>Close</button></div>
    <p>{fmt(practiceItem.start,{dateStyle:'full'})}</p><p>{practiceItem.notes}</p>
