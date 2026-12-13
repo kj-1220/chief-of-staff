@@ -47,7 +47,7 @@ Next.js App Router, React, TypeScript and CSS. The root page owns navigation, ac
 
 ## Bass practice
 
-Open a Bass calendar entry or choose a date in the workspace. Ten two-week blocks and a final assessment week cover 147 days. Each daily routine includes Fretboard (12 minutes), Fingerstyle (12), Pick (12), Slap (10) and Applied Theory (14).
+Open a Bass calendar entry or choose a date in the workspace. Ten two-week blocks cover 140 daily sessions from February 28 through July 17, 2027. Each daily routine includes Fretboard (12 minutes), Fingerstyle (12), Pick (12), Slap (10) and Applied Theory (14).
 
 Select a fret to hear its pitch, follow the four-string tablature, or reveal a worked theory answer. The metronome remembers the BPM for each subject within a block. Marking a section complete adds its planned minutes to the daily total. Completing all five sections checks off the calendar session. You can also mark or reopen the whole session from the calendar.
 
@@ -57,7 +57,7 @@ Earlier task notes, elapsed times and tempos remain in browser storage. The curr
 
 Data is stored in browser localStorage, scoped to the deployment origin and browser profile. It is not automatically synchronized across devices. Clearing site data deletes local progress. Back up browser storage before replacing a deployment.
 
-Shared activities use `chief-of-staff-activities-v1`; Bass progress uses `chief-of-staff-bass-progress-v1`. Current task IDs start with `v3:`. Earlier logs keep their original IDs. The existing daily calendar ID `bass-practice:local:YYYY-MM-DD` is retained, with session completion synchronized both ways. The import only replaces untouched generated Bass notes; user-edited notes are preserved. Other workspaces retain their original storage keys: `chief-of-staff-fitness-weights-v2`, `chief-of-staff-diet-groceries-v1`, `chief-of-staff-learning-v1`, and `chief-of-staff-project-backlog-v1`. The standalone design preview used its own storage and its sample entries are not imported.
+Shared activities use `chief-of-staff-activities-v1`; Bass progress uses `chief-of-staff-bass-progress-v2`. Current task IDs start with `v3:`. Earlier logs keep their original IDs. Earlier daily calendar entries migrate by lesson day to `bass-practice:2027:YYYY-MM-DD`, with session completion synchronized both ways. The import only replaces untouched generated Bass notes; user-edited notes are preserved. Other workspaces retain their original storage keys: `chief-of-staff-fitness-weights-v2`, `chief-of-staff-diet-groceries-v1`, `chief-of-staff-learning-v1`, and `chief-of-staff-project-backlog-v1`. The standalone design preview used its own storage and its sample entries are not imported.
 
 ## Checks and deployment
 

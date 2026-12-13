@@ -1,5 +1,6 @@
 import type {Attempt} from './bass-tools';
-export const progressKey='chief-of-staff-bass-progress-v1';
+export const previousProgressKey='chief-of-staff-bass-progress-v1';
+export const progressKey='chief-of-staff-bass-progress-v2';
 export type DrillLog={baseline?:number|null;cleanTakes?:number|null;result?:string};
 export type TaskLog={drills?:Record<string,DrillLog>;done?:boolean;seconds?:number;notes?:string;result?:string;technique?:string;subdivision?:string;baseline?:number;working?:number;cleanTakes?:number;accepted?:number};
 export type SessionLog={status?:'planned'|'in_progress'|'completed'|'skipped';notes?:string;recording?:string;tasks?:Record<string,TaskLog>;metrics?:Record<string,number|null>};

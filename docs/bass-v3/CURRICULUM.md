@@ -4,7 +4,7 @@
 
 Notation: E8 = E string fret 8; r = rest; ~ = sustain; x = muted attack; T = thumb, P = pop. All fretboard names may use enharmonic spellings; use the written noteNames for harmonic spelling.
 
-## 1. Complete neck; major/minor tonal vocabulary | 2026-12-07–2026-12-20
+## 1. Complete neck; major/minor tonal vocabulary | 2027-02-28–2027-03-13
 
 ### Fretboard · 12 min
 
@@ -444,7 +444,7 @@ Use the eight-bar Em chart. Play version A (chord members), then version B (appr
 - [musictheory.net — free lessons](https://www.musictheory.net/lessons) — Specific lessons on scales, key signatures, chords, rhythm, inversions and nonharmonic tones.
 - [Open Music Theory — free textbook](https://openmusictheory.github.io/contents.html) — Notation, scales, intervals, harmony and voice leading; reference by topic.
 
-## 2. Intervals, lateral movement and articulation | 2026-12-21–2027-01-03
+## 2. Intervals, lateral movement and articulation | 2027-03-14–2027-03-27
 
 ### Fretboard · 12 min
 
@@ -1515,7 +1515,7 @@ Play the Bb chart’s two complete versions. For a new version, replace one note
 - [Open Music Theory — free textbook](https://openmusictheory.github.io/contents.html) — Notation, scales, intervals, harmony and voice leading; reference by topic.
 - [musictheory.net — Specific intervals](https://www.musictheory.net/lessons/31) — Correct interval naming with letter distance and semitone distance.
 
-## 3. Pentatonic, blues and scalar sequences | 2027-01-04–2027-01-17
+## 3. Pentatonic, blues and scalar sequences | 2027-03-28–2027-04-10
 
 ### Fretboard · 12 min
 
@@ -2024,7 +2024,7 @@ Play the chart’s roots first, then both complete worked lines. Write a new eig
 - [musictheory.net — free lessons](https://www.musictheory.net/lessons) — Specific lessons on scales, key signatures, chords, rhythm, inversions and nonharmonic tones.
 - [Open Music Theory — free textbook](https://openmusictheory.github.io/contents.html) — Notation, scales, intervals, harmony and voice leading; reference by topic.
 
-## 4. Triads, inversions and position playing | 2027-01-18–2027-01-31
+## 4. Triads, inversions and position playing | 2027-04-11–2027-04-24
 
 ### Fretboard · 12 min
 
@@ -2535,7 +2535,7 @@ Play the printed inversion chart. Say each indicated bass pitch and chord name b
 - [Open Music Theory — free textbook](https://openmusictheory.github.io/contents.html) — Notation, scales, intervals, harmony and voice leading; reference by topic.
 - [Open Music Theory — Triads and seventh chords](https://openmusictheory.github.io/triads.html) — Chord construction, quality and Roman numerals.
 
-## 5. Sixteenth-note placement and seventh-chord vocabulary | 2027-02-01–2027-02-14
+## 5. Sixteenth-note placement and seventh-chord vocabulary | 2027-04-25–2027-05-08
 
 ### Fretboard · 12 min
 
@@ -2998,7 +2998,7 @@ Play version A with quarter notes and identify each seventh. For the second pass
 - [Open Music Theory — free textbook](https://openmusictheory.github.io/contents.html) — Notation, scales, intervals, harmony and voice leading; reference by topic.
 - [Open Music Theory — Triads and seventh chords](https://openmusictheory.github.io/triads.html) — Chord construction, quality and Roman numerals.
 
-## 6. Diatonic harmony and modal positions | 2027-02-15–2027-02-28
+## 6. Diatonic harmony and modal positions | 2027-05-09–2027-05-22
 
 ### Fretboard · 12 min
 
@@ -3578,7 +3578,7 @@ Use the first four bars as a D-Dorian/G-Mixolydian vamp. Make D and G sound like
 - [Open Music Theory — free textbook](https://openmusictheory.github.io/contents.html) — Notation, scales, intervals, harmony and voice leading; reference by topic.
 - [Open Music Theory — Triads and seventh chords](https://openmusictheory.github.io/triads.html) — Chord construction, quality and Roman numerals.
 
-## 7. Approach notes, syncopation and phrase construction | 2027-03-01–2027-03-14
+## 7. Approach notes, syncopation and phrase construction | 2027-05-23–2027-06-05
 
 ### Fretboard · 12 min
 
@@ -4566,7 +4566,7 @@ Use the supplied standard 12-bar E blues chart. Play the chord-tone version and 
 - [Open Music Theory — free textbook](https://openmusictheory.github.io/contents.html) — Notation, scales, intervals, harmony and voice leading; reference by topic.
 - [Open Music Theory — Triads and seventh chords](https://openmusictheory.github.io/triads.html) — Chord construction, quality and Roman numerals.
 
-## 8. Upper-register melody and pedal tones | 2027-03-15–2027-03-28
+## 8. Upper-register melody and pedal tones | 2027-06-06–2027-06-19
 
 ### Fretboard · 12 min
 
@@ -5445,7 +5445,7 @@ Use Bm–G–D–A over eight bars. First play the two worked lines. Then write 
 - [Open Music Theory — free textbook](https://openmusictheory.github.io/contents.html) — Notation, scales, intervals, harmony and voice leading; reference by topic.
 - [Open Music Theory — Triads and seventh chords](https://openmusictheory.github.io/triads.html) — Chord construction, quality and Roman numerals.
 
-## 9. Voice leading, inversions and rhythmic variation | 2027-03-29–2027-04-11
+## 9. Voice leading, inversions and rhythmic variation | 2027-06-20–2027-07-03
 
 ### Fretboard · 12 min
 
@@ -5949,7 +5949,7 @@ Use the descending-bass chart. Play the two worked lines and then create another
 - [Open Music Theory — free textbook](https://openmusictheory.github.io/contents.html) — Notation, scales, intervals, harmony and voice leading; reference by topic.
 - [Open Music Theory — Triads and seventh chords](https://openmusictheory.github.io/triads.html) — Chord construction, quality and Roman numerals.
 
-## 10. Sixteen-bar musical form and complete performances | 2027-04-12–2027-04-25
+## 10. Sixteen-bar musical form and complete performances | 2027-07-04–2027-07-17
 
 ### Fretboard · 12 min
 
@@ -6928,19 +6928,3 @@ Use the complete sixteen-bar Am chart. Bars 1–4 state an identifiable rhythmic
 - [musictheory.net — free lessons](https://www.musictheory.net/lessons) — Specific lessons on scales, key signatures, chords, rhythm, inversions and nonharmonic tones.
 - [Open Music Theory — free textbook](https://openmusictheory.github.io/contents.html) — Notation, scales, intervals, harmony and voice leading; reference by topic.
 - [Open Music Theory — Triads and seventh chords](https://openmusictheory.github.io/triads.html) — Chord construction, quality and Roman numerals.
-
-## Final week
-
-2027-04-26 — Revisit the two-octave major scales and the complete three technical studies. (Block b01)
-
-2027-04-27 — Use the pentatonic/blues sheets and full studies. (Block b03)
-
-2027-04-28 — Use the triad, inversion and position work. (Block b04)
-
-2027-04-29 — Use the seventh-chord and sixteenth-note work. (Block b05)
-
-2027-04-30 — Use the modal studies. (Block b06)
-
-2027-05-01 — Use the upper-register melodic studies. (Block b08)
-
-2027-05-02 — Perform the complete sixteen-bar composition. (Block b10)

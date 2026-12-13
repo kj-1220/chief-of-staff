@@ -30,7 +30,7 @@ const {
   studyTempo,
   tempoMap,
 } = m.exports;
-const date = '2026-12-07',
+const date = '2027-02-28',
   fresh = () => ({ sessions: {}, songs: {}, attempts: [], tempos: {} });
 test('approved study data and embedded renderer contain identical curriculum', () => {
   const html = fs.readFileSync(
@@ -40,8 +40,19 @@ test('approved study data and embedded renderer contain identical curriculum', (
   const start = html.indexOf('const data=') + 11,
     end = html.indexOf(';const $=', start);
   assert.deepEqual(JSON.parse(html.slice(start, end)), study);
-  assert.equal(studyPeriods.length, 11);
-  assert.equal(studyDates.size, 147);
+  assert.equal(studyPeriods.length, 10);
+  assert.equal(studyDates.size, 140);
+  assert.equal(studyPeriods.at(-1).end, '2027-07-17');
+  let day=Date.parse(date+'T12:00:00Z');
+  for(const block of studyPeriods){
+    assert.equal(block.dates.length,14);
+    assert.equal(block.start,block.dates[0]);
+    assert.equal(block.end,block.dates.at(-1));
+    for(const d of block.dates){
+      assert.equal(d,new Date(day).toISOString().slice(0,10));
+      day+=86400000;
+    }
+  }
   assert.equal(
     Object.values(study.tracks).reduce((a, b) => a + b),
     60,
@@ -95,11 +106,11 @@ test('BPM persists by block and technique, without modifying legacy tempos', () 
   let p = fresh();
   p.tempos.legacy = 95;
   p = studyTempo(p, date, 'Pick', 105);
-  assert.equal(tempoMap(p)['2026-12-08|Pick'], 105);
+  assert.equal(tempoMap(p)['2027-03-01|Pick'], 105);
   assert.equal(tempoMap(p)[date + '|Slap'], undefined);
-  assert.equal(tempoMap(p)['2026-12-21|Pick'], undefined);
+  assert.equal(tempoMap(p)['2027-03-14|Pick'], undefined);
   assert.equal(p.tempos.legacy, 95);
   assert.equal(p.tempos[studyTaskId(date, 'Pick')], 105);
   assert.equal(studyTempo(p, date, 'Pick', NaN), p);
-  assert.equal(completeStudy(p, '2027-06-01', 'Pick', true), p);
+  assert.equal(completeStudy(p, '2027-07-18', 'Pick', true), p);
 });

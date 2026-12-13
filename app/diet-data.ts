@@ -1,12 +1,11 @@
+import {fitnessPhases} from './data';
 export type Food = [string,string,number,number,number,number];
 export type Recipe = {ingredients:string[];steps:string[];servings:number};
 export type Meal = {foods:Food[];recipe?:Recipe};
-export type DietPhase = {id:string;name:string;date:string;meals:Meal[];groceries:[string,string,string][]};
-export const dietPhases:DietPhase[] = [
+export type DietPhase = {id:string;meals:Meal[];groceries:[string,string,string][]};
+const mealPlans:DietPhase[] = [
   {
     "id": "fitness-2",
-    "name": "Arin Babian · Block A",
-    "date": "Dec 21 – Jan 24",
     "meals": [
       {
         "foods": [
@@ -28,23 +27,39 @@ export const dietPhases:DietPhase[] = [
           ],
           [
             "Hard-boiled eggs",
-            "2 eggs",
-            156,
-            12.6,
-            1.2,
-            10.6
+            "3 eggs",
+            234,
+            18.9,
+            1.8,
+            15.9
+          ],
+          [
+            "Strawberries",
+            "1 cup, halved",
+            49,
+            1,
+            11.7,
+            0.5
+          ],
+          [
+            "Whey protein",
+            "1 scoop",
+            120,
+            24,
+            3,
+            1
           ]
         ]
       },
       {
         "foods": [
           [
-            "Tuna in water",
-            "2 cans",
-            200,
-            44,
+            "Tuna",
+            "1 can",
+            100,
+            22,
             0,
-            2
+            1
           ],
           [
             "Seasoned potato",
@@ -124,8 +139,8 @@ export const dietPhases:DietPhase[] = [
     "groceries": [
       [
         "Protein & dairy",
-        "Canned tuna",
-        "14 cans"
+        "Tuna",
+        "7 cans"
       ],
       [
         "Protein & dairy",
@@ -135,7 +150,7 @@ export const dietPhases:DietPhase[] = [
       [
         "Protein & dairy",
         "Eggs",
-        "14"
+        "21"
       ],
       [
         "Protein & dairy",
@@ -146,6 +161,11 @@ export const dietPhases:DietPhase[] = [
         "Protein & dairy",
         "Unsweetened almond milk",
         "7 cups"
+      ],
+      [
+        "Produce",
+        "Strawberries",
+        "7 cups, halved"
       ],
       [
         "Produce",
@@ -170,7 +190,7 @@ export const dietPhases:DietPhase[] = [
       [
         "Grains & pantry",
         "Whey protein",
-        "7 scoops"
+        "14 scoops"
       ],
       [
         "Grains & pantry",
@@ -186,8 +206,6 @@ export const dietPhases:DietPhase[] = [
   },
   {
     "id": "fitness-3",
-    "name": "45/45 Shred",
-    "date": "Jan 25 – Feb 21",
     "meals": [
       {
         "foods": [
@@ -542,8 +560,6 @@ export const dietPhases:DietPhase[] = [
   },
   {
     "id": "fitness-5",
-    "name": "Arin Babian · Block B",
-    "date": "Mar 1 – Apr 4",
     "meals": [
       {
         "foods": [
@@ -899,8 +915,6 @@ export const dietPhases:DietPhase[] = [
   },
   {
     "id": "fitness-6",
-    "name": "Arin Babian · Block C",
-    "date": "Apr 5 – May 2",
     "meals": [
       {
         "foods": [
@@ -1237,4 +1251,10 @@ export const dietPhases:DietPhase[] = [
     ]
   }
 ];
+// The Full phase uses the former Block A meals; Phase 1 uses the former Shred meals.
+export const dietPhases=fitnessPhases.map(phase=>{
+ const plan=mealPlans.find(p=>p.id===phase.id);
+ if(!plan)throw new Error('Missing meal plan for '+phase.id);
+ return {...plan,name:phase.title,start:phase.start,end:phase.end};
+});
 export const totals=(foods:Food[])=>[2,3,4,5].map(i=>Math.round(foods.reduce((sum,row)=>sum+Number(row[i]),0)*10)/10);

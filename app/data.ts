@@ -3,15 +3,18 @@ import {learnGenAI,legalModules} from './learning-supplements';
 export const categories = ['Work Projects','AI Projects','AI Learning','Fitness','Diet','Bass'] as const;
 export type Category = typeof categories[number];
 export const colors: Record<Category,string> = {'Work Projects':'#668ac5','AI Projects':'#439da8','AI Learning':'#9178bf',Fitness:'#4b9c79',Diet:'#c99b4e',Bass:'#bd7995'};
-export type Activity = {id:string; title:string; category:Category; start:string; end:string; notes:string; completed:boolean; project?:string};
+export type Activity = {id:string; title:string; category:Category; start:string; end:string; notes:string; completed:boolean; onCalendar?:boolean; onRoadmap?:boolean; project?:string; workout?:{phaseId:string;name:string}};
 export const planningStart='2026-12-07', planningEnd='2027-05-02';
+export const fitnessPhases = [
+ {id:'fitness-2',title:'75Hard Full',start:'2026-12-13',end:'2027-02-25',notes:'6-day split'},
+ {id:'fitness-3',title:'75 Hard Phase 1',start:'2027-03-08',end:'2027-04-06',notes:'4-day split'},
+ {id:'fitness-5',title:'75 Hard Phase 2',start:'2027-04-12',end:'2027-05-11',notes:'5-day split'},
+ {id:'fitness-6',title:'75 Hard Phase 3',start:'2027-05-17',end:'2027-06-15',notes:'5-day split'},
+];
 export const seed:Activity[] = [
+ ...fitnessPhases.map(p=>[p.id,p.title,'Fitness',p.start,p.end,p.notes]),
  ['fitness-1','Cut and clean','Fitness','2026-12-07','2026-12-20','Training schedule not specified'],
- ['fitness-3','Arin Babian — Block A','Fitness','2026-12-21','2027-01-24','4-day split'],
- ['fitness-2','45/45 Shred','Fitness','2027-01-25','2027-02-21','6-day split'],
  ['fitness-4','Florida','Fitness','2027-02-22','2027-02-28','Travel; training schedule not specified'],
- ['fitness-5','Arin Babian — Block B','Fitness','2027-03-01','2027-04-04','5-day split'],
- ['fitness-6','Arin Babian — Block C','Fitness','2027-04-05','2027-05-02','5-day split'],
  ...courses.map(c=>[c.id,c.name,'AI Learning',c.start,c.end,c.author]),
  ['learn-2','Codex optimization','AI Learning','2026-12-07','2026-12-31','Audit, clean up and optimize harness; proposed dates'],
  ['learn-3','Claude Code optimization','AI Learning','2026-12-07','2026-12-31','Audit, clean up and optimize harness; proposed dates'],
@@ -34,18 +37,15 @@ seed.push(...aiProjectSeed);
 export function migrateFitnessDates(activities:Activity[]):Activity[]{
  return activities.map(activity=>{
   if(activity.category!=='Fitness')return activity;
-  const oldDatesMatch =
-   (activity.id==='fitness-2' && activity.start==='2026-12-21' && activity.end==='2027-01-24') ||
-   (activity.id==='fitness-3' && activity.start==='2027-01-25' && activity.end==='2027-02-21');
-  if(!oldDatesMatch)return activity;
-  const phase=seed.find(item=>item.id===activity.id)!;
-  return {...activity,start:phase.start,end:phase.end};
+  const phase=fitnessPhases.find(p=>p.id===activity.id);
+  if(!phase)return activity;
+  return {...activity,title:phase.title,start:phase.start,end:phase.end,completed:false};
  });
 }
 export function date(s:string){return new Date(s+'T12:00:00Z')}
 export function iso(d:Date){return d.toISOString().slice(0,10)}
 export function add(s:string,n:number){const d=date(s);d.setUTCDate(d.getUTCDate()+n);return iso(d)}
 export function days(a:string,b:string){return Math.round((date(b).getTime()-date(a).getTime())/86400000)}
-export function weekStart(s:string){return add(s,-((date(s).getUTCDay()+6)%7))}
+export function weekStart(s:string){return add(s,-date(s).getUTCDay())}
 export function overlaps(a:Activity,start:string,end:string){return a.start<=end&&a.end>=start}
 export function fmt(s:string,opts:Intl.DateTimeFormatOptions={month:'short',day:'numeric'}){return date(s).toLocaleDateString('en-US',{...opts,timeZone:'UTC'})}

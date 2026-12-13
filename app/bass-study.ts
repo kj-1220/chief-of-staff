@@ -9,7 +9,7 @@ export const tracks = [
   'Theory',
 ] as const;
 export type StudyTrack = (typeof tracks)[number];
-export const studyPeriods = [...data.blocks, data.finalWeek];
+export const studyPeriods = data.blocks;
 export const studyDates = new Set(studyPeriods.flatMap((b) => b.dates));
 export function studyTaskId(date: string, track: StudyTrack) {
   const b = studyPeriods.find((p) => p.dates.includes(date));

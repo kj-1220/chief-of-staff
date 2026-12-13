@@ -37,7 +37,7 @@ const {
   revisedTaskIds,
   tabText,
 } = load('bass-curriculum');
-const { bassSeed, mergeBass } = load('bass-data');
+const { bassSeed, mergeBass, rescheduleBassProgress } = load('bass-data');
 const { emptyProgress, toggleTaskTimer, stopTimer, sessionSeconds } =
   load('bass-progress');
 test('revised blocks cover all 147 practice dates and keep all three techniques daily', () => {
@@ -54,7 +54,6 @@ test('revised blocks cover all 147 practice dates and keep all three techniques 
       periods.filter((p) => date >= p.start && date <= p.end).length,
       1,
     );
-    assert.equal(bassSeed[i].start, date);
     d.setUTCDate(d.getUTCDate() + 1);
   }
   assert.equal(routineIndex('2027-05-03'), -1);
@@ -110,22 +109,36 @@ test('new task timers are included in elapsed time without overwriting legacy ta
   assert.equal(p.sessions[date].tasks[id].seconds, 30);
   assert.equal(p.sessions[date].tasks.legacy.notes, 'preserve');
 });
-test('revised calendar import is repeatable and preserves edited notes', () => {
-  const seed = { ...bassSeed[0], notes: 'personal note', completed: true };
-  const oldSession = {
-    ...bassSeed[1],
-    notes: 'Recovering control · Establish clean working tempos and learn principal pattern. · 60 minutes',
-    completed: true,
+test('reschedule moves overlapping dates by lesson, removes review, and preserves personal edits', () => {
+  const old = (date,notes)=>({...bassSeed[0], id:'bass-practice:local:'+date, start:date,end:date,notes,completed:true,onCalendar:false});
+  const other = {id:'personal-bass-activity',category:'Bass'};
+  const rows = mergeBass([
+    old('2026-12-07','personal note'),old('2026-12-08',periods[0].title+' · Guided practice · 60 minutes'),
+    old('2027-02-28','later lesson'),old('2027-05-02','review'),other,
+  ]);
+  assert.equal(rows.length,141);
+  assert.equal(rows[0].start,'2027-02-28');
+  assert.equal(rows[0].notes,'personal note');
+  assert.equal(rows[0].completed,false);
+  assert.equal(rows[1].notes,bassSeed[1].notes);
+  assert.equal(rows[2].start,'2027-05-22');
+  assert.equal(rows[2].notes,'later lesson');
+  assert(rows.includes(other));
+  assert(rows.filter(a=>a!==other).every(a=>a.onCalendar&&!a.onRoadmap));
+  assert.deepEqual(mergeBass(rows),rows);
+  assert.deepEqual(mergeBass([...rows,old('2026-12-07','stale tab')]),rows);
+});
+test('session progress moves with the lesson through overlapping calendar dates',()=>{
+  const previous=emptyProgress();
+  previous.sessions={
+    '2026-12-07':{status:'completed',tasks:{'2026-12-07-warmup':{seconds:80,done:true}}},
+    '2027-02-28':{notes:'later lesson'},'2027-04-28':{notes:'review'},
   };
-  const v2Session = {
-    ...bassSeed[2],
-    notes: periods[0].title + ' · Guided practice · 60 minutes',
-    completed: true,
-  };
-  const a = mergeBass([seed, oldSession, v2Session]);
-  assert.equal(a.length, 147);
-  assert.deepEqual(a[0], seed);
-  assert.deepEqual(mergeBass(a), a);
-  assert.deepEqual(a[1], { ...oldSession, notes: bassSeed[1].notes });
-  assert.deepEqual(a[2], { ...v2Session, notes: bassSeed[2].notes });
+  const migrated=rescheduleBassProgress(previous);
+  assert.equal(migrated.sessions['2027-02-28'].status,'planned');
+  assert.equal(migrated.sessions['2027-02-28'].tasks['2027-02-28-warmup'].done,false);
+  assert.equal(migrated.sessions['2027-02-28'].tasks['2027-02-28-warmup'].seconds,80);
+  assert.equal(migrated.sessions['2027-05-22'].notes,'later lesson');
+  assert.equal(Object.keys(migrated.sessions).length,2);
+  assert.equal(previous.sessions['2027-04-28'].notes,'review');
 });

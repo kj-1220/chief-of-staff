@@ -1,6 +1,6 @@
 import {periods} from './bass-curriculum';
 import studyData from './bass-study-data.json';
-const studyPeriods=[...studyData.blocks,studyData.finalWeek];
+import type {BassProgress} from './bass-progress';
 import rawSessions from '../bass-practice-module/data/daily_sessions.json';
 import rawBlocks from '../bass-practice-module/data/training_blocks.json';
 import exercises from '../bass-practice-module/data/exercises.json';
@@ -13,11 +13,52 @@ export type SeedSession={id:string;date:string;block_id:string;day_in_block:numb
 export type Block={id:string;title:string;start_date:string;end_date:string;exercise_ids?:string[];song_ids:string[];week_1?:string;week_2?:string;advancement:string};
 export const sessions:SeedSession[]=rawSessions; export const blocks:Block[]=rawBlocks;
 export {exercises,songs,assessments,rhythms};
-export const bassKey='bass-practice:local:';
-const legacySeed:Activity[]=sessions.map(s=>({id:bassKey+s.date,title:'Bass practice',category:'Bass',start:s.date,end:s.date,notes:`${blocks.find(b=>b.id===s.block_id)?.title} · ${s.focus} · 60 minutes`,completed:false}));
-const v2Seed:Activity[]=legacySeed.map(a=>({...a,notes:`${periods.find(b=>a.start>=b.start&&a.start<=b.end)?.title} · Guided practice · 60 minutes`}));
-export const bassSeed:Activity[]=legacySeed.map(a=>({...a,notes:`${studyPeriods.find(b=>a.start>=b.start&&a.start<=b.end)?.title} · Guided practice · 60 minutes`}));
-export function mergeBass(activities:Activity[]){const ids=new Set(activities.map(a=>a.id));return [...activities.map(a=>{const old=legacySeed.find(x=>x.id===a.id),next=bassSeed.find(x=>x.id===a.id);return old&&next&&(a.notes===old.notes||a.notes===v2Seed.find(x=>x.id===a.id)?.notes)?{...a,notes:next.notes}:a}),...bassSeed.filter(a=>!ids.has(a.id))]}
+export const bassKey='bass-practice:2027:';
+const previousBassKey='bass-practice:local:';
+export const bassSeed:Activity[]=studyData.blocks.flatMap(block=>block.dates.map(date=>({
+  id:bassKey+date,title:'Bass practice',category:'Bass' as const,start:date,end:date,
+  notes:block.title+' · Guided practice · 60 minutes',completed:false,onCalendar:true,onRoadmap:false,
+})));
+
+// The earlier plan included seven review days after the ten blocks.
+const previousDayIndex=new Map(sessions.map((session,i)=>[session.date,i]));
+export function currentBassId(id:string){
+  if(!id.startsWith(previousBassKey))return id;
+  const i=previousDayIndex.get(id.slice(previousBassKey.length));
+  return i===undefined?id:bassSeed[i]?.id;
+}
+export function mergeBass(activities:Activity[]){
+  const ids=new Set(activities.map(a=>a.id));
+  const result:Activity[]=[];
+  for(const a of activities){
+    const id=currentBassId(a.id);
+    if(id===a.id){result.push(a);continue}
+    if(!id||ids.has(id))continue;
+    const i=previousDayIndex.get(a.id.slice(previousBassKey.length))!;
+    const scheduled=bassSeed[i],original=sessions[i];
+    const originalNotes=blocks.find(b=>b.id===original.block_id)?.title+' · '+original.focus+' · 60 minutes';
+    const revisedNotes=periods.find(b=>original.date>=b.start&&original.date<=b.end)?.title+' · Guided practice · 60 minutes';
+    const notes=a.notes===originalNotes||a.notes===revisedNotes?scheduled.notes:a.notes;
+    result.push({...a,...scheduled,title:a.title,notes});
+    ids.add(id);
+  }
+  return [...result,...bassSeed.filter(a=>!ids.has(a.id))];
+}
+
+export function rescheduleBassProgress(previous:BassProgress):BassProgress{
+  const logs:BassProgress['sessions']={};
+  for(const [oldDate,log] of Object.entries(previous.sessions)){
+    const index=previousDayIndex.get(oldDate);
+    if(index===undefined){logs[oldDate]=log;continue}
+    const date=bassSeed[index]?.start;
+    if(!date)continue;
+    const tasks=log.tasks && Object.fromEntries(Object.entries(log.tasks).map(([id,value])=>[
+      id.startsWith(oldDate+'-')?date+id.slice(oldDate.length):id,value.done?{...value,done:false}:value,
+    ]));
+    logs[date]={...log,status:'planned',...(tasks && {tasks})};
+  }
+  return {...previous,sessions:logs};
+}
 export const pitches=['C','C#','D','D#','E','F','F#','G','G#','A','A#','B'];
 export const strings=[{name:'G',midi:43},{name:'D',midi:38},{name:'A',midi:33},{name:'E',midi:28}];
 export function pitch(midi:number){return pitches[((midi%12)+12)%12]}
