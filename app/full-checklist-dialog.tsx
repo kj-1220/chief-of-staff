@@ -5,6 +5,7 @@ import {fmt, type Activity} from './data';
 import {duration, sections, type Section} from './full-checklist';
 import {cleanTasks} from './full-checklist-clean';
 import {aiProjectTasks} from './full-checklist-ai-project';
+import {aiLearnTasks} from './full-checklist-ai-learn';
 import {workAiTasks} from './full-checklist-work-ai';
 
 type Props = {
@@ -54,6 +55,7 @@ export default function FullChecklistDialog({activity, onCheck, onClose}: Props)
           if (name === 'Fitness') task = activity.workout?.name;
           if (name === 'Clean') task = cleanTasks[activity.start] ?? task;
           if (name === 'AI Project') task = aiProjectTasks[activity.start];
+          if (name === 'AI Learn') task = aiLearnTasks[activity.start] ?? task;
           if (name === 'Work AI') task = workAiTasks[activity.start] ?? task;
           return <tr key={name} className={row?.done ? 'checked-row' : undefined}>
             <td className="check-cell"><label><input type="checkbox" checked={!!row?.done}
