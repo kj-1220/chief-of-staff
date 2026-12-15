@@ -1,0 +1,116 @@
+.wardrobe-panel { overflow: hidden; }
+.wardrobe-filters {
+  container-type: inline-size;
+  padding: 4px 18px 0;
+  border-bottom: 1px solid #dce3eb;
+}
+.wardrobe-filter-group {
+  display: grid;
+  grid-template-columns: 68px minmax(0, 1fr);
+  align-items: baseline;
+  gap: 12px;
+  padding: 10px 0;
+}
+.wardrobe-filter-group + .wardrobe-filter-group { border-top: 1px solid #edf0f3; }
+.wardrobe-filter-group h3 { font-size: 13px; font-weight: 650; color: #34445b; }
+.wardrobe-filter-options { display: flex; flex-wrap: wrap; gap: 5px 6px; }
+.wardrobe-filter-options label {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  max-width: 100%;
+  min-height: 30px;
+  padding: 4px 10px 4px 8px;
+  border: 1px solid #d9e0e7;
+  border-radius: 6px;
+  font-size: 13px;
+  line-height: 1.25;
+  color: #354258;
+  cursor: pointer;
+}
+.wardrobe-filter-options input[type=checkbox] {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  opacity: 0;
+  cursor: pointer;
+}
+.wardrobe-swatch {
+  display: grid;
+  place-items: center;
+  width: 14px;
+  height: 14px;
+  flex: none;
+  background: #e6e9ee;
+  border-radius: 4px;
+  border: 1px solid rgb(0 0 0 / 16%);
+}
+.wardrobe-filter-options label:has(:checked) {
+  color: #fff;
+  background: #304d73;
+  border-color: #304d73;
+}
+.wardrobe-filter-options input:checked + .wardrobe-swatch {
+  border-color: #fff;
+  background-color: transparent !important;
+}
+.wardrobe-filter-options input:checked + .wardrobe-swatch::after {
+  content: '';
+  width: 4px;
+  height: 7px;
+  margin-top: -2px;
+  border: solid currentColor;
+  border-width: 0 1.5px 1.5px 0;
+  transform: rotate(45deg);
+}
+@media (hover: hover) {
+  .wardrobe-filter-options label:hover { border-color: #839bb9; }
+}
+.wardrobe-filter-options label:has(:focus-visible) { outline: 2px solid #4269ad; outline-offset: 2px; }
+@media (forced-colors: active) {
+  .wardrobe-filter-options label:has(:checked) { border-color: Highlight; }
+  .wardrobe-swatch { border-color: ButtonText; }
+}
+.wardrobe-filter-status {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  min-height: 36px;
+  border-top: 1px solid #edf0f3;
+  color: #536276;
+  font-size: 12px;
+}
+.wardrobe-filter-status button { padding: 5px 8px; font-size: 12px; }
+@container (max-width: 580px) {
+  .wardrobe-filter-group { grid-template-columns: 1fr; gap: 7px; padding: 10px 0; }
+  .wardrobe-filter-options label { min-height: 44px; }
+}
+.wardrobe-panel .wardrobe-tabs { flex-wrap: wrap; }
+.wardrobe-panel .phase-tab { flex: 0 1 auto; padding: 9px 12px; font-size: 13px; font-weight: 600; text-align: center; }
+.wardrobe-panel .phase-tab[aria-pressed="true"] { color: #365c9c; background: #e9effa; }
+.wardrobe-empty { padding: 24px 16px; }
+.wardrobe-group h2 { margin: 16px 14px 0; font-size: 17px; }
+.wardrobe-outfits { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%, 390px),1fr)); align-items: start; gap: 12px; padding: 14px; }
+.wardrobe-outfit { display: grid; gap: 10px; padding: 12px; border: 1px solid #e1e6ee; border-radius: 7px; }
+.wardrobe-outfit h3 { font-size: 14px; line-height: 1.35; }
+.wardrobe-pieces { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0,1fr); gap: 6px; margin: 0; padding: 0; list-style: none; }
+.wardrobe-piece { min-width: 0; }
+.wardrobe-photo { display: grid; place-items: center; height: clamp(76px, 12vw, 136px); background: #f3f5f8; border-radius: 4px; overflow: hidden; }
+.wardrobe-photo img { width: 100%; height: 100%; min-height: 0; object-fit: contain; }
+.wardrobe-photo > span { color: #58677a; font-size: 11px; text-align: center; padding: 2px; }
+.wardrobe-piece-copy { display: grid; gap: 3px; padding: 5px 1px 0; overflow-wrap: anywhere; }
+.wardrobe-piece-copy strong, .wardrobe-piece-copy .subtle { font-size: 11px; line-height: 1.35; }
+.wardrobe-piece a { color: #315d9b; font-size: 11px; }
+.wardrobe-outfit-note, .wardrobe-swap { margin: 0; color: #46556a; font-size: 13px; line-height: 1.5; }
+.wardrobe-swap { margin-top: 12px; padding-left: 10px; border-left: 2px solid #c4cec4; }
+.wardrobe-swap strong { display: block; color: #334738; }
+.wardrobe-outfit-actions { display: flex; justify-content: flex-end; border-top: 1px solid #eef0f4; padding-top: 8px; }
+.wardrobe-outfit-actions button { padding: 7px 10px; font-size: 12px; }
+@media (max-width: 600px) {
+  .wardrobe-panel .phase-tab { padding-inline: 9px; }
+  .wardrobe-outfits { padding: 8px; }
+}
