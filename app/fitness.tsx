@@ -24,7 +24,7 @@ export default function Fitness({activities,initialActivityId}:{activities:Activ
  <div className="fitness-day-tabs" role="group" aria-label="Workouts">{workouts.map((w,i)=><button key={w.name} aria-pressed={activeDay===i} className={activeDay===i?'selected-day':''} onClick={()=>setDay(i)}>{w.name}</button>)}</div>
  <div className="fitness-content"><h2 className="workout-title">{workout.name}</h2>
  {error&&<p role="alert" className="fitness-error">{error}</p>}
- {workout.activity && <p className="fitness-cardio"><strong>Cardio</strong> · {workout.activity} · <span>{workout.duration} minutes</span></p>}
+ {workout.activity && <p className="fitness-cardio"><strong>Cardio</strong> · {workout.activity}{workout.duration !== undefined && <> · <span>{workout.duration} minutes</span></>}</p>}
  {workout.exercises.length>0 && <div className="fitness-table-scroll"><table className="fitness-table"><colgroup><col className="exercise-col"/><col className="sets-col"/><col className="reps-col"/><col className="rest-col"/><col className="weights-col"/></colgroup><thead><tr>{['Exercise','Sets','Reps','Rest','Current weights'].map(label=><th key={label} scope="col">{label}</th>)}</tr></thead><tbody>{workout.exercises.map(r=>{const weightKey=`${phase.id}:${activeDay}:${r.id}`;return <tr key={r.id}><td>{r.exercise}</td><td>{r.sets}</td><td>{r.reps}</td><td>{r.rest} sec</td><td><input className="weight-input" aria-label={`Current weight for ${r.exercise}`} value={weights[weightKey]??r.weight} placeholder="—" disabled={!ready} onChange={e=>setWeights(old=>({...old,[weightKey]:e.target.value}))}/></td></tr>})}</tbody></table></div>}
  </div></section>
 }

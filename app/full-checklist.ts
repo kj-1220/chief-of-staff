@@ -1,15 +1,18 @@
-import {days, fitnessPhases, type Activity} from './data';
+import {add, days, originalFitnessPhases, type Activity} from './data';
+import {cleanTasks} from './full-checklist-clean';
+import {applyFitnessSchedule} from './fitness-schedule';
+import {aiProjectTasks} from './full-checklist-ai-project';
+import {aiLearnTasks} from './full-checklist-ai-learn';
 
-export const sections = [
-  {name: 'Work AI', minutes: 300, fixed: false},
-  {name: 'AI Project', minutes: 120, fixed: false},
-  {name: 'AI Learn', minutes: 120, fixed: false},
-  {name: 'Fitness', minutes: 90, fixed: false},
-  {name: 'Clean', minutes: 90, fixed: false},
-  {name: '3 Dog Walks', minutes: 120, fixed: true},
-  {name: 'Diet', minutes: 60, fixed: true},
-  {name: 'Buffer', minutes: 60, fixed: true},
-  {name: 'Sleep', minutes: 480, fixed: true},
+const sections = [
+  {name: 'AI Project', minutes: 120, fixed: false, moved: true},
+  {name: 'AI Learn', minutes: 120, fixed: false, moved: true},
+  {name: 'Fitness', minutes: 90, fixed: false, moved: false},
+  {name: 'Clean', minutes: 90, fixed: false, moved: false},
+  {name: '3 Dog Walks', minutes: 120, fixed: true, moved: true},
+  {name: 'Diet', minutes: 60, fixed: true, moved: true},
+  {name: 'Buffer', minutes: 60, fixed: true, moved: true},
+  {name: 'Sleep', minutes: 480, fixed: true, moved: true},
 ] as const;
 
 export type Section = typeof sections[number]['name'];
@@ -20,29 +23,106 @@ export function duration(minutes: number) {
   return Math.floor(minutes / 60) + ':' + String(minutes % 60).padStart(2, '0');
 }
 
-// Reuse each scheduled workout's ID and preserve its individual completion.
+export function sectionsFor(activity: Activity) {
+  return sections.filter(section => {
+    if (section.moved) return !!aiLearnTasks[activity.start];
+    if (section.name === 'Clean' && activity.dailyScheduleVersion === 5) return !!cleanTasks[activity.start];
+    return activity.id.startsWith('75hard-full:');
+  });
+}
+
+function isComplete(activity: Activity, checklist: FullChecklist) {
+  return sectionsFor(activity).every(({name}) => checklist[name]?.done);
+}
+
 export function loadFullChecklists(activities: Activity[]): Activity[] {
-  const phase = fitnessPhases[0];
-  return activities.map(a => {
-    if (a.checklist) {
-      const completed = sections.every(s => a.checklist?.[s.name]?.done);
-      return completed === a.completed ? a : {...a, completed};
+  const hosts = activities.some(a => (a.dailyScheduleVersion ?? 0) >= 4 && a.checklist)
+    ? activities : applyFitnessSchedule(loadPreviousChecklists(activities));
+  const previous = new Map<string, FullChecklist>();
+  for (const a of hosts) {
+    if (a.dailyScheduleVersion === 4 && a.checklist) previous.set(a.start, a.checklist);
+  }
+  if (!previous.size) return hosts;
+
+  return hosts.flatMap((a): Activity[] => {
+    if (a.dailyScheduleVersion !== 4 || !a.checklist) return [a];
+    const checklist = {...a.checklist};
+    delete checklist.Clean;
+    const clean = previous.get(add(a.start, -13))?.Clean;
+    if (cleanTasks[a.start] && clean) checklist.Clean = clean;
+    const updated: Activity = {...a, checklist, dailyScheduleVersion: 5};
+    // The first thirteen generated checklists contained only cleaning.
+    if (a.id === 'daily-checklist:' + a.start && !sectionsFor(updated).length &&
+        !Object.keys(checklist).length && !a.notes && a.title === 'Daily checklist') return [];
+    return [{...updated, completed: isComplete(updated, checklist)}];
+  });
+}
+
+function loadPreviousChecklists(activities: Activity[]): Activity[] {
+  const phase = originalFitnessPhases[0];
+  const hosts = new Map<string, Activity>();
+  const previous = new Map<string, FullChecklist>();
+  const projectRows = new Map<string, Row>();
+  for (const activity of activities) {
+    if (activity.id.startsWith('75hard-full:') && activity.workout?.phaseId === phase.id &&
+        activity.start >= phase.start && activity.start <= phase.end) {
+      hosts.set(activity.start, activity);
+      const project = activity.checklist?.['AI Project'];
+      if (activity.dailyScheduleVersion !== 3 && project) {
+        // Launch moved beyond the added RAG and GNN work. An old empty slot
+        // should never mark one of the newly assigned tasks complete.
+        const launch = activity.start === '2027-01-09';
+        const target = launch ? '2027-01-31' : add(activity.start, 13);
+        if (activity.start <= '2027-01-09' || !aiProjectTasks[target]) projectRows.set(target, project);
+      }
+      if (!activity.dailyScheduleVersion && activity.checklist) {
+        previous.set(add(activity.start, 13), activity.checklist);
+      }
+    } else if (activity.id.startsWith('daily-checklist:')) {
+      hosts.set(activity.start, activity);
     }
-    if (!a.id.startsWith('75hard-full:') || a.workout?.phaseId !== phase.id ||
-        a.start < phase.start || a.start > phase.end) return a;
-    return {...a, title: '75Hard Full · Day ' + (days(phase.start, a.start) + 1),
-      checklist: a.completed ? {Fitness: {done: true}} : {}, completed: false};
+  }
+
+  const result = [...activities];
+  for (const date of Object.keys(aiLearnTasks)) {
+    if (hosts.has(date)) continue;
+    const activity: Activity = {id: 'daily-checklist:' + date, title: 'Daily checklist',
+      category: 'AI Learning', start: date, end: date, notes: '', completed: false, onRoadmap: false};
+    hosts.set(date, activity);
+    result.push(activity);
+  }
+
+  return result.map(activity => {
+    if (hosts.get(activity.start) !== activity) return activity;
+    if (activity.dailyScheduleVersion === 3 && activity.checklist) {
+      const completed = isComplete(activity, activity.checklist);
+      return completed === activity.completed ? activity : {...activity, completed};
+    }
+    // Read all legacy rows before writing any overlapping destination dates.
+    const checklist: FullChecklist = {};
+    for (const section of sectionsFor(activity)) {
+      const source = section.moved && !activity.dailyScheduleVersion
+        ? previous.get(activity.start) : activity.checklist;
+      const row = section.name === 'AI Project' ? projectRows.get(activity.start) : source?.[section.name];
+      if (row) checklist[section.name] = row;
+      else if (section.name === 'Fitness' && !activity.checklist && activity.completed) {
+        checklist.Fitness = {done: true};
+      }
+    }
+    const title = !activity.checklist && activity.workout
+      ? '75Hard Full · Day ' + (days(phase.start, activity.start) + 1) : activity.title;
+    return {...activity, title, checklist, dailyScheduleVersion: 3, completed: isComplete(activity, checklist)};
   });
 }
 
 export function setRowDone(a: Activity, name: Section, done: boolean): Activity {
   const checklist = {...a.checklist, [name]: {...a.checklist?.[name], done}};
-  return {...a, checklist, completed: sections.every(s => checklist[s.name]?.done)};
+  return {...a, checklist, completed: isComplete(a, checklist)};
 }
 
 export function toggleDay(a: Activity): Activity {
   const completed = !a.completed;
   const checklist = {...a.checklist};
-  for (const {name} of sections) checklist[name] = {...checklist[name], done: completed};
+  for (const {name} of sectionsFor(a)) checklist[name] = {...checklist[name], done: completed};
   return {...a, checklist, completed};
 }

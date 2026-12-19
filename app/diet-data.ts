@@ -1,4 +1,4 @@
-import {fitnessPhases} from './data';
+import {originalFitnessPhases} from './data';
 export type Food = [string,string,number,number,number,number];
 export type Recipe = {ingredients:string[];steps:string[];servings:number};
 export type Meal = {foods:Food[];recipe?:Recipe};
@@ -1252,7 +1252,7 @@ const mealPlans:DietPhase[] = [
   }
 ];
 // The Full phase uses the former Block A meals; Phase 1 uses the former Shred meals.
-export const dietPhases=fitnessPhases.map(phase=>{
+export const dietPhases=originalFitnessPhases.map(phase=>{
  const plan=mealPlans.find(p=>p.id===phase.id);
  if(!plan)throw new Error('Missing meal plan for '+phase.id);
  return {...plan,name:phase.title,start:phase.start,end:phase.end};

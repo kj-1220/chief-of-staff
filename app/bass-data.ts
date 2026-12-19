@@ -17,7 +17,7 @@ export const bassKey='bass-practice:2027:';
 const previousBassKey='bass-practice:local:';
 export const bassSeed:Activity[]=studyData.blocks.flatMap(block=>block.dates.map(date=>({
   id:bassKey+date,title:'Bass practice',category:'Bass' as const,start:date,end:date,
-  notes:block.title+' · Guided practice · 60 minutes',completed:false,onCalendar:true,onRoadmap:false,
+  notes:block.title+' · Guided practice · 60 minutes',completed:false,dailyScheduleVersion:2,onCalendar:false,onRoadmap:false,
 })));
 
 // The earlier plan included seven review days after the ten blocks.
@@ -32,7 +32,11 @@ export function mergeBass(activities:Activity[]){
   const result:Activity[]=[];
   for(const a of activities){
     const id=currentBassId(a.id);
-    if(id===a.id){result.push(a);continue}
+    if(id===a.id){
+      result.push(id.startsWith(bassKey) && !a.dailyScheduleVersion
+        ? {...a, dailyScheduleVersion:2, onCalendar:false} : a);
+      continue;
+    }
     if(!id||ids.has(id))continue;
     const i=previousDayIndex.get(a.id.slice(previousBassKey.length))!;
     const scheduled=bassSeed[i],original=sessions[i];

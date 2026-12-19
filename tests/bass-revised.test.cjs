@@ -124,7 +124,7 @@ test('reschedule moves overlapping dates by lesson, removes review, and preserve
   assert.equal(rows[2].start,'2027-05-22');
   assert.equal(rows[2].notes,'later lesson');
   assert(rows.includes(other));
-  assert(rows.filter(a=>a!==other).every(a=>a.onCalendar&&!a.onRoadmap));
+  assert(rows.filter(a=>a!==other).every(a=>a.onCalendar===false&&!a.onRoadmap));
   assert.deepEqual(mergeBass(rows),rows);
   assert.deepEqual(mergeBass([...rows,old('2026-12-07','stale tab')]),rows);
 });

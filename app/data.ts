@@ -4,14 +4,17 @@ import {learnGenAI,legalModules} from './learning-supplements';
 export const categories = ['Work Projects','AI Projects','AI Learning','Fitness','Diet','Bass'] as const;
 export type Category = typeof categories[number];
 export const colors: Record<Category,string> = {'Work Projects':'#668ac5','AI Projects':'#439da8','AI Learning':'#9178bf',Fitness:'#4b9c79',Diet:'#c99b4e',Bass:'#bd7995'};
-export type Activity = {id:string; title:string; category:Category; start:string; end:string; notes:string; completed:boolean; onCalendar?:boolean; onRoadmap?:boolean; project?:string; checklist?:FullChecklist; workout?:{phaseId:string;name:string}};
+export type Activity = {id:string; title:string; category:Category; start:string; end:string; notes:string; completed:boolean; onCalendar?:boolean; onRoadmap?:boolean; project?:string; dailyScheduleVersion?:2|3|4|5; checklist?:FullChecklist; workout?:{phaseId:string;name:string;cardio?:string}};
 export const planningStart='2026-12-07', planningEnd='2027-05-02';
-export const fitnessPhases = [
+export const originalFitnessPhases = [
  {id:'fitness-2',title:'75Hard Full',start:'2026-12-13',end:'2027-02-25',notes:'6-day split'},
  {id:'fitness-3',title:'75 Hard Phase 1',start:'2027-03-08',end:'2027-04-06',notes:'4-day split'},
  {id:'fitness-5',title:'75 Hard Phase 2',start:'2027-04-12',end:'2027-05-11',notes:'5-day split'},
  {id:'fitness-6',title:'75 Hard Phase 3',start:'2027-05-17',end:'2027-06-15',notes:'5-day split'},
 ];
+export const fitnessPhases = originalFitnessPhases.map(phase => ({
+ ...phase, start: add(phase.start, 13), end: add(phase.end, 13),
+}));
 export const seed:Activity[] = [
  ...fitnessPhases.map(p=>[p.id,p.title,'Fitness',p.start,p.end,p.notes]),
  ['fitness-1','Cut and clean','Fitness','2026-12-07','2026-12-20','Training schedule not specified'],

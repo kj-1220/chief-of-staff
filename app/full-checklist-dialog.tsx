@@ -2,11 +2,10 @@
 
 import {useEffect, useRef} from 'react';
 import {fmt, type Activity} from './data';
-import {duration, sections, type Section} from './full-checklist';
+import {duration, sectionsFor, type Section} from './full-checklist';
 import {cleanTasks} from './full-checklist-clean';
 import {aiProjectTasks} from './full-checklist-ai-project';
 import {aiLearnTasks} from './full-checklist-ai-learn';
-import {workAiTasks} from './full-checklist-work-ai';
 
 type Props = {
   activity: Activity;
@@ -28,6 +27,7 @@ export default function FullChecklistDialog({activity, onCheck, onClose}: Props)
   }
 
   const rows = activity.checklist ?? {};
+  const sections = sectionsFor(activity);
   const total = sections.reduce((sum, s) => sum + s.minutes, 0);
   const completed = sections.filter(s => rows[s.name]?.done).length;
   return <dialog ref={dialog} className="panel full-checklist" aria-labelledby="checklist-title"
@@ -52,11 +52,10 @@ export default function FullChecklistDialog({activity, onCheck, onClose}: Props)
         <tbody>{sections.map(({name, minutes, fixed}) => {
           const row = rows[name];
           let task = row?.task;
-          if (name === 'Fitness') task = activity.workout?.name;
+          if (name === 'Fitness') task = [activity.workout?.name, activity.workout?.cardio].filter(Boolean).join(' · ');
           if (name === 'Clean') task = cleanTasks[activity.start] ?? task;
-          if (name === 'AI Project') task = aiProjectTasks[activity.start];
+          if (name === 'AI Project') task = aiProjectTasks[activity.start] ?? 'No task assigned';
           if (name === 'AI Learn') task = aiLearnTasks[activity.start] ?? task;
-          if (name === 'Work AI') task = workAiTasks[activity.start] ?? task;
           return <tr key={name} className={row?.done ? 'checked-row' : undefined}>
             <td className="check-cell"><label><input type="checkbox" checked={!!row?.done}
               aria-label={'Complete ' + name} onChange={event => onCheck(name, event.target.checked)} /></label></td>
