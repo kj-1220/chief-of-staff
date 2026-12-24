@@ -5,15 +5,17 @@ import {fmt, type Activity} from './data';
 import {duration, sectionsFor, type Section} from './full-checklist';
 import {cleanTasks} from './full-checklist-clean';
 import {aiProjectTasks} from './full-checklist-ai-project';
+import {keysFor, workKey, type PlanDay, type Progress} from './ai75';
 import {aiLearnTasks} from './full-checklist-ai-learn';
 
 type Props = {
   activity: Activity;
   onCheck: (name: Section, done: boolean) => void;
   onClose: () => void;
+  agenda?: {day: PlanDay; progress: Progress; change:(values:Progress)=>void; open:()=>void};
 };
 
-export default function FullChecklistDialog({activity, onCheck, onClose}: Props) {
+export default function FullChecklistDialog({activity, onCheck, onClose, agenda}: Props) {
   const dialog = useRef<HTMLDialogElement>(null);
   useEffect(() => {
     const element = dialog.current;
@@ -27,9 +29,17 @@ export default function FullChecklistDialog({activity, onCheck, onClose}: Props)
   }
 
   const rows = activity.checklist ?? {};
-  const sections = sectionsFor(activity);
-  const total = sections.reduce((sum, s) => sum + s.minutes, 0);
-  const completed = sections.filter(s => rows[s.name]?.done).length;
+  const sections = sectionsFor(activity, !!agenda);
+  const agendaRows = [];
+  if (agenda) {
+    const {day} = agenda;
+    if (day.type === 'build') agendaRows.push({name:'AI Project', task:day.title, keys:[workKey(day)], minutes:day.minutes.project});
+    agendaRows.push({name:day.type==='review'?'AI Learn + review':'AI Learn',
+      task:day.type==='review'?day.title+' · '+day.lessonFocus:day.lessonFocus,
+      keys:day.type==='review'?keysFor(day):day.checklistKeys, minutes:day.minutes.study});
+  }
+  const total = (agenda?.day.minutes.planned || 0) + sections.reduce((sum, s) => sum + s.minutes, 0);
+  const completed = agendaRows.filter(row=>row.keys.every(key=>agenda?.progress[key]===true)).length + sections.filter(s => rows[s.name]?.done).length;
   return <dialog ref={dialog} className="panel full-checklist" aria-labelledby="checklist-title"
     onCancel={event => {event.preventDefault(); close();}}
     onClick={event => {if (event.target === dialog.current) close();}}>
@@ -41,6 +51,7 @@ export default function FullChecklistDialog({activity, onCheck, onClose}: Props)
         </div>
         <button type="button" className="secondary checklist-close" onClick={close}>Close</button>
       </header>
+      {agenda && <button className="activity-page-link checklist-agenda" onClick={agenda.open}>Open daily agenda · {agenda.day.title} ↗</button>}
       <table aria-label="Daily checklist">
         <colgroup><col className="done-col"/><col className="section-col"/><col/><col className="time-col"/></colgroup>
         <thead><tr>
@@ -49,7 +60,14 @@ export default function FullChecklistDialog({activity, onCheck, onClose}: Props)
           <th scope="col">Task</th>
           <th scope="col" className="checklist-time">Time</th>
         </tr></thead>
-        <tbody>{sections.map(({name, minutes, fixed}) => {
+        <tbody>{agenda && agendaRows.map(row=>{
+          const checked=row.keys.every(key=>agenda.progress[key]===true);
+          return <tr key={row.name} className={checked?'checked-row':undefined}>
+            <td className="check-cell"><label><input type="checkbox" aria-label={'Complete '+row.name} checked={checked}
+              onChange={e=>agenda.change(Object.fromEntries(row.keys.map(key=>[key,e.target.checked])))}/></label></td>
+            <th scope="row">{row.name}</th><td><button className="road-title" onClick={agenda.open}>{row.task}</button></td>
+            <td className="checklist-time">{duration(row.minutes)}</td></tr>;
+        })}{sections.map(({name, minutes, fixed}) => {
           const row = rows[name];
           let task = row?.task;
           if (name === 'Fitness') task = [activity.workout?.name, activity.workout?.cardio].filter(Boolean).join(' · ');
@@ -70,7 +88,7 @@ export default function FullChecklistDialog({activity, onCheck, onClose}: Props)
         </tr></tfoot>
       </table>
       <footer className="checklist-footer">
-        <p role="status">{completed} of {sections.length} sections complete</p>
+        <p role="status">{completed} of {sections.length+agendaRows.length} sections complete</p>
       </footer>
     </div>
   </dialog>;

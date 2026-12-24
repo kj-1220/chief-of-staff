@@ -1,0 +1,12 @@
+{
+  "status": "supported",
+  "edge": {
+    "id": "E1",
+    "text": "Drake recovered {drake_share} against Bradley."
+  },
+  "counter": {
+    "id": "E2",
+    "text": "Missouri allowed {allowed_share} vs Miss. State."
+  },
+  "gap": "missing_comparable_season_sample"
+}

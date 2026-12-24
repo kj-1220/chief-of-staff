@@ -1,0 +1,257 @@
+{
+  "purpose": "Hand-transcribed development evidence. Dates indicate game or listed article days, not independently verified first-publication times. No live ingestion or licensed feed implied.",
+  "rule": "Replay only. Use days through March 15 for performance and March 16 for matchup identities only. The live build needs verified as-of provenance or a captured snapshot. IDs are local examples.",
+  "sources": [
+    {
+      "id": "D1",
+      "season": 2025,
+      "division": "M",
+      "subject": "M:DRA",
+      "source_day": "2025-03-09",
+      "kind": "box",
+      "locator": "Bradley and Drake totals, REB O-D, TO, PTS and halves",
+      "url": "https://godrakebulldogs.com/sports/mens-basketball/stats/2024-25/bradley/boxscore/13662?path=relays",
+      "summary": "Drake vs Bradley. Offensive rebounds and defensive rebounds, turnovers and final score.",
+      "values": {
+        "drake_orb": 11,
+        "drake_drb": 21,
+        "bradley_orb": 3,
+        "bradley_drb": 16,
+        "drake_to": 9,
+        "drake_pts": 63,
+        "bradley_pts": 48,
+        "bradley_halves": [
+          27,
+          21
+        ]
+      },
+      "scope": "pilot"
+    },
+    {
+      "id": "D2",
+      "season": 2025,
+      "division": "M",
+      "subject": "M:DRA",
+      "source_day": "2025-03-09",
+      "kind": "recap",
+      "locator": "Game recap and scoring defense note compared with D1",
+      "url": "https://godrakebulldogs.com/news/2025/3/9/mens-basketball-drake-claims-third-consecutive-mvc-championship.aspx",
+      "summary": "Drake vs Bradley. Scoring discrepancy in game notes. Hold recap score claims for inspection.",
+      "values": {
+        "bradley_pts_mentions": [
+          48,
+          50
+        ]
+      },
+      "scope": "conflict_only"
+    },
+    {
+      "id": "D3",
+      "season": 2025,
+      "division": "M",
+      "subject": "M:DRA",
+      "source_day": "2025-03-09",
+      "kind": "recap",
+      "locator": "Postgame notes, 20th double-digit OREB game",
+      "url": "https://godrakebulldogs.com/news/2025/3/9/mens-basketball-drake-claims-third-consecutive-mvc-championship.aspx",
+      "summary": "Drake recorded at least ten offensive rebounds for the twentieth time that season. The note counts games, not rebound opportunities.",
+      "values": {
+        "games_with_10_orb": 20
+      },
+      "scope": "pilot"
+    },
+    {
+      "id": "D4",
+      "season": 2025,
+      "division": "M",
+      "subject": "M:DRA",
+      "source_day": "2025-03-09",
+      "kind": "recap",
+      "locator": "Second-half game account",
+      "url": "https://godrakebulldogs.com/news/2025/3/9/mens-basketball-drake-claims-third-consecutive-mvc-championship.aspx",
+      "summary": "After halftime Drake outrebounded Bradley 19 to 8. These are all boards during the second half.",
+      "values": {
+        "second_half_drake_reb": 19,
+        "second_half_bradley_reb": 8
+      },
+      "scope": "pilot"
+    },
+    {
+      "id": "M4",
+      "season": 2025,
+      "division": "M",
+      "subject": "M:MIZ",
+      "source_day": "2025-03-13",
+      "kind": "recap",
+      "locator": "Closing stretch before team stats",
+      "url": "https://mutigers.com/news/2025/03/13/no-21-mens-basketball-advances-to-sec-quarterfinals",
+      "summary": "Missouri held Mississippi State without a made field goal for more than four minutes late in the second half. This describes a scoring drought, not a rebound measure.",
+      "values": {},
+      "scope": "pilot"
+    },
+    {
+      "id": "M1",
+      "season": 2025,
+      "division": "M",
+      "subject": "M:MIZ",
+      "source_day": "2025-03-13",
+      "kind": "box",
+      "locator": "Page 1, Mississippi State and Missouri Totals, rebounds OFF and DEF",
+      "url": "https://static.hailstate.com/custompages/pdf/mbk/202425/Game33MississippiState-Missouri.pdf#page=1",
+      "summary": "Missouri vs Mississippi State. Offensive rebounds allowed and defensive rebounds collected.",
+      "values": {
+        "msstate_orb": 14,
+        "mizzou_drb": 34
+      },
+      "scope": "pilot"
+    },
+    {
+      "id": "M2",
+      "season": 2025,
+      "division": "M",
+      "subject": "M:MIZ",
+      "source_day": "2025-03-13",
+      "kind": "recap",
+      "locator": "Josh Gray player line",
+      "url": "https://mutigers.com/news/2025/03/13/no-21-mens-basketball-advances-to-sec-quarterfinals",
+      "summary": "Missouri center Josh Gray had 12 rebounds against Mississippi State.",
+      "values": {
+        "gray_total_reb": 12
+      },
+      "scope": "pilot"
+    },
+    {
+      "id": "M3",
+      "season": 2025,
+      "division": "M",
+      "subject": "M:MIZ",
+      "source_day": "2025-03-12",
+      "kind": "preview",
+      "locator": "Bench scoring comparison",
+      "url": "https://mutigers.com/news/2025/03/12/no-21-mens-basketball-opens-sec-tournament-thursday",
+      "summary": "Missouri bench scoring through the dated preview averaged 36.7 points per game.",
+      "values": {
+        "bench_ppg": 36.7
+      },
+      "scope": "pilot"
+    },
+    {
+      "id": "W1",
+      "season": 2025,
+      "division": "W",
+      "subject": "W:MUR",
+      "source_day": "2025-03-15",
+      "kind": "box",
+      "locator": "Both team totals, FGM-A, 3PM-A, FTM-A, PTS",
+      "url": "https://goracers.com/sports/womens-basketball/stats/2024/drake/boxscore/11358",
+      "summary": "Murray State vs Drake women. Field goals, free throws, three pointers and points.",
+      "values": {
+        "murray_pts": 96,
+        "murray_ftm": 29,
+        "murray_fta": 33,
+        "murray_3pm": 9,
+        "murray_3pa": 25,
+        "murray_fga": 59,
+        "drake_pts": 90,
+        "drake_ftm": 13,
+        "drake_fta": 14,
+        "drake_3pm": 7,
+        "drake_3pa": 30,
+        "drake_fga": 74
+      },
+      "scope": "pilot"
+    },
+    {
+      "id": "W2",
+      "season": 2025,
+      "division": "W",
+      "subject": "W:IOW",
+      "source_day": "2025-03-06",
+      "kind": "box",
+      "locator": "Michigan State totals, FTM-A, FGM-A",
+      "url": "https://msuspartans.com/sports/womens-basketball/stats/2024-25/iowa/boxscore/19715",
+      "summary": "Iowa vs Michigan State women. Opponent free throws and field goal attempts.",
+      "values": {
+        "spartans_ftm": 9,
+        "spartans_fta": 11,
+        "spartans_fga": 57
+      },
+      "scope": "pilot"
+    },
+    {
+      "id": "W3",
+      "season": 2025,
+      "division": "W",
+      "subject": "W:IOW",
+      "source_day": "2025-03-06",
+      "kind": "recap",
+      "locator": "Iowa statistical leaders",
+      "url": "https://hawkeyesports.com/news/2025/03/06/hawkeyes-outlast-6-seed-spartans-to-advance-in-big-ten-tournament",
+      "summary": "Iowa guard Lucy Olsen contributed 21 points and nine assists against Michigan State.",
+      "values": {
+        "olsen_points": 21,
+        "olsen_assists": 9
+      },
+      "scope": "pilot"
+    },
+    {
+      "id": "F1",
+      "season": 2025,
+      "division": "M",
+      "subject": "M:DRA",
+      "source_day": "2025-03-16",
+      "kind": "field",
+      "locator": "First-round matchup",
+      "url": "https://godrakebulldogs.com/news/2025/3/16/mens-basketball-selected-as-no-11-seed-will-play-no-6-missouri-in-ncaa-tournament-first-round.aspx",
+      "summary": "Drake faces Missouri. Use the assignment only.",
+      "values": {
+        "opponent": "M:MIZ",
+        "seed": 11,
+        "opp_seed": 6
+      },
+      "scope": "field_only"
+    },
+    {
+      "id": "F2",
+      "season": 2025,
+      "division": "W",
+      "subject": "W:MUR",
+      "source_day": "2025-03-16",
+      "kind": "field",
+      "locator": "First-round city and opponent",
+      "url": "https://goracers.com/news/2025/3/16/womens-basketball-ncaa-tournament-assignment-racers-draw-iowa-in-norman-saturday",
+      "summary": "Murray State faces Iowa in Norman. Use the assignment only.",
+      "values": {
+        "opponent": "W:IOW",
+        "site": "Norman"
+      },
+      "scope": "field_only"
+    },
+    {
+      "id": "L1",
+      "season": 2025,
+      "division": "M",
+      "subject": "M:DRA",
+      "source_day": "2025-03-19",
+      "kind": "preview",
+      "locator": "Date only",
+      "url": "https://godrakebulldogs.com/news/2025/3/19/mens-basketball-preview-ncaa-first-second-rounds.aspx?path=relays",
+      "summary": "Drake vs Missouri later preview. Exclude from this replay.",
+      "values": {},
+      "scope": "too_late"
+    },
+    {
+      "id": "L2",
+      "season": 2025,
+      "division": "W",
+      "subject": "W:IOW",
+      "source_day": "2025-03-17",
+      "kind": "preview",
+      "locator": "Date only",
+      "url": "https://hawkeyesports.com/news/2025/03/17/wbb-preview-murraystate",
+      "summary": "Iowa vs Murray State later preview. Exclude from this replay.",
+      "values": {},
+      "scope": "too_late"
+    }
+  ]
+}

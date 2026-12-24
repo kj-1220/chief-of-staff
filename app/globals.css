@@ -175,3 +175,26 @@
   .checklist-body .checklist-task { padding-right: 2px; }
   .checklist-body .checklist-time { padding-left: 0; }
 }
+
+.sidebar { overflow-y:auto; }
+.lab-workspace .toolbar { flex-wrap:wrap; }
+.lab-workspace .subtle { margin-top:6px; }
+.lab-workspace input[type=search], .plan-detail textarea { border:1px solid #ccd5e0; border-radius:5px; padding:9px; }
+.plan-resources { margin-bottom:18px; }
+.plan-links { display:flex; gap:9px 16px; flex-wrap:wrap; margin:10px 0; }
+.plan-links a,.plan-detail a { color:#365c9c; }
+.plan-group { padding:14px 0; border-top:1px solid #e3e7ed; }
+.plan-group summary,.plan-detail summary,.plan-resources summary { cursor:pointer; line-height:1.5; }
+.plan-group summary small { display:block; margin-left:16px; }
+.plan-group p { margin:10px 0; color:#58677a; }
+.plan-dialog { border:1px solid #cbd4df; border-radius:10px; width:min(660px,95vw); max-height:85vh; padding:24px; color:#25334b; }
+.plan-dialog::backdrop { background:#17203366; }
+.plan-dialog .toolbar { align-items:flex-start; }
+.plan-detail { display:grid; gap:14px; line-height:1.5; }
+.plan-detail h3 { margin-bottom:4px; }
+.plan-detail .activity-page-link { justify-self:start; margin:0; }
+.plan-detail textarea { display:block; width:100%; min-height:52px; margin-top:4px; resize:vertical; }
+.plan-days button { display:grid; grid-template-columns:54px 1fr auto; width:100%; gap:8px; align-items:baseline; padding:10px 4px; text-align:left; border-top:1px solid #edf0f4; }
+.plan-days button:hover { background:#f3f6fa; }
+.study-checks label,.plan-check { display:flex; align-items:baseline; gap:8px; padding:5px 0; }
+.checklist-agenda { margin:10px 20px; }

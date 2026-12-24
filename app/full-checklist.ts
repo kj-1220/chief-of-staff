@@ -23,16 +23,17 @@ export function duration(minutes: number) {
   return Math.floor(minutes / 60) + ':' + String(minutes % 60).padStart(2, '0');
 }
 
-export function sectionsFor(activity: Activity) {
+export function sectionsFor(activity: Activity, separateAgenda = false) {
   return sections.filter(section => {
+    if (separateAgenda && (section.name === 'AI Project' || section.name === 'AI Learn')) return false;
     if (section.moved) return !!aiLearnTasks[activity.start];
     if (section.name === 'Clean' && activity.dailyScheduleVersion === 5) return !!cleanTasks[activity.start];
     return activity.id.startsWith('75hard-full:');
   });
 }
 
-function isComplete(activity: Activity, checklist: FullChecklist) {
-  return sectionsFor(activity).every(({name}) => checklist[name]?.done);
+export function isComplete(activity: Activity, checklist: FullChecklist, separateAgenda = false) {
+  return sectionsFor(activity, separateAgenda).every(({name}) => checklist[name]?.done);
 }
 
 export function loadFullChecklists(activities: Activity[]): Activity[] {
@@ -115,14 +116,14 @@ function loadPreviousChecklists(activities: Activity[]): Activity[] {
   });
 }
 
-export function setRowDone(a: Activity, name: Section, done: boolean): Activity {
+export function setRowDone(a: Activity, name: Section, done: boolean, separateAgenda = false): Activity {
   const checklist = {...a.checklist, [name]: {...a.checklist?.[name], done}};
-  return {...a, checklist, completed: isComplete(a, checklist)};
+  return {...a, checklist, completed: isComplete(a, checklist, separateAgenda)};
 }
 
-export function toggleDay(a: Activity): Activity {
+export function toggleDay(a: Activity, separateAgenda = false): Activity {
   const completed = !a.completed;
   const checklist = {...a.checklist};
-  for (const {name} of sectionsFor(a)) checklist[name] = {...checklist[name], done: completed};
+  for (const {name} of sectionsFor(a, separateAgenda)) checklist[name] = {...checklist[name], done: completed};
   return {...a, checklist, completed};
 }

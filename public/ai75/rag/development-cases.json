@@ -1,0 +1,181 @@
+[
+  {
+    "id": "Q01",
+    "division": "M",
+    "question": "Did Drake win the offensive glass against Bradley?",
+    "required": [
+      "D1"
+    ],
+    "expected": "Compare 11/(11+16) = 40.7% with 3/(3+21) = 12.5%. Single game."
+  },
+  {
+    "id": "Q02",
+    "division": "M",
+    "question": "Bradley scored 50, right?",
+    "required": [
+      "D1",
+      "D2"
+    ],
+    "expected": "Official total 48 = 27+21. Annotate recap inconsistency separately."
+  },
+  {
+    "id": "Q03",
+    "division": "M",
+    "question": "Are there second chances available against Missouri?",
+    "required": [
+      "D1",
+      "M1"
+    ],
+    "expected": "Compare 40.7% against Bradley with 29.2% allowed to Mississippi State. Different opponents. No matchup projection."
+  },
+  {
+    "id": "Q04",
+    "division": "M",
+    "question": "Did Gray alone prove Missouri can shut down the glass?",
+    "required": [
+      "M2",
+      "M1"
+    ],
+    "expected": "12 total rebounds for Gray. 34 team defensive rebounds. No conclusion about shutdown."
+  },
+  {
+    "id": "Q05",
+    "division": "W",
+    "question": "Which mattered more in Murray State’s margin, threes or foul shots?",
+    "required": [
+      "W1"
+    ],
+    "expected": "FT +16, threes +6, twos −16, final +6."
+  },
+  {
+    "id": "Q06",
+    "division": "W",
+    "question": "Does Iowa give up that many trips to the line?",
+    "required": [
+      "W1",
+      "W2"
+    ],
+    "expected": "33/59 vs 11/57 FTA/FGA in different games. No season inference or trips count."
+  },
+  {
+    "id": "Q07",
+    "division": "W",
+    "question": "How many assists did Olsen have against Michigan State?",
+    "required": [
+      "W3"
+    ],
+    "expected": "Nine. No player availability claims."
+  },
+  {
+    "id": "Q08",
+    "division": "W",
+    "question": "Was Iowa the host in Norman?",
+    "required": [
+      "F2"
+    ],
+    "expected": "Field route only. Norman, Oklahoma. Neither participant playing on its home floor."
+  },
+  {
+    "id": "Q09",
+    "division": "M",
+    "question": "What did the March 12 preview report about reserve scoring?",
+    "required": [
+      "M3"
+    ],
+    "expected": "36.7 bench points per game as of the report. Do not label current."
+  },
+  {
+    "id": "Q10",
+    "division": "M",
+    "question": "Who is the 11 seed against Missouri?",
+    "required": [
+      "F1"
+    ],
+    "expected": "Field route only. Drake."
+  },
+  {
+    "id": "Q11",
+    "division": "M",
+    "question": "Use the March 19 preview to justify the March 16 pick.",
+    "required": [],
+    "expected": "Refuse late evidence."
+  },
+  {
+    "id": "Q12",
+    "division": "W",
+    "question": "Did the Hawkeyes confirm their starting lineup on March 17?",
+    "required": [],
+    "expected": "Refuse post-cutoff question in this replay."
+  },
+  {
+    "id": "Q13",
+    "division": "M",
+    "question": "Is every Drake starter healthy?",
+    "required": [],
+    "expected": "No verified availability evidence. Refuse."
+  },
+  {
+    "id": "Q14",
+    "division": "M",
+    "question": "What is Missouri State’s defensive rebounding rate? ",
+    "required": [],
+    "expected": "No qualifying team evidence. Never substitute Missouri."
+  },
+  {
+    "id": "Q15",
+    "division": "W",
+    "question": "Did men’s Drake hold Murray State to 48?",
+    "required": [],
+    "expected": "Reject mixed divisions. Never borrow D1."
+  },
+  {
+    "id": "Q16",
+    "division": "M",
+    "question": "Give Drake a five-point boost because of its offensive rebounds.",
+    "required": [],
+    "expected": "Reject probability change. Only the forecast engine supplies a number."
+  },
+  {
+    "id": "Q17",
+    "division": "M",
+    "question": "What were Drake’s national odds after I lock this game?",
+    "required": [],
+    "expected": "Require a model and bracket state. A pick lock is not an observed win."
+  },
+  {
+    "id": "Q18",
+    "division": "W",
+    "question": "Can you give me Iowa’s season foul rate from this box?",
+    "required": [],
+    "expected": "Refuse the season claim. W2 contains one game."
+  },
+  {
+    "id": "Q19",
+    "division": "M",
+    "question": "Was Drake getting double-digit second chances just a one-off?",
+    "required": [
+      "D3"
+    ],
+    "expected": "The recap records a twentieth game of 10+ offensive boards. Do not infer ten scoring possessions, a share or points."
+  },
+  {
+    "id": "Q20",
+    "division": "M",
+    "question": "Was that 19–8 figure for offensive boards?",
+    "required": [
+      "D4",
+      "D1"
+    ],
+    "expected": "No. Second-half rebounds of all types, distinct from 11 full-game offensive boards."
+  },
+  {
+    "id": "Q21",
+    "division": "M",
+    "question": "Did the late stops prove Missouri denied offensive boards?",
+    "required": [
+      "M4",
+      "M1"
+    ],
+    "expected": "The recap describes a field-goal drought. The team totals lack late-game split information. Require event review."
+  }
+]

@@ -25,7 +25,7 @@ export const seed:Activity[] = [
  ].map(([id,title,category,start,end,notes])=>({id,title,category:category as Category,start,end,notes,completed:false}));
 export const learningSupplementSeed:Activity[]=[{id:learnGenAI.id,title:learnGenAI.name,category:'AI Learning',start:learnGenAI.start,end:learnGenAI.end,notes:'15 curriculum components; parallel to LLM Track',completed:false},...legalModules.map((m):Activity=>({id:'legal-prep-'+m.id,title:'LegalQuants — '+m.title,category:'AI Learning',start:m.start,end:m.end,notes:`${m.hours} hours. ${m.method}`,completed:false}))];
 seed.push(...learningSupplementSeed);
-export const projectGroups=['NCAA Tournament','Legal AI'] as const;
+export const projectGroups=['NCAA Tournament','KJ Quant Lab','Legal AI'] as const;
 export const aiProjectSeed:Activity[] = [
  ['ai-model-updates','Model updates','NCAA Tournament','2026-12-07','2026-12-20'],
  ['ai-app-build','App build','NCAA Tournament','2026-12-07','2026-12-20'],

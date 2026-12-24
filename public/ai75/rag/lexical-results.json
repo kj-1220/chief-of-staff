@@ -1,0 +1,60 @@
+{
+  "engine": "SQLite FTS5 3.55.0",
+  "limits": "Small manual summaries + three deliberately false distractors. Tests lookup mechanics only. No fit, embedding, application or language model tested.",
+  "results": [
+    {
+      "query": "\"offensive rebounds\"",
+      "filter": "none",
+      "results": [
+        "XL",
+        "XM",
+        "XW",
+        "M1",
+        "D1",
+        "D3"
+      ]
+    },
+    {
+      "query": "\"offensive rebounds\"",
+      "filter": "M:DRA",
+      "results": [
+        "D1",
+        "D3"
+      ]
+    },
+    {
+      "query": "\"second chances\"",
+      "filter": "M:DRA",
+      "results": []
+    },
+    {
+      "query": "\"second chances\" OR \"offensive rebounds\"",
+      "filter": "M:DRA",
+      "results": [
+        "D1",
+        "D3"
+      ]
+    },
+    {
+      "query": "\"second chances\" OR \"offensive rebounds\"",
+      "filter": "M:MIZ",
+      "results": [
+        "M1"
+      ]
+    },
+    {
+      "query": "\"free throws\"",
+      "filter": "W:MUR",
+      "results": [
+        "W1"
+      ]
+    },
+    {
+      "query": "\"free throws\"",
+      "filter": "W:IOW",
+      "results": [
+        "W2"
+      ]
+    }
+  ]
+}

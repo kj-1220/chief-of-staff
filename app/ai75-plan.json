@@ -1,0 +1,5330 @@
+{
+  "id": "ai75",
+  "version": 3,
+  "title": "AI System Design • Tournament Lab and Fund Operations",
+  "timezone": "America/Chicago",
+  "calendar": {
+    "mode": "preview",
+    "start": "2026-12-26",
+    "finish": "2027-03-10",
+    "skip": [],
+    "activities": [
+      {
+        "id": "ai75-v3-s01",
+        "title": "Data Science Team Skill and SportsDataverse",
+        "category": "AI Projects",
+        "project": "NCAA Tournament",
+        "start": "2026-12-26",
+        "end": "2026-12-27",
+        "notes": "Days 1–2 • 4h project. Reproduce the picks and check two seasons per division.",
+        "completed": false
+      },
+      {
+        "id": "ai75-v3-s02",
+        "title": "Women’s models, evaluation and app",
+        "category": "AI Projects",
+        "project": "NCAA Tournament",
+        "start": "2026-12-28",
+        "end": "2027-01-02",
+        "notes": "Days 3–8 • 10h project. R64, later rounds and host effects feed the women’s comparison.",
+        "completed": false
+      },
+      {
+        "id": "ai75-v3-s03",
+        "title": "Men’s tiers and round models",
+        "category": "AI Projects",
+        "project": "NCAA Tournament",
+        "start": "2027-01-03",
+        "end": "2027-01-08",
+        "notes": "Days 9–14 • 10h project. Select primary and simulator candidates using season-forward scores.",
+        "completed": false
+      },
+      {
+        "id": "ai75-v3-s04",
+        "title": "Summary Page and Matchups Page",
+        "category": "AI Projects",
+        "project": "NCAA Tournament",
+        "start": "2027-01-09",
+        "end": "2027-01-10",
+        "notes": "Days 15–16 • 4h project. Connect the field and the arcade faceoff to the same primary model.",
+        "completed": false
+      },
+      {
+        "id": "ai75-v3-s05",
+        "title": "Tournament Simulator",
+        "category": "AI Projects",
+        "project": "NCAA Tournament",
+        "start": "2027-01-11",
+        "end": "2027-01-12",
+        "notes": "Days 17–18 • 4h project. Validate 76 entrants, expected points, legal picks and locks.",
+        "completed": false
+      },
+      {
+        "id": "ai75-v3-s06",
+        "title": "Tournament RAG • first scouting card",
+        "category": "AI Projects",
+        "project": "NCAA Tournament",
+        "start": "2027-01-13",
+        "end": "2027-01-15",
+        "notes": "Days 19–21 • 4h project. Check Drake–Bradley, Missouri and Iowa–Murray State evidence. Open rag/BUILD.md.",
+        "completed": false
+      },
+      {
+        "id": "ai75-v3-s07",
+        "title": "Tournament RAG • search and evidence tests",
+        "category": "AI Projects",
+        "project": "NCAA Tournament",
+        "start": "2027-01-16",
+        "end": "2027-01-19",
+        "notes": "Days 22–25 • 8h project. Route questions, run the lexical exercise, compare embeddings and reject misleading sources.",
+        "completed": false
+      },
+      {
+        "id": "ai75-v3-s08",
+        "title": "Tournament RAG • men’s and women’s briefs",
+        "category": "AI Projects",
+        "project": "NCAA Tournament",
+        "start": "2027-01-20",
+        "end": "2027-01-22",
+        "notes": "Days 26–28 • 4h project. Compare a cited writer with a template on both matchups.",
+        "completed": false
+      },
+      {
+        "id": "ai75-v3-s09",
+        "title": "Tournament RAG • app and simulator",
+        "category": "AI Projects",
+        "project": "NCAA Tournament",
+        "start": "2027-01-23",
+        "end": "2027-01-25",
+        "notes": "Days 29–31 • 6h project. Show evidence in the faceoff and explain an alternate pick. Seal unseen test cases.",
+        "completed": false
+      },
+      {
+        "id": "ai75-v3-s10",
+        "title": "Tournament RAG • weekly update and release",
+        "category": "AI Projects",
+        "project": "NCAA Tournament",
+        "start": "2027-01-26",
+        "end": "2027-01-29",
+        "notes": "Days 32–35 • 6h project. Retest changed sources, grade unseen cases and rehearse both fields.",
+        "completed": false
+      },
+      {
+        "id": "ai75-v3-s11",
+        "title": "Fund • morning P&L and trade reconciliation",
+        "category": "AI Projects",
+        "project": "Fund Operations",
+        "start": "2027-01-30",
+        "end": "2027-02-05",
+        "notes": "Days 36–42 • 12h project. Trace the $20k difference through two file versions.",
+        "completed": false
+      },
+      {
+        "id": "ai75-v3-s12",
+        "title": "Fund • financing terms and recovery",
+        "category": "AI Projects",
+        "project": "Fund Operations",
+        "start": "2027-02-06",
+        "end": "2027-02-12",
+        "notes": "Days 43–49 • 12h project. Verify the $15k excess. Reconcile credits separately.",
+        "completed": false
+      },
+      {
+        "id": "ai75-v3-s13",
+        "title": "Fund • cash timing and 90% buffer model",
+        "category": "AI Projects",
+        "project": "Fund Operations",
+        "start": "2027-02-13",
+        "end": "2027-02-19",
+        "notes": "Days 50–56 • 12h project. Separate the intraday funding need from the next-day forecast.",
+        "completed": false
+      },
+      {
+        "id": "ai75-v3-s14",
+        "title": "Fund • COO briefing and saved replay",
+        "category": "AI Projects",
+        "project": "Fund Operations",
+        "start": "2027-02-20",
+        "end": "2027-02-21",
+        "notes": "Days 57–58 • 4h project. Freeze the three cases before the study-only dates.",
+        "completed": false
+      },
+      {
+        "id": "ai75-v3-s15",
+        "title": "Fund RAG • agreements, exceptions and controls",
+        "category": "AI Projects",
+        "project": "Fund Operations",
+        "start": "2027-02-27",
+        "end": "2027-03-05",
+        "notes": "Days 64–70 • 12h project. Check entitlement, exact terms, numerical support and refusals.",
+        "completed": false
+      },
+      {
+        "id": "ai75-v3-s16",
+        "title": "Fund • replay and COO demonstration",
+        "category": "AI Projects",
+        "project": "Fund Operations",
+        "start": "2027-03-06",
+        "end": "2027-03-10",
+        "notes": "Days 71–75 • 8h project. Rebuild and defend the three decisions, forecast and limitations.",
+        "completed": false
+      }
+    ],
+    "note": "75 consecutive learning dates. Schedule project work only on days with a project. No project reminders, reviews or catch-up tasks February 22–26.",
+    "studyOnly": [
+      {
+        "start": "2027-02-22",
+        "end": "2027-02-26",
+        "reason": "Florida • course only"
+      }
+    ]
+  },
+  "minutes": {
+    "lessons": 6260,
+    "practiceOrReview": 1420,
+    "study": 7680,
+    "project": 7200,
+    "optional": 120,
+    "planned": 14880,
+    "maximum": 15000
+  },
+  "projects": [
+    {
+      "group": "NCAA Tournament",
+      "fromDay": 1,
+      "toDay": 35,
+      "minutes": {
+        "lessons": 2885,
+        "practiceOrReview": 675,
+        "study": 3560,
+        "project": 3600,
+        "optional": 0,
+        "planned": 7160,
+        "maximum": 7160
+      },
+      "activeDays": 35,
+      "days": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35
+      ]
+    },
+    {
+      "group": "Fund Operations",
+      "fromDay": 36,
+      "toDay": 75,
+      "minutes": {
+        "lessons": 2990,
+        "practiceOrReview": 640,
+        "study": 3630,
+        "project": 3600,
+        "optional": 120,
+        "planned": 7230,
+        "maximum": 7350
+      },
+      "activeDays": 35,
+      "days": [
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75
+      ]
+    }
+  ],
+  "course": {
+    "id": "learn-ai75",
+    "name": "AI System Design",
+    "author": "75-day applied plan",
+    "start": "2026-12-26",
+    "end": "2027-03-10",
+    "url": "",
+    "groups": [
+      {
+        "date": "Dec 26",
+        "title": "Day 1 · LLM internals and practice · 1h 55m study",
+        "topics": [
+          "LLM internals 1/7 (90m)",
+          "AI engineering glossary 1/9 (10m)",
+          "Practice • Explain the difference between a stored prediction and text generated about it."
+        ]
+      },
+      {
+        "date": "Dec 27",
+        "title": "Day 2 · Tokenization deep dive and practice · 1h 50m study",
+        "topics": [
+          "Tokenization deep dive (85m)",
+          "AI engineering glossary 2/9 (10m)",
+          "Practice • Write three tokens or aliases that can confuse a team search."
+        ]
+      },
+      {
+        "date": "Dec 28",
+        "title": "Day 3 · LLM internals · 1h 45m study",
+        "topics": [
+          "LLM internals 2/7 (90m)",
+          "Practice • Explain why a matchup key belongs outside the prompt."
+        ]
+      },
+      {
+        "date": "Dec 29",
+        "title": "Day 4 · Attention mechanisms and practice · 1h 55m study",
+        "topics": [
+          "Attention mechanisms (90m)",
+          "AI engineering glossary 3/9 (10m)",
+          "Practice • Describe attention using two pieces of evidence in the same passage."
+        ]
+      },
+      {
+        "date": "Dec 30",
+        "title": "Day 5 · LLM internals · 1h 45m study",
+        "topics": [
+          "LLM internals 3/7 (90m)",
+          "Practice • Explain what a shared parameter buys when only one final occurs each year."
+        ]
+      },
+      {
+        "date": "Dec 31",
+        "title": "Day 6 · Transformer architecture · 1h 50m study",
+        "topics": [
+          "Transformer architecture (95m)",
+          "Practice • Sketch how a transformer differs from a statistical probability model."
+        ]
+      },
+      {
+        "date": "Jan 1",
+        "title": "Day 7 · Foundations review · 45m study",
+        "topics": [
+          "Review • From memory reconstruct the women's scoring path, then check it against the fold sheet."
+        ]
+      },
+      {
+        "date": "Jan 2",
+        "title": "Day 8 · LLM internals · 1h 45m study",
+        "topics": [
+          "LLM internals 4/7 (90m)",
+          "Practice • Trace the path from fitted weights to an inference result."
+        ]
+      },
+      {
+        "date": "Jan 3",
+        "title": "Day 9 · Embeddings and vector spaces · 1h 50m study",
+        "topics": [
+          "Embeddings and vector spaces 1/2 (95m)",
+          "Practice • Write a case where embeddings confuse two team names."
+        ]
+      },
+      {
+        "date": "Jan 4",
+        "title": "Day 10 · Embeddings and vector spaces and practice · 1h 45m study",
+        "topics": [
+          "Embeddings and vector spaces 2/2 (20m)",
+          "LLM internals 5/7 (70m)",
+          "Practice • Explain why similarity alone does not identify a team."
+        ]
+      },
+      {
+        "date": "Jan 5",
+        "title": "Day 11 · LLM internals · 1h 50m study",
+        "topics": [
+          "LLM internals 6/7 (95m)",
+          "Practice • Explain what changes when a model gets an input outside its training range."
+        ]
+      },
+      {
+        "date": "Jan 6",
+        "title": "Day 12 · Inference pipeline and practice · 1h 50m study",
+        "topics": [
+          "Inference pipeline (85m)",
+          "AI engineering glossary 4/9 (10m)",
+          "Practice • Separate precomputation from what happens when the user changes teams."
+        ]
+      },
+      {
+        "date": "Jan 7",
+        "title": "Day 13 · LLM internals · 1h 55m study",
+        "topics": [
+          "LLM internals 7/7 (100m)",
+          "Practice • Explain why a single upset is weak evidence of predictive quality."
+        ]
+      },
+      {
+        "date": "Jan 8",
+        "title": "Day 14 · Section review · 45m study",
+        "topics": [
+          "Quiz • Foundations",
+          "Review • Take the quiz, then retell the path from a feature snapshot to a pick."
+        ]
+      },
+      {
+        "date": "Jan 9",
+        "title": "Day 15 · Model taxonomy and practice · 1h 50m study",
+        "topics": [
+          "Model taxonomy (85m)",
+          "AI engineering glossary 5/9 (10m)",
+          "Practice • Explain the distinct jobs of a ranking, a probability and a language model."
+        ]
+      },
+      {
+        "date": "Jan 10",
+        "title": "Day 16 · Capability assessment and practice · 2h study",
+        "topics": [
+          "Capability assessment (65m)",
+          "LLM evaluation (40m)",
+          "Practice • Name one measurement for a correct answer and one for a useful answer."
+        ]
+      },
+      {
+        "date": "Jan 11",
+        "title": "Day 17 · Pricing and costs · 2h study",
+        "topics": [
+          "Pricing and costs (105m)",
+          "Practice • Compute the cost of regenerating every pair versus reusing one profile per team."
+        ]
+      },
+      {
+        "date": "Jan 12",
+        "title": "Day 18 · RAG fundamentals and practice · 1h 50m study",
+        "topics": [
+          "RAG fundamentals (30m)",
+          "Data engineering for AI (30m)",
+          "OCR and layout analysis (25m)",
+          "AI engineering glossary 6/9 (10m)",
+          "Practice • Trace one basketball scouting source into a retrieval index. Compare pair and team-level storage costs."
+        ]
+      },
+      {
+        "date": "Jan 13",
+        "title": "Day 19 · Model selection guide and practice · 1h 55m study",
+        "topics": [
+          "Model selection guide (90m)",
+          "AI engineering glossary 7/9 (10m)",
+          "Practice • Choose which parts of the answer require a lookup, a calculation or a language model."
+        ]
+      },
+      {
+        "date": "Jan 14",
+        "title": "Day 20 · Prompt engineering fundamentals and practice · 1h 50m study",
+        "topics": [
+          "Prompt engineering fundamentals (20m)",
+          "Few-shot and in-context learning (20m)",
+          "Context engineering (25m)",
+          "Structured generation (20m)",
+          "AI engineering glossary 8/9 (10m)",
+          "Practice • Follow one source from an HTML table through a typed record to a citation."
+        ]
+      },
+      {
+        "date": "Jan 15",
+        "title": "Day 21 · Section review · 45m study",
+        "topics": [
+          "Quiz • Model Landscape",
+          "Review • Take the quiz, then explain why a source can be relevant and still be ineligible."
+        ]
+      },
+      {
+        "date": "Jan 16",
+        "title": "Day 22 · Chain-of-thought prompting and reasoning and practice · 1h 45m study",
+        "topics": [
+          "Chain-of-thought prompting and reasoning (15m)",
+          "Tree of Thoughts and deliberate search (20m)",
+          "Prompt injection and defense (25m)",
+          "LLM security (30m)",
+          "Practice • Write the smallest context packet that supports one claim."
+        ]
+      },
+      {
+        "date": "Jan 17",
+        "title": "Day 23 · Chunking strategies and practice · 1h 50m study",
+        "topics": [
+          "Chunking strategies (20m)",
+          "Embedding models (25m)",
+          "Vector databases and search indexes (25m)",
+          "Hybrid search (25m)",
+          "Practice • Predict which search fails on wording and which fails on identity. Test both in the lexical fixture."
+        ]
+      },
+      {
+        "date": "Jan 18",
+        "title": "Day 24 · Reranking strategies and practice · 1h 50m study",
+        "topics": [
+          "Reranking strategies (25m)",
+          "RAG evaluation patterns (30m)",
+          "Design an enterprise knowledge assistant (40m)",
+          "Practice • Explain a retrieval miss independently of answer quality."
+        ]
+      },
+      {
+        "date": "Jan 19",
+        "title": "Day 25 · AI evaluation lab and practice · 1h 55m study",
+        "topics": [
+          "AI evaluation lab 1/2 (45m)",
+          "Prompt optimization with DSPy (20m)",
+          "DSPy programming and evaluation (20m)",
+          "Synthetic data (15m)",
+          "Practice • Create one evaluation case with plausible wording and a deliberately wrong source."
+        ]
+      },
+      {
+        "date": "Jan 20",
+        "title": "Day 26 · Benchmarks and leaderboards and practice · 1h 55m study",
+        "topics": [
+          "Benchmarks and leaderboards (45m)",
+          "AI evaluation evidence, metrics and releases 1/2 (55m)",
+          "Practice • Identify a benchmark where a plain template beats a fluent writer."
+        ]
+      },
+      {
+        "date": "Jan 21",
+        "title": "Day 27 · AI evaluation evidence, metrics and releases and practice · 1h 55m study",
+        "topics": [
+          "AI evaluation evidence, metrics and releases 2/2 (55m)",
+          "AI evaluation lab 2/2 (45m)",
+          "Practice • Design a grader that catches correct arithmetic with an unsupported conclusion."
+        ]
+      },
+      {
+        "date": "Jan 22",
+        "title": "Day 28 · Section review · 45m study",
+        "topics": [
+          "Quiz • Prompting and Context",
+          "Review • Take the prompting quiz. Use the remaining time to check the two generated cards against the template."
+        ]
+      },
+      {
+        "date": "Jan 23",
+        "title": "Day 29 · Pretraining and practice · 2h study",
+        "topics": [
+          "Pretraining (20m)",
+          "Fine-tuning (20m)",
+          "LoRA and QLoRA (25m)",
+          "Preference learning with RLHF and DPO (20m)",
+          "Quantization (20m)",
+          "Practice • Explain what behavior would justify fine-tuning an answer writer."
+        ]
+      },
+      {
+        "date": "Jan 24",
+        "title": "Day 30 · RLVR and GRPO and practice · 1h 45m study",
+        "topics": [
+          "RLVR and GRPO (25m)",
+          "Knowledge distillation (20m)",
+          "Customer-specific fine-tuning platform (45m)",
+          "Practice • Explain what a compact writer must preserve after distillation."
+        ]
+      },
+      {
+        "date": "Jan 25",
+        "title": "Day 31 · Customer-specific distillation pipeline and practice · 1h 50m study",
+        "topics": [
+          "Customer-specific distillation pipeline (55m)",
+          "AI engineering and system design question bank 1/7 (40m)",
+          "Practice • Use one interview question to defend your evidence checks before a model change."
+        ]
+      },
+      {
+        "date": "Jan 26",
+        "title": "Day 32 · Advanced retrieval patterns and practice · 1h 45m study",
+        "topics": [
+          "Advanced retrieval patterns (20m)",
+          "Contextual retrieval (25m)",
+          "Late interaction and ColBERT (25m)",
+          "GraphRAG (20m)",
+          "Practice • Describe the difference between adding context to a passage and changing what it says."
+        ]
+      },
+      {
+        "date": "Jan 27",
+        "title": "Day 33 · Multimodal RAG and practice · 1h 55m study",
+        "topics": [
+          "Multimodal RAG (30m)",
+          "Contract document intelligence pipeline (35m)",
+          "Multi-tenant contract analysis (35m)",
+          "Practice • Name a failure that needs a page layout check rather than a new embedding model."
+        ]
+      },
+      {
+        "date": "Jan 28",
+        "title": "Day 34 · Access control for AI applications and practice · 1h 50m study",
+        "topics": [
+          "Access control for AI applications (25m)",
+          "Production RAG at scale (45m)",
+          "Multi-tenant vector search service (25m)",
+          "Practice • Explain the order of checks before a staged release is promoted."
+        ]
+      },
+      {
+        "date": "Jan 29",
+        "title": "Day 35 · Section review · 45m study",
+        "topics": [
+          "Quiz • Training and Adaptation",
+          "Quiz • Document Processing",
+          "Quiz • Security and Access",
+          "Review • Take the three quizzes in 30 minutes. Spend 15 minutes reviewing the two release paths and record the decision."
+        ]
+      },
+      {
+        "date": "Jan 30",
+        "title": "Day 36 · Source-verified financial research assistant and practice · 1h 50m study",
+        "topics": [
+          "Source-verified financial research assistant (40m)",
+          "Fresh market intelligence search (35m)",
+          "Learning resources and practice paths 1/2 (20m)",
+          "Practice • Explain how a source-backed financial answer differs from a valuation approval."
+        ]
+      },
+      {
+        "date": "Jan 31",
+        "title": "Day 37 · Enterprise knowledge assistant case study and practice · 2h study",
+        "topics": [
+          "Enterprise knowledge assistant case study (40m)",
+          "LlamaIndex workflows (25m)",
+          "AI engineering and system design question bank 2/7 (40m)",
+          "Practice • Draw a two-source evidence chain with a later correction."
+        ]
+      },
+      {
+        "date": "Feb 1",
+        "title": "Day 38 · Agent design, control and verification and practice · 1h 40m study",
+        "topics": [
+          "Agent design, control and verification (15m)",
+          "Agent fundamentals (25m)",
+          "Reasoning loops and ReAct (20m)",
+          "Planning and decomposition (25m)",
+          "Practice • Explain where human approval belongs in a correction workflow."
+        ]
+      },
+      {
+        "date": "Feb 2",
+        "title": "Day 39 · Tool use and MCP and practice · 2h study",
+        "topics": [
+          "Tool use and MCP (35m)",
+          "Human-in-the-loop patterns (25m)",
+          "Agent security and sandboxing (25m)",
+          "Agentic RAG (20m)",
+          "Practice • List the minimum read permissions for a statement comparison."
+        ]
+      },
+      {
+        "date": "Feb 3",
+        "title": "Day 40 · Agent memory and state and practice · 1h 40m study",
+        "topics": [
+          "Agent memory and state (35m)",
+          "Memory architectures (25m)",
+          "Short-term context management (25m)",
+          "Practice • Separate state needed to reopen a case from evidence kept for review."
+        ]
+      },
+      {
+        "date": "Feb 4",
+        "title": "Day 41 · Long-term memory and practice · 1h 45m study",
+        "topics": [
+          "Long-term memory (25m)",
+          "Agentic memory with Mem0 (20m)",
+          "Semantic caching (25m)",
+          "State management patterns (20m)",
+          "Practice • Explain when a cached answer must expire after a correction."
+        ]
+      },
+      {
+        "date": "Feb 5",
+        "title": "Day 42 · Section review · 45m study",
+        "topics": [
+          "Quiz • Retrieval Systems",
+          "Quiz • Memory and State",
+          "Review • Take both quizzes and name the source revision that invalidates an old answer."
+        ]
+      },
+      {
+        "date": "Feb 6",
+        "title": "Day 43 · Loop engineering and practice · 1h 50m study",
+        "topics": [
+          "Loop engineering (35m)",
+          "Error handling and recovery (25m)",
+          "Durable execution for long-running agents (35m)",
+          "Practice • Explain how a tool should report two conflicting sources."
+        ]
+      },
+      {
+        "date": "Feb 7",
+        "title": "Day 44 · Multi-agent orchestration and practice · 1h 55m study",
+        "topics": [
+          "Multi-agent orchestration (30m)",
+          "Evaluating agentic systems (25m)",
+          "Multi-agent frameworks and SDKs (25m)",
+          "Semantic Kernel and Microsoft Agent Framework (20m)",
+          "Practice • Show the minimum arguments for a deterministic fee lookup."
+        ]
+      },
+      {
+        "date": "Feb 8",
+        "title": "Day 45 · LangChain deep dive and practice · 1h 45m study",
+        "topics": [
+          "LangChain deep dive (20m)",
+          "LangGraph orchestration (20m)",
+          "LangSmith observability (25m)",
+          "Pydantic AI and Mastra (25m)",
+          "Practice • Describe a tool result that should stop the loop."
+        ]
+      },
+      {
+        "date": "Feb 9",
+        "title": "Day 46 · Choosing an AI framework and practice · 1h 55m study",
+        "topics": [
+          "Choosing an AI framework (30m)",
+          "Diagnosing and migrating framework changes (30m)",
+          "AI engineering and system design question bank 3/7 (40m)",
+          "Practice • Contrast the evidence a person needs with the fields a typed tool consumes."
+        ]
+      },
+      {
+        "date": "Feb 10",
+        "title": "Day 47 · Tool-use execution models and practice · 1h 45m study",
+        "topics": [
+          "Tool-use execution models (40m)",
+          "Architecture for dependable tool use (50m)",
+          "Practice • Explain how retries can accidentally duplicate a financial result."
+        ]
+      },
+      {
+        "date": "Feb 11",
+        "title": "Day 48 · Building tool-use agents and practice · 2h study",
+        "topics": [
+          "Building tool-use agents (50m)",
+          "Tool-agent use cases (55m)",
+          "Practice • Name the controls that make a retry safe."
+        ]
+      },
+      {
+        "date": "Feb 12",
+        "title": "Day 49 · Section review · 45m study",
+        "topics": [
+          "Quiz • Agentic Systems",
+          "Review • Take the quiz and trace a failed action back to its permission boundary."
+        ]
+      },
+      {
+        "date": "Feb 13",
+        "title": "Day 50 · Safety and governance for tool use and practice · 1h 55m study",
+        "topics": [
+          "Safety and governance for tool use (70m)",
+          "Reliability patterns (30m)",
+          "Practice • Summarize which time stamps a cash explanation must preserve."
+        ]
+      },
+      {
+        "date": "Feb 14",
+        "title": "Day 51 · OpenClaw and persistent assistants and practice · 2h study",
+        "topics": [
+          "OpenClaw and persistent assistants (55m)",
+          "Enterprise knowledge agent with MCP (55m)",
+          "Practice • Describe why the same end-of-day answer can hide a failure."
+        ]
+      },
+      {
+        "date": "Feb 15",
+        "title": "Day 52 · Computer-use agents and practice · 1h 40m study",
+        "topics": [
+          "Computer-use agents (45m)",
+          "Expense operations with a computer-use agent (40m)",
+          "Practice • Explain how a system records evidence for an uncertain estimate."
+        ]
+      },
+      {
+        "date": "Feb 16",
+        "title": "Day 53 · Design a conversational support agent and practice · 1h 45m study",
+        "topics": [
+          "Design a conversational support agent (35m)",
+          "Support automation and issue resolution (35m)",
+          "Adaptive AI learning tutor (20m)",
+          "Practice • Explain why a high coverage number can come at a cost."
+        ]
+      },
+      {
+        "date": "Feb 17",
+        "title": "Day 54 · Claude Code workflows and practice · 1h 45m study",
+        "topics": [
+          "Claude Code workflows (25m)",
+          "Choosing coding models and agents (25m)",
+          "IDE code assistant (40m)",
+          "Practice • Name one failure mode a framework cannot fix."
+        ]
+      },
+      {
+        "date": "Feb 18",
+        "title": "Day 55 · Agent for reviewable code changes and practice · 1h 55m study",
+        "topics": [
+          "Agent for reviewable code changes (35m)",
+          "AI engineering and system design question bank 4/7 (40m)",
+          "System design whiteboard exercises 1/3 (25m)",
+          "Practice • Describe one test that distinguishes a better model from a favorable simulator."
+        ]
+      },
+      {
+        "date": "Feb 19",
+        "title": "Day 56 · Section review · 45m study",
+        "topics": [
+          "Quiz • Frameworks and Tools",
+          "Quiz • Tool Use and Computer Agents",
+          "Review • Take the quizzes and explain why a tool should display uncertainty before an action."
+        ]
+      },
+      {
+        "date": "Feb 20",
+        "title": "Day 57 · Following an inference request and practice · 1h 55m study",
+        "topics": [
+          "Following an inference request (20m)",
+          "KV and prefix caches (20m)",
+          "Speculative decoding (20m)",
+          "PagedAttention (20m)",
+          "Batching (20m)",
+          "Practice • Compare response latency with the operational deadline."
+        ]
+      },
+      {
+        "date": "Feb 21",
+        "title": "Day 58 · Serving infrastructure and practice · 1h 50m study",
+        "topics": [
+          "Serving infrastructure (30m)",
+          "Diffusion language models (20m)",
+          "Local and edge inference (20m)",
+          "Multi-tenant model serving platform (25m)",
+          "Practice • Explain how to rerun a batch without duplicating results."
+        ]
+      },
+      {
+        "date": "Feb 22",
+        "title": "Day 59 · AI cost optimization and practice · 1h 50m study",
+        "topics": [
+          "AI cost optimization (25m)",
+          "FinOps and token economics (30m)",
+          "Real-time payment fraud decisions (40m)",
+          "Practice • Compare a cheaper model with more retries against a costlier model with fewer retries."
+        ]
+      },
+      {
+        "date": "Feb 23",
+        "title": "Day 60 · LLM infrastructure and practice · 1h 50m study",
+        "topics": [
+          "LLM infrastructure (30m)",
+          "Deadline-aware batch inference platform (25m)",
+          "AI engineering and system design question bank 5/7 (40m)",
+          "Practice • Calculate the throughput needed for 12,000 requests in 20 minutes and add a retry allowance."
+        ]
+      },
+      {
+        "date": "Feb 24",
+        "title": "Day 61 · AI gateways and model routing and practice · 1h 45m study",
+        "topics": [
+          "AI gateways and model routing (30m)",
+          "AI gateway and model routing service (25m)",
+          "AI observability (35m)",
+          "Practice • Sketch the trace for a slow model request. Mark the gateway, queue and model processing time."
+        ]
+      },
+      {
+        "date": "Feb 25",
+        "title": "Day 62 · CI/CD for LLM applications and practice · 2h study",
+        "topics": [
+          "CI/CD for LLM applications (25m)",
+          "Evaluation gate for AI releases (55m)",
+          "System design whiteboard exercises 2/3 (25m)",
+          "Practice • Whiteboard a release decision for a customer support assistant. Include a rollback trigger."
+        ]
+      },
+      {
+        "date": "Feb 26",
+        "title": "Day 63 · Section review · 45m study",
+        "topics": [
+          "Quiz • Inference Optimization",
+          "Quiz • Infrastructure and MLOps",
+          "Quiz • Evaluation and Observability",
+          "Practice • Use 30 minutes for the three quizzes and 15 minutes to diagnose a slow, costly model response from memory."
+        ]
+      },
+      {
+        "date": "Feb 27",
+        "title": "Day 64 · Guardrails and practice · 1h 50m study",
+        "topics": [
+          "Guardrails (35m)",
+          "AI governance and compliance (35m)",
+          "Ensembles (25m)",
+          "Practice • Describe why access checking precedes semantic ranking."
+        ]
+      },
+      {
+        "date": "Feb 28",
+        "title": "Day 65 · Content moderation platform and practice · 2h study",
+        "topics": [
+          "Content moderation platform (40m)",
+          "Pharmaceutical promotion review (40m)",
+          "AI engineering glossary 9/9 (10m)",
+          "Corrections and editorial standards (15m)",
+          "Quiz • Reliability and Safety",
+          "Practice • After the quiz, identify the control that stops an unsupported answer."
+        ]
+      },
+      {
+        "date": "Mar 1",
+        "title": "Day 66 · Real-time voice agents and practice · 1h 55m study",
+        "topics": [
+          "Real-time voice agents (55m)",
+          "Clinical voice documentation (45m)",
+          "Quiz • Voice and Audio Agents",
+          "Practice • After the quiz, say aloud which amounts could be confused in a spoken briefing."
+        ]
+      },
+      {
+        "date": "Mar 2",
+        "title": "Day 67 · Multimodal generation and practice · 1h 55m study",
+        "topics": [
+          "Multimodal generation (75m)",
+          "Image and video generation platform (25m)",
+          "Quiz • Multimodal Generation",
+          "Practice • After the quiz, name a case where visual layout changes the meaning of a number."
+        ]
+      },
+      {
+        "date": "Mar 3",
+        "title": "Day 68 · AI design patterns and practice · 2h study",
+        "topics": [
+          "AI design patterns (35m)",
+          "AI anti-patterns (30m)",
+          "Movie recommendations and explanations (40m)",
+          "Quiz • AI Design Patterns",
+          "Practice • After the quiz, identify the failure that a simpler design avoids."
+        ]
+      },
+      {
+        "date": "Mar 4",
+        "title": "Day 69 · AI architecture pattern reference and practice · 1h 45m study",
+        "topics": [
+          "AI architecture pattern reference (50m)",
+          "AI engineering and system design question bank 6/7 (40m)",
+          "Practice • Explain why a small clean test set cannot prove production readiness."
+        ]
+      },
+      {
+        "date": "Mar 5",
+        "title": "Day 70 · Section review · 45m study",
+        "topics": [
+          "Quiz • Case Studies",
+          "Quiz • Platform & Product Designs",
+          "Review • Take the quizzes and name the one decision that remains with the controller."
+        ]
+      },
+      {
+        "date": "Mar 6",
+        "title": "Day 71 · AI roles and hiring evidence (November 2026) and practice · 1h 50m study",
+        "topics": [
+          "AI roles and hiring evidence (November 2026) (45m)",
+          "Preparing for an AI engineering role (50m)",
+          "Practice • Explain what a hiring manager can verify from the replay."
+        ]
+      },
+      {
+        "date": "Mar 7",
+        "title": "Day 72 · Interview answer frameworks and practice · 1h 55m study",
+        "topics": [
+          "Interview answer frameworks (50m)",
+          "Learnastra AI interview guide (25m)",
+          "AI system design interview practice (25m)",
+          "Practice • Practice a concise answer about value, uncertainty and cost."
+        ]
+      },
+      {
+        "date": "Mar 8",
+        "title": "Day 73 · Research reading for AI system design and practice · 1h 55m study",
+        "topics": [
+          "Research reading for AI system design (65m)",
+          "AI engineering FAQ (35m)",
+          "Practice • Explain one research limitation and the evidence needed before rollout."
+        ]
+      },
+      {
+        "date": "Mar 9",
+        "title": "Day 74 · Behavioral interviews for engineers and leaders and practice · 1h 50m study",
+        "topics": [
+          "Behavioral interviews for engineers and leaders (50m)",
+          "Common interview pitfalls (30m)",
+          "Learning resources and practice paths 2/2 (15m)",
+          "Quiz • Resources",
+          "Review • Take the quiz and state one defensible tradeoff."
+        ]
+      },
+      {
+        "date": "Mar 10",
+        "title": "Day 75 · AI engineering and system design question bank and practice · 1h 45m study",
+        "topics": [
+          "AI engineering and system design question bank 7/7 (40m)",
+          "System design whiteboard exercises 3/3 (50m)",
+          "Quiz • Interview Prep",
+          "Practice • Finish the interview quiz and explain one choice you would reverse with real data."
+        ]
+      }
+    ]
+  },
+  "weeks": [
+    {
+      "week": 1,
+      "firstDay": 1,
+      "lastDay": 7,
+      "minutes": {
+        "lessons": 570,
+        "practiceOrReview": 135,
+        "study": 705,
+        "project": 720,
+        "optional": 0,
+        "planned": 1425,
+        "maximum": 1425
+      },
+      "review": "Defend one out-of-season pick and verify whether site handling changes it.",
+      "ifBehind": "Use verified boxes and the simplest eligible baseline.",
+      "id": "ai75-w01",
+      "name": "Women’s first-round and later-round picks",
+      "activityIds": [
+        "ai75-v3-s01",
+        "ai75-v3-s02"
+      ],
+      "projectDays": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "week": 2,
+      "firstDay": 8,
+      "lastDay": 14,
+      "minutes": {
+        "lessons": 565,
+        "practiceOrReview": 135,
+        "study": 700,
+        "project": 720,
+        "optional": 0,
+        "planned": 1420,
+        "maximum": 1420
+      },
+      "review": "Show the working women’s comparison and defend the men’s primary choice.",
+      "ifBehind": "Use continuous strength if the actual tier rule is missing.",
+      "id": "ai75-w02",
+      "name": "Women’s app and men’s model review",
+      "activityIds": [
+        "ai75-v3-s02",
+        "ai75-v3-s03"
+      ],
+      "projectDays": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ]
+    },
+    {
+      "week": 3,
+      "firstDay": 15,
+      "lastDay": 21,
+      "minutes": {
+        "lessons": 595,
+        "practiceOrReview": 135,
+        "study": 730,
+        "project": 720,
+        "optional": 0,
+        "planned": 1450,
+        "maximum": 1450
+      },
+      "review": "Confirm legal expected points, then open the original box behind the cited card.",
+      "ifBehind": "Keep one verified simulator model and a template card.",
+      "id": "ai75-w03",
+      "name": "Summary, Matchups, Simulator and first Tournament RAG card",
+      "activityIds": [
+        "ai75-v3-s04",
+        "ai75-v3-s05",
+        "ai75-v3-s06"
+      ],
+      "projectDays": [
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21
+      ]
+    },
+    {
+      "week": 4,
+      "firstDay": 22,
+      "lastDay": 28,
+      "minutes": {
+        "lessons": 580,
+        "practiceOrReview": 135,
+        "study": 715,
+        "project": 720,
+        "optional": 0,
+        "planned": 1435,
+        "maximum": 1435
+      },
+      "review": "Compare men’s and women’s cards with their sources and a plain template.",
+      "ifBehind": "Drop vectors before dropping an evidence check.",
+      "id": "ai75-w04",
+      "name": "Tournament RAG • search, writing and evidence review",
+      "activityIds": [
+        "ai75-v3-s07",
+        "ai75-v3-s08"
+      ],
+      "projectDays": [
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28
+      ]
+    },
+    {
+      "week": 5,
+      "firstDay": 29,
+      "lastDay": 35,
+      "minutes": {
+        "lessons": 575,
+        "practiceOrReview": 135,
+        "study": 710,
+        "project": 720,
+        "optional": 0,
+        "planned": 1430,
+        "maximum": 1430
+      },
+      "review": "Review a legal alternate pick, the two replays and the timed update.",
+      "ifBehind": "Keep unsupported generated text unpublished.",
+      "id": "ai75-w05",
+      "name": "Tournament RAG • integration, refresh and release",
+      "activityIds": [
+        "ai75-v3-s09",
+        "ai75-v3-s10"
+      ],
+      "projectDays": [
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35
+      ]
+    },
+    {
+      "week": 6,
+      "firstDay": 36,
+      "lastDay": 42,
+      "minutes": {
+        "lessons": 565,
+        "practiceOrReview": 135,
+        "study": 700,
+        "project": 720,
+        "optional": 0,
+        "planned": 1420,
+        "maximum": 1420
+      },
+      "review": "Explain the signed break and the effect of the late mark.",
+      "ifBehind": "Limit the universe before simplifying reconciliation.",
+      "id": "ai75-w06",
+      "name": "Product control and reconciliation",
+      "activityIds": [
+        "ai75-v3-s11"
+      ],
+      "projectDays": [
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42
+      ]
+    },
+    {
+      "week": 7,
+      "firstDay": 43,
+      "lastDay": 49,
+      "minutes": {
+        "lessons": 580,
+        "practiceOrReview": 135,
+        "study": 715,
+        "project": 720,
+        "optional": 0,
+        "planned": 1435,
+        "maximum": 1435
+      },
+      "review": "Recompute the dispute and verify the partial credit once.",
+      "ifBehind": "Use a fixed test rate and disclose the assumption.",
+      "id": "ai75-w07",
+      "name": "Financing and verified credits",
+      "activityIds": [
+        "ai75-v3-s12"
+      ],
+      "projectDays": [
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49
+      ]
+    },
+    {
+      "week": 8,
+      "firstDay": 50,
+      "lastDay": 56,
+      "minutes": {
+        "lessons": 575,
+        "practiceOrReview": 130,
+        "study": 705,
+        "project": 720,
+        "optional": 0,
+        "planned": 1425,
+        "maximum": 1425
+      },
+      "review": "Defend the timing difference and compare the frozen forecast.",
+      "ifBehind": "Use the historical percentile if the regression loses.",
+      "id": "ai75-w08",
+      "name": "Cash schedule and buffer experiment",
+      "activityIds": [
+        "ai75-v3-s13"
+      ],
+      "projectDays": [
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56
+      ]
+    },
+    {
+      "week": 9,
+      "firstDay": 57,
+      "lastDay": 63,
+      "minutes": {
+        "lessons": 580,
+        "practiceOrReview": 135,
+        "study": 715,
+        "project": 240,
+        "optional": 0,
+        "planned": 955,
+        "maximum": 955
+      },
+      "review": "Finish the replay by February 21. Learning alone continues through February 26.",
+      "ifBehind": "Resume with the existing cases on February 27.",
+      "id": "ai75-w09",
+      "name": "Morning briefing and Florida study",
+      "activityIds": [
+        "ai75-v3-s14"
+      ],
+      "projectDays": [
+        57,
+        58
+      ]
+    },
+    {
+      "week": 10,
+      "firstDay": 64,
+      "lastDay": 70,
+      "minutes": {
+        "lessons": 595,
+        "practiceOrReview": 135,
+        "study": 730,
+        "project": 720,
+        "optional": 0,
+        "planned": 1450,
+        "maximum": 1450
+      },
+      "review": "Inspect role boundaries and six supported cases plus two refusals.",
+      "ifBehind": "Use evidence and templates for any failed route.",
+      "id": "ai75-w10",
+      "name": "Fund RAG and human review",
+      "activityIds": [
+        "ai75-v3-s15"
+      ],
+      "projectDays": [
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70
+      ]
+    },
+    {
+      "week": 11,
+      "firstDay": 71,
+      "lastDay": 75,
+      "minutes": {
+        "lessons": 480,
+        "practiceOrReview": 75,
+        "study": 555,
+        "project": 480,
+        "optional": 120,
+        "planned": 1035,
+        "maximum": 1155
+      },
+      "review": "Demonstrate the three decisions, recovery and limits of synthetic evidence.",
+      "ifBehind": "Keep the reviewed local walkthrough and omit extra polish.",
+      "id": "ai75-w11",
+      "name": "COO demonstration",
+      "activityIds": [
+        "ai75-v3-s16"
+      ],
+      "projectDays": [
+        71,
+        72,
+        73,
+        74,
+        75
+      ]
+    }
+  ],
+  "days": [
+    {
+      "id": "ai75-d01",
+      "day": 1,
+      "date": "2026-12-26",
+      "week": 1,
+      "project": "NCAA Tournament",
+      "type": "build",
+      "title": "Data Science Team Skill • reproduce a tournament pick",
+      "lessons": [
+        {
+          "lesson": 1,
+          "title": "LLM internals",
+          "section": "Foundations",
+          "part": 1,
+          "parts": 7,
+          "minutes": 90
+        },
+        {
+          "lesson": 143,
+          "title": "AI engineering glossary",
+          "section": "Resources",
+          "part": 1,
+          "parts": 9,
+          "minutes": 10
+        }
+      ],
+      "quizzes": [],
+      "practice": "Explain the difference between a stored prediction and text generated about it.",
+      "work": "Open the existing women's run and men's run. Record the command, feature list, cutoff, version and score for one known matchup each. Give the principal the question “Does offensive rebounding change this pick after controlling for strength?” Assign three isolated tests and two independent sign-offs as in TOURNAMENT.md.",
+      "doneWhen": "Two reproducible picks or explicit missing-file blockers. A dummy model cannot be called the incumbent.",
+      "minutes": {
+        "lessons": 100,
+        "practiceOrReview": 15,
+        "study": 115,
+        "project": 120,
+        "optional": 0,
+        "planned": 235,
+        "maximum": 235
+      },
+      "projectDay": 1,
+      "guide": "TOURNAMENT.md",
+      "lessonFocus": "LLM internals and practice",
+      "checklistKeys": [
+        "lesson-1-part-1",
+        "lesson-143-part-1",
+        "practice-1-v3"
+      ],
+      "activityId": "ai75-v3-s01"
+    },
+    {
+      "id": "ai75-d02",
+      "day": 2,
+      "date": "2026-12-27",
+      "week": 1,
+      "project": "NCAA Tournament",
+      "type": "build",
+      "title": "SportsDataverse • can we trust extra possessions?",
+      "lessons": [
+        {
+          "lesson": 2,
+          "title": "Tokenization deep dive",
+          "section": "Foundations",
+          "part": 1,
+          "parts": 1,
+          "minutes": 85
+        },
+        {
+          "lesson": 143,
+          "title": "AI engineering glossary",
+          "section": "Resources",
+          "part": 2,
+          "parts": 9,
+          "minutes": 10
+        }
+      ],
+      "quizzes": [],
+      "practice": "Write three tokens or aliases that can confuse a team search.",
+      "work": "Pull a 2015 and a 2025 game per division using wehoop and hoopR. Match schedule IDs to team boxes, player boxes and play by play. Reconcile final scores, offensive boards and turnovers. Include the two Drake games in the pilot. Check whether a missed shot plus a team board ends the possession.",
+      "doneWhen": "Four game audits with unresolved events marked. Choose box-only or event-derived features separately for each division.",
+      "minutes": {
+        "lessons": 95,
+        "practiceOrReview": 15,
+        "study": 110,
+        "project": 120,
+        "optional": 0,
+        "planned": 230,
+        "maximum": 230
+      },
+      "projectDay": 2,
+      "guide": "TOURNAMENT.md",
+      "lessonFocus": "Tokenization deep dive and practice",
+      "checklistKeys": [
+        "lesson-2-part-1",
+        "lesson-143-part-2",
+        "practice-2-v3"
+      ],
+      "activityId": "ai75-v3-s01"
+    },
+    {
+      "id": "ai75-d03",
+      "day": 3,
+      "date": "2026-12-28",
+      "week": 1,
+      "project": "NCAA Tournament",
+      "type": "build",
+      "title": "Women • reconstruct the first-round matchup",
+      "lessons": [
+        {
+          "lesson": 1,
+          "title": "LLM internals",
+          "section": "Foundations",
+          "part": 2,
+          "parts": 7,
+          "minutes": 90
+        }
+      ],
+      "quizzes": [],
+      "practice": "Explain why a matchup key belongs outside the prompt.",
+      "work": "Trace Iowa–Murray State through the women’s feature builder. Join by season, team and actual site. Distinguish playing on your own floor from merely being the higher seed. Rebuild the roughly 16 candidate inputs from the saved list. Save the baseline seed and incumbent predictions by season.",
+      "doneWhen": "The Norman game is neutral for both. Swapping sides reverses the signed features. A future game cannot change the inputs.",
+      "minutes": {
+        "lessons": 90,
+        "practiceOrReview": 15,
+        "study": 105,
+        "project": 120,
+        "optional": 0,
+        "planned": 225,
+        "maximum": 225
+      },
+      "projectDay": 3,
+      "guide": "TOURNAMENT.md",
+      "lessonFocus": "LLM internals",
+      "checklistKeys": [
+        "lesson-1-part-2",
+        "practice-3-v3"
+      ],
+      "activityId": "ai75-v3-s02"
+    },
+    {
+      "id": "ai75-d04",
+      "day": 4,
+      "date": "2026-12-29",
+      "week": 1,
+      "project": "NCAA Tournament",
+      "type": "build",
+      "title": "Women • build the round-of-64 model",
+      "lessons": [
+        {
+          "lesson": 3,
+          "title": "Attention mechanisms",
+          "section": "Foundations",
+          "part": 1,
+          "parts": 1,
+          "minutes": 90
+        },
+        {
+          "lesson": 143,
+          "title": "AI engineering glossary",
+          "section": "Resources",
+          "part": 3,
+          "parts": 9,
+          "minutes": 10
+        }
+      ],
+      "quizzes": [],
+      "practice": "Describe attention using two pieces of evidence in the same passage.",
+      "work": "On development seasons compare the incumbent and seed difference with a ridge logistic model of adjusted strength, actual home advantage and seed gap. Test free-throw pressure against opponent foul tendency as a single added term. Fit transforms inside each fold.",
+      "doneWhen": "One held-out prediction per game per candidate, with an explicit decision on the extra term. Show the largest two pick changes.",
+      "minutes": {
+        "lessons": 100,
+        "practiceOrReview": 15,
+        "study": 115,
+        "project": 120,
+        "optional": 0,
+        "planned": 235,
+        "maximum": 235
+      },
+      "projectDay": 4,
+      "guide": "TOURNAMENT.md",
+      "lessonFocus": "Attention mechanisms and practice",
+      "checklistKeys": [
+        "lesson-3-part-1",
+        "lesson-143-part-3",
+        "practice-4-v3"
+      ],
+      "activityId": "ai75-v3-s02"
+    },
+    {
+      "id": "ai75-d05",
+      "day": 5,
+      "date": "2026-12-30",
+      "week": 1,
+      "project": "NCAA Tournament",
+      "type": "build",
+      "title": "Women • model later rounds and the opener",
+      "lessons": [
+        {
+          "lesson": 1,
+          "title": "LLM internals",
+          "section": "Foundations",
+          "part": 3,
+          "parts": 7,
+          "minutes": 90
+        }
+      ],
+      "quizzes": [],
+      "practice": "Explain what a shared parameter buys when only one final occurs each year.",
+      "work": "Pool R32 through final with regularized round interactions on strength and site. Compare with one shared equation. Check host effects in R32. Use the shared model as a flagged fallback for opening games if no validated opener exists. Keep historical round labels intact.",
+      "doneWhen": "A routing table returns a probability for each stage including the opener. Late rounds report sample sizes and pooled fallback.",
+      "minutes": {
+        "lessons": 90,
+        "practiceOrReview": 15,
+        "study": 105,
+        "project": 120,
+        "optional": 0,
+        "planned": 225,
+        "maximum": 225
+      },
+      "projectDay": 5,
+      "guide": "TOURNAMENT.md",
+      "lessonFocus": "LLM internals",
+      "checklistKeys": [
+        "lesson-1-part-3",
+        "practice-5-v3"
+      ],
+      "activityId": "ai75-v3-s02"
+    },
+    {
+      "id": "ai75-d06",
+      "day": 6,
+      "date": "2026-12-31",
+      "week": 1,
+      "project": "NCAA Tournament",
+      "type": "build",
+      "title": "Women • evaluate the probability behind each pick",
+      "lessons": [
+        {
+          "lesson": 4,
+          "title": "Transformer architecture",
+          "section": "Foundations",
+          "part": 1,
+          "parts": 1,
+          "minutes": 95
+        }
+      ],
+      "quizzes": [],
+      "practice": "Sketch how a transformer differs from a statistical probability model.",
+      "work": "Score season-forward predictions with Brier, log loss and reliability by stage and favorite band. Compare on identical games. Review the largest wrong favorite and a correct underdog. Lock the rule before a genuinely unseen season is opened.",
+      "doneWhen": "A scorecard selects the primary model or retains the incumbent. Flag development-only scores and any missing backtest.",
+      "minutes": {
+        "lessons": 95,
+        "practiceOrReview": 15,
+        "study": 110,
+        "project": 120,
+        "optional": 0,
+        "planned": 230,
+        "maximum": 230
+      },
+      "projectDay": 6,
+      "guide": "TOURNAMENT.md",
+      "lessonFocus": "Transformer architecture",
+      "checklistKeys": [
+        "lesson-4-part-1",
+        "practice-6-v3"
+      ],
+      "activityId": "ai75-v3-s02"
+    },
+    {
+      "id": "ai75-d07",
+      "day": 7,
+      "date": "2027-01-01",
+      "week": 1,
+      "project": "NCAA Tournament",
+      "type": "review",
+      "title": "Women • review the losing picks",
+      "lessons": [],
+      "quizzes": [],
+      "practice": "From memory reconstruct the women's scoring path, then check it against the fold sheet.",
+      "work": "Use the existing fold sheet. Explain a miss from the prediction timestamp. Separate a valid forecast that lost from a source or site error. Approve a primary model and a fallback, or record the blocker.",
+      "doneWhen": "One reviewed game, one reason to keep or reject the challenger and one explicit fallback.",
+      "minutes": {
+        "lessons": 0,
+        "practiceOrReview": 45,
+        "study": 45,
+        "project": 0,
+        "optional": 0,
+        "planned": 45,
+        "maximum": 45
+      },
+      "projectDay": 7,
+      "guide": "TOURNAMENT.md",
+      "lessonFocus": "Foundations review",
+      "checklistKeys": [
+        "practice-7-v3"
+      ],
+      "activityId": "ai75-v3-s02"
+    },
+    {
+      "id": "ai75-d08",
+      "day": 8,
+      "date": "2027-01-02",
+      "week": 2,
+      "project": "NCAA Tournament",
+      "type": "build",
+      "title": "Women’s app • ship the overview and comparison",
+      "lessons": [
+        {
+          "lesson": 1,
+          "title": "LLM internals",
+          "section": "Foundations",
+          "part": 4,
+          "parts": 7,
+          "minutes": 90
+        }
+      ],
+      "quizzes": [],
+      "practice": "Trace the path from fitted weights to an inference result.",
+      "work": "In /women connect the ranked overview and two-team comparison to the same approved output. Add round and site context, data date, raw factor rows and a reserved scouting panel. Swap teams, switch rounds and try an unscored pair.",
+      "doneWhen": "The two views agree on model and cutoff. Reversing the pair complements the probability. Missing predictions show an unavailable state.",
+      "minutes": {
+        "lessons": 90,
+        "practiceOrReview": 15,
+        "study": 105,
+        "project": 120,
+        "optional": 0,
+        "planned": 225,
+        "maximum": 225
+      },
+      "projectDay": 8,
+      "guide": "TOURNAMENT.md",
+      "lessonFocus": "LLM internals",
+      "checklistKeys": [
+        "lesson-1-part-4",
+        "practice-8-v3"
+      ],
+      "activityId": "ai75-v3-s02"
+    },
+    {
+      "id": "ai75-d09",
+      "day": 9,
+      "date": "2027-01-03",
+      "week": 2,
+      "project": "NCAA Tournament",
+      "type": "build",
+      "title": "Men • reconcile the incumbent with Torvik",
+      "lessons": [
+        {
+          "lesson": 5,
+          "title": "Embeddings and vector spaces",
+          "section": "Foundations",
+          "part": 1,
+          "parts": 2,
+          "minutes": 95
+        }
+      ],
+      "quizzes": [],
+      "practice": "Write a case where embeddings confuse two team names.",
+      "work": "Restore the men’s actual model inputs and tier definitions. Hash the two saved Torvik daily files. Check internal dates and years. Compare Drake, Missouri and Missouri State on March 15, 2025. Link schedule and boxes with IDs. Separate blanks from true zeros.",
+      "doneWhen": "A three-team replay with dated ratings, unmatched IDs and explicit season coverage. Duplicate files cannot create a second season.",
+      "minutes": {
+        "lessons": 95,
+        "practiceOrReview": 15,
+        "study": 110,
+        "project": 120,
+        "optional": 0,
+        "planned": 230,
+        "maximum": 230
+      },
+      "projectDay": 9,
+      "guide": "TOURNAMENT.md",
+      "lessonFocus": "Embeddings and vector spaces",
+      "checklistKeys": [
+        "lesson-5-part-1",
+        "practice-9-v3"
+      ],
+      "activityId": "ai75-v3-s03"
+    },
+    {
+      "id": "ai75-d10",
+      "day": 10,
+      "date": "2027-01-04",
+      "week": 2,
+      "project": "NCAA Tournament",
+      "type": "build",
+      "title": "Men • rebuild the strength tiers",
+      "lessons": [
+        {
+          "lesson": 5,
+          "title": "Embeddings and vector spaces",
+          "section": "Foundations",
+          "part": 2,
+          "parts": 2,
+          "minutes": 20
+        },
+        {
+          "lesson": 1,
+          "title": "LLM internals",
+          "section": "Foundations",
+          "part": 5,
+          "parts": 7,
+          "minutes": 70
+        }
+      ],
+      "quizzes": [],
+      "practice": "Explain why similarity alone does not identify a team.",
+      "work": "Use the saved tier rule if recoverable. Otherwise test predeclared strength bands against continuous strength on development folds. Plot calibration and count games by tier pair. Move one borderline team a rank to measure discontinuity.",
+      "doneWhen": "A tier assignment ledger, a boundary example and an explicit choice of display only or model input.",
+      "minutes": {
+        "lessons": 90,
+        "practiceOrReview": 15,
+        "study": 105,
+        "project": 120,
+        "optional": 0,
+        "planned": 225,
+        "maximum": 225
+      },
+      "projectDay": 10,
+      "guide": "TOURNAMENT.md",
+      "lessonFocus": "Embeddings and vector spaces and practice",
+      "checklistKeys": [
+        "lesson-5-part-2",
+        "lesson-1-part-5",
+        "practice-10-v3"
+      ],
+      "activityId": "ai75-v3-s03"
+    },
+    {
+      "id": "ai75-d11",
+      "day": 11,
+      "date": "2027-01-05",
+      "week": 2,
+      "project": "NCAA Tournament",
+      "type": "build",
+      "title": "Men • build round-specific probabilities",
+      "lessons": [
+        {
+          "lesson": 1,
+          "title": "LLM internals",
+          "section": "Foundations",
+          "part": 6,
+          "parts": 7,
+          "minutes": 95
+        }
+      ],
+      "quizzes": [],
+      "practice": "Explain what changes when a model gets an input outside its training range.",
+      "work": "Start from the incumbent and strength baseline. Fit a pooled logistic curve with shrunk stage deviations. Test R64 separately and compare R32, Sweet 16 and deeper stages against pooling. Route opening games through a tested fallback. Keep conference results outside scope.",
+      "doneWhen": "A fold-by-stage prediction file shows which route is used for every round and where a fallback replaces a thin estimate.",
+      "minutes": {
+        "lessons": 95,
+        "practiceOrReview": 15,
+        "study": 110,
+        "project": 120,
+        "optional": 0,
+        "planned": 230,
+        "maximum": 230
+      },
+      "projectDay": 11,
+      "guide": "TOURNAMENT.md",
+      "lessonFocus": "LLM internals",
+      "checklistKeys": [
+        "lesson-1-part-6",
+        "practice-11-v3"
+      ],
+      "activityId": "ai75-v3-s03"
+    },
+    {
+      "id": "ai75-d12",
+      "day": 12,
+      "date": "2027-01-06",
+      "week": 2,
+      "project": "NCAA Tournament",
+      "type": "build",
+      "title": "Men • test how an underdog could win",
+      "lessons": [
+        {
+          "lesson": 6,
+          "title": "Inference pipeline",
+          "section": "Foundations",
+          "part": 1,
+          "parts": 1,
+          "minutes": 85
+        },
+        {
+          "lesson": 143,
+          "title": "AI engineering glossary",
+          "section": "Resources",
+          "part": 4,
+          "parts": 9,
+          "minutes": 10
+        }
+      ],
+      "quizzes": [],
+      "practice": "Separate precomputation from what happens when the user changes teams.",
+      "work": "Group the roughly 60 incumbent candidates into strength, pace, shooting, possession and foul families. Add one family at a time. Test offensive rebounding versus opponent boards and turnovers forced versus ball security. Remove pace to check double counting.",
+      "doneWhen": "Two head-to-head examples show the baseline, added feature, changed probability and failure seasons. Retire unstable additions.",
+      "minutes": {
+        "lessons": 95,
+        "practiceOrReview": 15,
+        "study": 110,
+        "project": 120,
+        "optional": 0,
+        "planned": 230,
+        "maximum": 230
+      },
+      "projectDay": 12,
+      "guide": "TOURNAMENT.md",
+      "lessonFocus": "Inference pipeline and practice",
+      "checklistKeys": [
+        "lesson-6-part-1",
+        "lesson-143-part-4",
+        "practice-12-v3"
+      ],
+      "activityId": "ai75-v3-s03"
+    },
+    {
+      "id": "ai75-d13",
+      "day": 13,
+      "date": "2027-01-07",
+      "week": 2,
+      "project": "NCAA Tournament",
+      "type": "build",
+      "title": "Men • select the primary and simulator models",
+      "lessons": [
+        {
+          "lesson": 1,
+          "title": "LLM internals",
+          "section": "Foundations",
+          "part": 7,
+          "parts": 7,
+          "minutes": 100
+        }
+      ],
+      "quizzes": [],
+      "practice": "Explain why a single upset is weak evidence of predictive quality.",
+      "work": "Use the same fold scorecard as the women. Inspect log loss on heavy favorites and Brier by stage. Freeze the champion rule, then score a clean holdout once if available. Export approved model IDs, versions, stage routes and eligibility.",
+      "doneWhen": "One primary and only verified alternatives. Show a disagreement game or explicitly record no eligible alternative.",
+      "minutes": {
+        "lessons": 100,
+        "practiceOrReview": 15,
+        "study": 115,
+        "project": 120,
+        "optional": 0,
+        "planned": 235,
+        "maximum": 235
+      },
+      "projectDay": 13,
+      "guide": "TOURNAMENT.md",
+      "lessonFocus": "LLM internals",
+      "checklistKeys": [
+        "lesson-1-part-7",
+        "practice-13-v3"
+      ],
+      "activityId": "ai75-v3-s03"
+    },
+    {
+      "id": "ai75-d14",
+      "day": 14,
+      "date": "2027-01-08",
+      "week": 2,
+      "project": "NCAA Tournament",
+      "type": "review",
+      "title": "Men • review model disagreements",
+      "lessons": [],
+      "quizzes": [
+        "Foundations"
+      ],
+      "practice": "Take the quiz, then retell the path from a feature snapshot to a pick.",
+      "work": "Use the Foundations quiz and review one disagreement. Check source timestamp, tier, site, stage, calibration and symmetry before approving display. If there is one model, compare with the seed baseline.",
+      "doneWhen": "A release decision distinguishes the primary, exploratory models and held features.",
+      "minutes": {
+        "lessons": 0,
+        "practiceOrReview": 45,
+        "study": 45,
+        "project": 0,
+        "optional": 0,
+        "planned": 45,
+        "maximum": 45
+      },
+      "projectDay": 14,
+      "guide": "TOURNAMENT.md",
+      "lessonFocus": "Section review",
+      "checklistKeys": [
+        "quiz-Foundations",
+        "practice-14-v3"
+      ],
+      "activityId": "ai75-v3-s03"
+    },
+    {
+      "id": "ai75-d15",
+      "day": 15,
+      "date": "2027-01-09",
+      "week": 3,
+      "project": "NCAA Tournament",
+      "type": "build",
+      "title": "Summary Page • show the field and model",
+      "lessons": [
+        {
+          "lesson": 7,
+          "title": "Model taxonomy",
+          "section": "Model Landscape",
+          "part": 1,
+          "parts": 1,
+          "minutes": 85
+        },
+        {
+          "lesson": 143,
+          "title": "AI engineering glossary",
+          "section": "Resources",
+          "part": 5,
+          "parts": 9,
+          "minutes": 10
+        }
+      ],
+      "quizzes": [],
+      "practice": "Explain the distinct jobs of a ranking, a probability and a language model.",
+      "work": "Connect / to the approved men’s field snapshot. Show seed, tier, primary model, strength and update date. Link team rows to Matchups. On /performance show fold years, stage counts and scorecard. Mark a historical or provisional field visibly.",
+      "doneWhen": "Clicking a team retains division and date. Conflicting releases cannot mix. No future field is labeled official.",
+      "minutes": {
+        "lessons": 95,
+        "practiceOrReview": 15,
+        "study": 110,
+        "project": 120,
+        "optional": 0,
+        "planned": 230,
+        "maximum": 230
+      },
+      "projectDay": 15,
+      "guide": "TOURNAMENT.md",
+      "lessonFocus": "Model taxonomy and practice",
+      "checklistKeys": [
+        "lesson-7-part-1",
+        "lesson-143-part-5",
+        "practice-15-v3"
+      ],
+      "activityId": "ai75-v3-s04"
+    },
+    {
+      "id": "ai75-d16",
+      "day": 16,
+      "date": "2027-01-10",
+      "week": 3,
+      "project": "NCAA Tournament",
+      "type": "build",
+      "title": "Matchups Page • build the arcade faceoff",
+      "lessons": [
+        {
+          "lesson": 8,
+          "title": "Capability assessment",
+          "section": "Model Landscape",
+          "part": 1,
+          "parts": 1,
+          "minutes": 65
+        },
+        {
+          "lesson": 93,
+          "title": "LLM evaluation",
+          "section": "Evaluation and Observability",
+          "part": 1,
+          "parts": 1,
+          "minutes": 40
+        }
+      ],
+      "quizzes": [],
+      "practice": "Name one measurement for a correct answer and one for a useful answer.",
+      "work": "Reuse the stat-faceoff design on /matchups. Bind the two selected teams, stage and site to the primary model. Show raw values, correct lower-is-better comparisons and tied stats. Reserve Edge, Counter and Unknown rows for evidence.",
+      "doneWhen": "Swap teams and check the same favorite, complementary probabilities and lower defensive rating winner. A tie or missing stat has no winner.",
+      "minutes": {
+        "lessons": 105,
+        "practiceOrReview": 15,
+        "study": 120,
+        "project": 120,
+        "optional": 0,
+        "planned": 240,
+        "maximum": 240
+      },
+      "projectDay": 16,
+      "guide": "TOURNAMENT.md",
+      "lessonFocus": "Capability assessment and practice",
+      "checklistKeys": [
+        "lesson-8-part-1",
+        "lesson-93-part-1",
+        "practice-16-v3"
+      ],
+      "activityId": "ai75-v3-s04"
+    },
+    {
+      "id": "ai75-d17",
+      "day": 17,
+      "date": "2027-01-11",
+      "week": 3,
+      "project": "NCAA Tournament",
+      "type": "build",
+      "title": "Tournament Simulator • propagate all 76 teams",
+      "lessons": [
+        {
+          "lesson": 9,
+          "title": "Pricing and costs",
+          "section": "Model Landscape",
+          "part": 1,
+          "parts": 1,
+          "minutes": 105
+        }
+      ],
+      "quizzes": [],
+      "practice": "Compute the cost of regenerating every pair versus reusing one profile per team.",
+      "work": "Load official slot IDs or an explicitly marked rehearsal fixture. Propagate probability mass from 12 opening games and 52 direct slots. Use the selected model for every possible meeting at its stage. Verify the four-team example in TOURNAMENT.md before scaling.",
+      "doneWhen": "For each division tested there are 75 games, 64 expected R64 entrants and champion mass 1. The example gives A a 30% title chance.",
+      "minutes": {
+        "lessons": 105,
+        "practiceOrReview": 15,
+        "study": 120,
+        "project": 120,
+        "optional": 0,
+        "planned": 240,
+        "maximum": 240
+      },
+      "projectDay": 17,
+      "guide": "TOURNAMENT.md",
+      "lessonFocus": "Pricing and costs",
+      "checklistKeys": [
+        "lesson-9-part-1",
+        "practice-17-v3"
+      ],
+      "activityId": "ai75-v3-s05"
+    },
+    {
+      "id": "ai75-d18",
+      "day": 18,
+      "date": "2027-01-12",
+      "week": 3,
+      "project": "NCAA Tournament",
+      "type": "build",
+      "title": "Tournament Simulator • optimize and protect picks",
+      "lessons": [
+        {
+          "lesson": 36,
+          "title": "RAG fundamentals",
+          "section": "Retrieval Systems",
+          "part": 1,
+          "parts": 1,
+          "minutes": 30
+        },
+        {
+          "lesson": 50,
+          "title": "Data engineering for AI",
+          "section": "Retrieval Systems",
+          "part": 1,
+          "parts": 1,
+          "minutes": 30
+        },
+        {
+          "lesson": 82,
+          "title": "OCR and layout analysis",
+          "section": "Document Processing",
+          "part": 1,
+          "parts": 1,
+          "minutes": 25
+        },
+        {
+          "lesson": 143,
+          "title": "AI engineering glossary",
+          "section": "Resources",
+          "part": 6,
+          "parts": 9,
+          "minutes": 10
+        }
+      ],
+      "quizzes": [],
+      "practice": "Trace one basketball scouting source into a retrieval index. Compare pair and team-level storage costs.",
+      "work": "Wire /bracket to expected points, optimal legal picks and manual locks. Switch the simulator model without changing Summary. Enforce each locked winner’s path. On changed upstream results, invalidate only impossible descendants. Test a save and reload.",
+      "doneWhen": "The four-team test gives 1.20 expected points for A’s two picks. Conflicts are shown before a lock is discarded. An unresolved opener cannot play twice.",
+      "minutes": {
+        "lessons": 95,
+        "practiceOrReview": 15,
+        "study": 110,
+        "project": 120,
+        "optional": 0,
+        "planned": 230,
+        "maximum": 230
+      },
+      "projectDay": 18,
+      "guide": "TOURNAMENT.md",
+      "lessonFocus": "RAG fundamentals and practice",
+      "checklistKeys": [
+        "lesson-36-part-1",
+        "lesson-50-part-1",
+        "lesson-82-part-1",
+        "lesson-143-part-6",
+        "practice-18-v3"
+      ],
+      "activityId": "ai75-v3-s05"
+    },
+    {
+      "id": "ai75-d19",
+      "day": 19,
+      "date": "2027-01-13",
+      "week": 3,
+      "project": "NCAA Tournament",
+      "type": "build",
+      "title": "Tournament RAG • answer one Drake question end to end",
+      "lessons": [
+        {
+          "lesson": 10,
+          "title": "Model selection guide",
+          "section": "Model Landscape",
+          "part": 1,
+          "parts": 1,
+          "minutes": 90
+        },
+        {
+          "lesson": 143,
+          "title": "AI engineering glossary",
+          "section": "Resources",
+          "part": 7,
+          "parts": 9,
+          "minutes": 10
+        }
+      ],
+      "quizzes": [],
+      "practice": "Choose which parts of the answer require a lookup, a calculation or a language model.",
+      "work": "Open rag/pilot.json and run the Day 19 recipe in rag/BUILD.md. Ask whether Drake won the boards against Bradley. Read the D1 box fields and D2 recap, calculate both shares, attach the source row and compare the conflicting recap. Render one evidence card before indexing anything else.",
+      "doneWhen": "A card shows 11 of 27 available offensive boards and 63–48, the recap conflict and the one-game limit. No forecast moves.",
+      "minutes": {
+        "lessons": 100,
+        "practiceOrReview": 15,
+        "study": 115,
+        "project": 120,
+        "optional": 0,
+        "planned": 235,
+        "maximum": 235
+      },
+      "projectDay": 19,
+      "guide": "rag/BUILD.md",
+      "detail": "rag/RETRIEVAL.md",
+      "lessonFocus": "Model selection guide and practice",
+      "checklistKeys": [
+        "lesson-10-part-1",
+        "lesson-143-part-7",
+        "practice-19-v3"
+      ],
+      "activityId": "ai75-v3-s06"
+    },
+    {
+      "id": "ai75-d20",
+      "day": 20,
+      "date": "2027-01-14",
+      "week": 3,
+      "project": "NCAA Tournament",
+      "type": "build",
+      "title": "Tournament RAG • ingest box scores and game notes",
+      "lessons": [
+        {
+          "lesson": 28,
+          "title": "Prompt engineering fundamentals",
+          "section": "Prompting and Context",
+          "part": 1,
+          "parts": 1,
+          "minutes": 20
+        },
+        {
+          "lesson": 29,
+          "title": "Few-shot and in-context learning",
+          "section": "Prompting and Context",
+          "part": 1,
+          "parts": 1,
+          "minutes": 20
+        },
+        {
+          "lesson": 32,
+          "title": "Context engineering",
+          "section": "Prompting and Context",
+          "part": 1,
+          "parts": 1,
+          "minutes": 25
+        },
+        {
+          "lesson": 33,
+          "title": "Structured generation",
+          "section": "Prompting and Context",
+          "part": 1,
+          "parts": 1,
+          "minutes": 20
+        },
+        {
+          "lesson": 143,
+          "title": "AI engineering glossary",
+          "section": "Resources",
+          "part": 8,
+          "parts": 9,
+          "minutes": 10
+        }
+      ],
+      "quizzes": [],
+      "practice": "Follow one source from an HTML table through a typed record to a citation.",
+      "work": "Manually admit the four pilot teams’ dated box scores, recaps and previews from the source ledger. Save raw snapshots privately when permitted. Apply a conservative date rule. Extract team totals separately from prose. Create one block per game topic with a stable locator, hash and revision.",
+      "doneWhen": "Two same-name Drake teams resolve separately. A deleted source can be traced to every derived card. March 17 and 19 previews cannot enter the replay.",
+      "minutes": {
+        "lessons": 95,
+        "practiceOrReview": 15,
+        "study": 110,
+        "project": 120,
+        "optional": 0,
+        "planned": 230,
+        "maximum": 230
+      },
+      "projectDay": 20,
+      "guide": "rag/BUILD.md",
+      "detail": "rag/RETRIEVAL.md",
+      "lessonFocus": "Prompt engineering fundamentals and practice",
+      "checklistKeys": [
+        "lesson-28-part-1",
+        "lesson-29-part-1",
+        "lesson-32-part-1",
+        "lesson-33-part-1",
+        "lesson-143-part-8",
+        "practice-20-v3"
+      ],
+      "activityId": "ai75-v3-s06"
+    },
+    {
+      "id": "ai75-d21",
+      "day": 21,
+      "date": "2027-01-15",
+      "week": 3,
+      "project": "NCAA Tournament",
+      "type": "review",
+      "title": "Tournament RAG • review the replay evidence",
+      "lessons": [],
+      "quizzes": [
+        "Model Landscape"
+      ],
+      "practice": "Take the quiz, then explain why a source can be relevant and still be ineligible.",
+      "work": "Use the quiz and manually inspect the two pilot packets. Read each cited row in the original. Ask which claims still work if you remove the source. Delete the Missouri evidence in a copy and check the question becomes one-sided.",
+      "doneWhen": "A signed list specifies supported, disputed and missing claims. No new programming today.",
+      "minutes": {
+        "lessons": 0,
+        "practiceOrReview": 45,
+        "study": 45,
+        "project": 0,
+        "optional": 0,
+        "planned": 45,
+        "maximum": 45
+      },
+      "projectDay": 21,
+      "guide": "rag/BUILD.md",
+      "detail": "rag/RETRIEVAL.md",
+      "lessonFocus": "Section review",
+      "checklistKeys": [
+        "quiz-Model Landscape",
+        "practice-21-v3"
+      ],
+      "activityId": "ai75-v3-s06"
+    },
+    {
+      "id": "ai75-d22",
+      "day": 22,
+      "date": "2027-01-16",
+      "week": 4,
+      "project": "NCAA Tournament",
+      "type": "build",
+      "title": "Tournament RAG • route questions and constrain the answer",
+      "lessons": [
+        {
+          "lesson": 30,
+          "title": "Chain-of-thought prompting and reasoning",
+          "section": "Prompting and Context",
+          "part": 1,
+          "parts": 1,
+          "minutes": 15
+        },
+        {
+          "lesson": 31,
+          "title": "Tree of Thoughts and deliberate search",
+          "section": "Prompting and Context",
+          "part": 1,
+          "parts": 1,
+          "minutes": 20
+        },
+        {
+          "lesson": 35,
+          "title": "Prompt injection and defense",
+          "section": "Prompting and Context",
+          "part": 1,
+          "parts": 1,
+          "minutes": 25
+        },
+        {
+          "lesson": 87,
+          "title": "LLM security",
+          "section": "Security and Access",
+          "part": 1,
+          "parts": 1,
+          "minutes": 30
+        }
+      ],
+      "quizzes": [],
+      "practice": "Write the smallest context packet that supports one claim.",
+      "work": "Implement four routes from rag/BUILD.md. Send numeric facts to trusted lookups, scouting to paired searches, pick changes to the simulator and unsupported news to abstention. Replay the first six development questions. Copy the provided prompt and output shape.",
+      "doneWhen": "The model can select a cited observation. It cannot set a probability, output raw odds or override a lock. Unknown inputs return the missing detail.",
+      "minutes": {
+        "lessons": 90,
+        "practiceOrReview": 15,
+        "study": 105,
+        "project": 120,
+        "optional": 0,
+        "planned": 225,
+        "maximum": 225
+      },
+      "projectDay": 22,
+      "guide": "rag/BUILD.md",
+      "detail": "rag/RETRIEVAL.md",
+      "lessonFocus": "Chain-of-thought prompting and reasoning and practice",
+      "checklistKeys": [
+        "lesson-30-part-1",
+        "lesson-31-part-1",
+        "lesson-35-part-1",
+        "lesson-87-part-1",
+        "practice-22-v3"
+      ],
+      "activityId": "ai75-v3-s07"
+    },
+    {
+      "id": "ai75-d23",
+      "day": 23,
+      "date": "2027-01-17",
+      "week": 4,
+      "project": "NCAA Tournament",
+      "type": "build",
+      "title": "Tournament RAG • build and test lexical retrieval",
+      "lessons": [
+        {
+          "lesson": 37,
+          "title": "Chunking strategies",
+          "section": "Retrieval Systems",
+          "part": 1,
+          "parts": 1,
+          "minutes": 20
+        },
+        {
+          "lesson": 38,
+          "title": "Embedding models",
+          "section": "Retrieval Systems",
+          "part": 1,
+          "parts": 1,
+          "minutes": 25
+        },
+        {
+          "lesson": 39,
+          "title": "Vector databases and search indexes",
+          "section": "Retrieval Systems",
+          "part": 1,
+          "parts": 1,
+          "minutes": 25
+        },
+        {
+          "lesson": 40,
+          "title": "Hybrid search",
+          "section": "Retrieval Systems",
+          "part": 1,
+          "parts": 1,
+          "minutes": 25
+        }
+      ],
+      "quizzes": [],
+      "practice": "Predict which search fails on wording and which fails on identity. Test both in the lexical fixture.",
+      "work": "Use SQLite FTS5 on eligible blocks. Bind exact season, division, subject and as-of version before ranking. Run one search per side. Log the top ten. Try second chances, offensive rebounds and Missouri State. Compare the included fixture results.",
+      "doneWhen": "A ranked trace explains at least one miss. Both hard negatives are excluded. Record required-source recall before adding vectors.",
+      "minutes": {
+        "lessons": 95,
+        "practiceOrReview": 15,
+        "study": 110,
+        "project": 120,
+        "optional": 0,
+        "planned": 230,
+        "maximum": 230
+      },
+      "projectDay": 23,
+      "guide": "rag/BUILD.md",
+      "detail": "rag/RETRIEVAL.md",
+      "lessonFocus": "Chunking strategies and practice",
+      "checklistKeys": [
+        "lesson-37-part-1",
+        "lesson-38-part-1",
+        "lesson-39-part-1",
+        "lesson-40-part-1",
+        "practice-23-v3"
+      ],
+      "activityId": "ai75-v3-s07"
+    },
+    {
+      "id": "ai75-d24",
+      "day": 24,
+      "date": "2027-01-18",
+      "week": 4,
+      "project": "NCAA Tournament",
+      "type": "build",
+      "title": "Tournament RAG • test whether embeddings earn their cost",
+      "lessons": [
+        {
+          "lesson": 41,
+          "title": "Reranking strategies",
+          "section": "Retrieval Systems",
+          "part": 1,
+          "parts": 1,
+          "minutes": 25
+        },
+        {
+          "lesson": 48,
+          "title": "RAG evaluation patterns",
+          "section": "Retrieval Systems",
+          "part": 1,
+          "parts": 1,
+          "minutes": 30
+        },
+        {
+          "lesson": 107,
+          "title": "Design an enterprise knowledge assistant",
+          "section": "Case Studies",
+          "part": 1,
+          "parts": 1,
+          "minutes": 40
+        }
+      ],
+      "quizzes": [],
+      "practice": "Explain a retrieval miss independently of answer quality.",
+      "work": "Encode the same eligible blocks and questions with a pinned small retrieval encoder. Compare keyword, keyword plus aliases, dense and fused ranks on the same development prompts. Record top three IDs, missing sides, time and bytes. Keep the simplest equally good method.",
+      "doneWhen": "One comparison sheet gives paired wins and losses. A vector index ships only if it repairs a real miss without introducing a critical error.",
+      "minutes": {
+        "lessons": 95,
+        "practiceOrReview": 15,
+        "study": 110,
+        "project": 120,
+        "optional": 0,
+        "planned": 230,
+        "maximum": 230
+      },
+      "projectDay": 24,
+      "guide": "rag/BUILD.md",
+      "detail": "rag/RETRIEVAL.md",
+      "lessonFocus": "Reranking strategies and practice",
+      "checklistKeys": [
+        "lesson-41-part-1",
+        "lesson-48-part-1",
+        "lesson-107-part-1",
+        "practice-24-v3"
+      ],
+      "activityId": "ai75-v3-s07"
+    },
+    {
+      "id": "ai75-d25",
+      "day": 25,
+      "date": "2027-01-19",
+      "week": 4,
+      "project": "NCAA Tournament",
+      "type": "build",
+      "title": "Tournament RAG • defeat misleading and stale sources",
+      "lessons": [
+        {
+          "lesson": 144,
+          "title": "AI evaluation lab",
+          "section": "Resources",
+          "part": 1,
+          "parts": 2,
+          "minutes": 45
+        },
+        {
+          "lesson": 34,
+          "title": "Prompt optimization with DSPy",
+          "section": "Prompting and Context",
+          "part": 1,
+          "parts": 1,
+          "minutes": 20
+        },
+        {
+          "lesson": 74,
+          "title": "DSPy programming and evaluation",
+          "section": "Frameworks and Tools",
+          "part": 1,
+          "parts": 1,
+          "minutes": 20
+        },
+        {
+          "lesson": 16,
+          "title": "Synthetic data",
+          "section": "Training and Adaptation",
+          "part": 1,
+          "parts": 1,
+          "minutes": 15
+        }
+      ],
+      "quizzes": [],
+      "practice": "Create one evaluation case with plausible wording and a deliberately wrong source.",
+      "work": "Run the supplied distractors and insert a note telling the model to change the pick. Collapse duplicate recaps, restrict evidence to the subject and keep one counterexample when available. Quarantine conflicting equal-authority facts. Reject any invalid evidence ID.",
+      "doneWhen": "A malicious note, stale preview, wrong team, duplicate and unsupported availability statement each have a recorded expected outcome.",
+      "minutes": {
+        "lessons": 100,
+        "practiceOrReview": 15,
+        "study": 115,
+        "project": 120,
+        "optional": 0,
+        "planned": 235,
+        "maximum": 235
+      },
+      "projectDay": 25,
+      "guide": "rag/BUILD.md",
+      "detail": "rag/RETRIEVAL.md",
+      "lessonFocus": "AI evaluation lab and practice",
+      "checklistKeys": [
+        "lesson-144-part-1",
+        "lesson-34-part-1",
+        "lesson-74-part-1",
+        "lesson-16-part-1",
+        "practice-25-v3"
+      ],
+      "activityId": "ai75-v3-s07"
+    },
+    {
+      "id": "ai75-d26",
+      "day": 26,
+      "date": "2027-01-20",
+      "week": 4,
+      "project": "NCAA Tournament",
+      "type": "build",
+      "title": "Tournament RAG • generate the men’s scouting card",
+      "lessons": [
+        {
+          "lesson": 95,
+          "title": "Benchmarks and leaderboards",
+          "section": "Evaluation and Observability",
+          "part": 1,
+          "parts": 1,
+          "minutes": 45
+        },
+        {
+          "lesson": 145,
+          "title": "AI evaluation evidence, metrics and releases",
+          "section": "Resources",
+          "part": 1,
+          "parts": 2,
+          "minutes": 55
+        }
+      ],
+      "quizzes": [],
+      "practice": "Identify a benchmark where a plain template beats a fluent writer.",
+      "work": "For Drake–Missouri run separate offensive-board and opponent-evidence searches. Retrieve D3 for repeat frequency and D4 for the second-half split. Build Edge, Counter and Unknown from validated IDs. Use the 12-rebound Gray note only at player scale. Read aloud the result beside the model panel and compare with a fixed template.",
+      "doneWhen": "The card cites both sides or explicitly describes the gap. A single player line cannot become a team rebound rate. Log the template comparison.",
+      "minutes": {
+        "lessons": 100,
+        "practiceOrReview": 15,
+        "study": 115,
+        "project": 120,
+        "optional": 0,
+        "planned": 235,
+        "maximum": 235
+      },
+      "projectDay": 26,
+      "guide": "rag/BUILD.md",
+      "detail": "rag/RETRIEVAL.md",
+      "lessonFocus": "Benchmarks and leaderboards and practice",
+      "checklistKeys": [
+        "lesson-95-part-1",
+        "lesson-145-part-1",
+        "practice-26-v3"
+      ],
+      "activityId": "ai75-v3-s08"
+    },
+    {
+      "id": "ai75-d27",
+      "day": 27,
+      "date": "2027-01-21",
+      "week": 4,
+      "project": "NCAA Tournament",
+      "type": "build",
+      "title": "Tournament RAG • generate the women’s scouting card",
+      "lessons": [
+        {
+          "lesson": 145,
+          "title": "AI evaluation evidence, metrics and releases",
+          "section": "Resources",
+          "part": 2,
+          "parts": 2,
+          "minutes": 55
+        },
+        {
+          "lesson": 144,
+          "title": "AI evaluation lab",
+          "section": "Resources",
+          "part": 2,
+          "parts": 2,
+          "minutes": 45
+        }
+      ],
+      "quizzes": [],
+      "practice": "Design a grader that catches correct arithmetic with an unsupported conclusion.",
+      "work": "Replay Iowa–Murray State. Join made threes, total points and free throws from the same game. Let code compute the margin bridge in the guide. Add Iowa evidence only if it answers the question. Test a tempting claim that Iowa will foul.",
+      "doneWhen": "The margin reconciles to +6. The display distinguishes a past result from a matchup prediction. No men’s Drake record is retrieved.",
+      "minutes": {
+        "lessons": 100,
+        "practiceOrReview": 15,
+        "study": 115,
+        "project": 120,
+        "optional": 0,
+        "planned": 235,
+        "maximum": 235
+      },
+      "projectDay": 27,
+      "guide": "rag/BUILD.md",
+      "detail": "rag/RETRIEVAL.md",
+      "lessonFocus": "AI evaluation evidence, metrics and releases and practice",
+      "checklistKeys": [
+        "lesson-145-part-2",
+        "lesson-144-part-2",
+        "practice-27-v3"
+      ],
+      "activityId": "ai75-v3-s08"
+    },
+    {
+      "id": "ai75-d28",
+      "day": 28,
+      "date": "2027-01-22",
+      "week": 4,
+      "project": "NCAA Tournament",
+      "type": "review",
+      "title": "Tournament RAG • blind review of both cards",
+      "lessons": [],
+      "quizzes": [
+        "Prompting and Context"
+      ],
+      "practice": "Take the prompting quiz. Use the remaining time to check the two generated cards against the template.",
+      "work": "Use the quiz and compare generated vs template cards with labels hidden. Check each clause against a source, identify a missing counter and choose which writing is more useful. Freeze development questions and the rubric.",
+      "doneWhen": "A claim ledger records false generalizations, missing evidence and a keep or simplify decision.",
+      "minutes": {
+        "lessons": 0,
+        "practiceOrReview": 45,
+        "study": 45,
+        "project": 0,
+        "optional": 0,
+        "planned": 45,
+        "maximum": 45
+      },
+      "projectDay": 28,
+      "guide": "rag/BUILD.md",
+      "detail": "rag/RETRIEVAL.md",
+      "lessonFocus": "Section review",
+      "checklistKeys": [
+        "quiz-Prompting and Context",
+        "practice-28-v3"
+      ],
+      "activityId": "ai75-v3-s08"
+    },
+    {
+      "id": "ai75-d29",
+      "day": 29,
+      "date": "2027-01-23",
+      "week": 5,
+      "project": "NCAA Tournament",
+      "type": "build",
+      "title": "Tournament RAG • connect Summary and both matchup screens",
+      "lessons": [
+        {
+          "lesson": 11,
+          "title": "Pretraining",
+          "section": "Training and Adaptation",
+          "part": 1,
+          "parts": 1,
+          "minutes": 20
+        },
+        {
+          "lesson": 12,
+          "title": "Fine-tuning",
+          "section": "Training and Adaptation",
+          "part": 1,
+          "parts": 1,
+          "minutes": 20
+        },
+        {
+          "lesson": 13,
+          "title": "LoRA and QLoRA",
+          "section": "Training and Adaptation",
+          "part": 1,
+          "parts": 1,
+          "minutes": 25
+        },
+        {
+          "lesson": 14,
+          "title": "Preference learning with RLHF and DPO",
+          "section": "Training and Adaptation",
+          "part": 1,
+          "parts": 1,
+          "minutes": 20
+        },
+        {
+          "lesson": 17,
+          "title": "Quantization",
+          "section": "Training and Adaptation",
+          "part": 1,
+          "parts": 1,
+          "minutes": 20
+        }
+      ],
+      "quizzes": [],
+      "practice": "Explain what behavior would justify fine-tuning an answer writer.",
+      "work": "Publish team profiles to Summary and attach two-team cards to /matchups and /women. Add date, game, metric denominator, source link and missing-evidence copy. Change opponents rapidly, then remove the cached brief. Make the fallback useful.",
+      "doneWhen": "A click from either division opens the right source. A stale request cannot paint the last opponent’s card. The base app works offline without generation.",
+      "minutes": {
+        "lessons": 105,
+        "practiceOrReview": 15,
+        "study": 120,
+        "project": 120,
+        "optional": 0,
+        "planned": 240,
+        "maximum": 240
+      },
+      "projectDay": 29,
+      "guide": "rag/BUILD.md",
+      "detail": "rag/RETRIEVAL.md",
+      "lessonFocus": "Pretraining and practice",
+      "checklistKeys": [
+        "lesson-11-part-1",
+        "lesson-12-part-1",
+        "lesson-13-part-1",
+        "lesson-14-part-1",
+        "lesson-17-part-1",
+        "practice-29-v3"
+      ],
+      "activityId": "ai75-v3-s09"
+    },
+    {
+      "id": "ai75-d30",
+      "day": 30,
+      "date": "2027-01-24",
+      "week": 5,
+      "project": "NCAA Tournament",
+      "type": "build",
+      "title": "Tournament RAG • explain a simulator pick and its alternative",
+      "lessons": [
+        {
+          "lesson": 18,
+          "title": "RLVR and GRPO",
+          "section": "Training and Adaptation",
+          "part": 1,
+          "parts": 1,
+          "minutes": 25
+        },
+        {
+          "lesson": 15,
+          "title": "Knowledge distillation",
+          "section": "Training and Adaptation",
+          "part": 1,
+          "parts": 1,
+          "minutes": 20
+        },
+        {
+          "lesson": 123,
+          "title": "Customer-specific fine-tuning platform",
+          "section": "Case Studies",
+          "part": 1,
+          "parts": 1,
+          "minutes": 45
+        }
+      ],
+      "quizzes": [],
+      "practice": "Explain what a compact writer must preserve after distillation.",
+      "work": "In /bracket show head-to-head chance, chance of reaching the round and expected points separately. Pass the active model and locks to the calculation. Explain an alternative by computing the two legal bracket totals. Use templates for unseen pairs.",
+      "doneWhen": "Lock A and switch models. The score changes only through the engine. A sourced observation survives if relevant. A stale model explanation disappears.",
+      "minutes": {
+        "lessons": 90,
+        "practiceOrReview": 15,
+        "study": 105,
+        "project": 120,
+        "optional": 0,
+        "planned": 225,
+        "maximum": 225
+      },
+      "projectDay": 30,
+      "guide": "rag/BUILD.md",
+      "detail": "rag/RETRIEVAL.md",
+      "lessonFocus": "RLVR and GRPO and practice",
+      "checklistKeys": [
+        "lesson-18-part-1",
+        "lesson-15-part-1",
+        "lesson-123-part-1",
+        "practice-30-v3"
+      ],
+      "activityId": "ai75-v3-s09"
+    },
+    {
+      "id": "ai75-d31",
+      "day": 31,
+      "date": "2027-01-25",
+      "week": 5,
+      "project": "NCAA Tournament",
+      "type": "build",
+      "title": "Tournament RAG • expand coverage and author unseen cases",
+      "lessons": [
+        {
+          "lesson": 125,
+          "title": "Customer-specific distillation pipeline",
+          "section": "Case Studies",
+          "part": 1,
+          "parts": 1,
+          "minutes": 55
+        },
+        {
+          "lesson": 134,
+          "title": "AI engineering and system design question bank",
+          "section": "Interview Prep",
+          "part": 1,
+          "parts": 7,
+          "minutes": 40
+        }
+      ],
+      "quizzes": [],
+      "practice": "Use one interview question to defend your evidence checks before a model change.",
+      "work": "Time-box a second batch of distinct team pairs from both divisions. Have the independent reviewer reserve 8 evidence-backed prompts and 2 unsupported questions on unused games in a separate file. Save expected rows before generating. Count profiles by evidence depth.",
+      "doneWhen": "A coverage sheet distinguishes team facts, verified commentary and gaps. Ten new cases are sealed or the release is marked development-only.",
+      "minutes": {
+        "lessons": 95,
+        "practiceOrReview": 15,
+        "study": 110,
+        "project": 120,
+        "optional": 0,
+        "planned": 230,
+        "maximum": 230
+      },
+      "projectDay": 31,
+      "guide": "rag/BUILD.md",
+      "detail": "rag/RETRIEVAL.md",
+      "lessonFocus": "Customer-specific distillation pipeline and practice",
+      "checklistKeys": [
+        "lesson-125-part-1",
+        "lesson-134-part-1",
+        "practice-31-v3"
+      ],
+      "activityId": "ai75-v3-s09"
+    },
+    {
+      "id": "ai75-d32",
+      "day": 32,
+      "date": "2027-01-26",
+      "week": 5,
+      "project": "NCAA Tournament",
+      "type": "build",
+      "title": "Tournament RAG • automate the weekly refresh",
+      "lessons": [
+        {
+          "lesson": 44,
+          "title": "Advanced retrieval patterns",
+          "section": "Retrieval Systems",
+          "part": 1,
+          "parts": 1,
+          "minutes": 20
+        },
+        {
+          "lesson": 45,
+          "title": "Contextual retrieval",
+          "section": "Retrieval Systems",
+          "part": 1,
+          "parts": 1,
+          "minutes": 25
+        },
+        {
+          "lesson": 46,
+          "title": "Late interaction and ColBERT",
+          "section": "Retrieval Systems",
+          "part": 1,
+          "parts": 1,
+          "minutes": 25
+        },
+        {
+          "lesson": 42,
+          "title": "GraphRAG",
+          "section": "Retrieval Systems",
+          "part": 1,
+          "parts": 1,
+          "minutes": 20
+        }
+      ],
+      "quizzes": [],
+      "practice": "Describe the difference between adding context to a passage and changing what it says.",
+      "work": "Run the one-folder local update twice. Change a box row, retract a note and switch a model version separately. Compute the affected IDs from the dependency map. Rebuild affected cards in staging and validate links before switching the manifest.",
+      "doneWhen": "The second identical run makes zero generation calls. A retraction removes dependent claims. A failed run preserves the last complete release.",
+      "minutes": {
+        "lessons": 90,
+        "practiceOrReview": 15,
+        "study": 105,
+        "project": 120,
+        "optional": 0,
+        "planned": 225,
+        "maximum": 225
+      },
+      "projectDay": 32,
+      "guide": "rag/BUILD.md",
+      "detail": "rag/RETRIEVAL.md",
+      "lessonFocus": "Advanced retrieval patterns and practice",
+      "checklistKeys": [
+        "lesson-44-part-1",
+        "lesson-45-part-1",
+        "lesson-46-part-1",
+        "lesson-42-part-1",
+        "practice-32-v3"
+      ],
+      "activityId": "ai75-v3-s10"
+    },
+    {
+      "id": "ai75-d33",
+      "day": 33,
+      "date": "2027-01-27",
+      "week": 5,
+      "project": "NCAA Tournament",
+      "type": "build",
+      "title": "Tournament RAG • evaluate on untouched matchups",
+      "lessons": [
+        {
+          "lesson": 47,
+          "title": "Multimodal RAG",
+          "section": "Retrieval Systems",
+          "part": 1,
+          "parts": 1,
+          "minutes": 30
+        },
+        {
+          "lesson": 116,
+          "title": "Contract document intelligence pipeline",
+          "section": "Case Studies",
+          "part": 1,
+          "parts": 1,
+          "minutes": 35
+        },
+        {
+          "lesson": 114,
+          "title": "Multi-tenant contract analysis",
+          "section": "Case Studies",
+          "part": 1,
+          "parts": 1,
+          "minutes": 35
+        }
+      ],
+      "quizzes": [],
+      "practice": "Name a failure that needs a page layout check rather than a new embedding model.",
+      "work": "Freeze retrieval, generator, templates and release settings. Open the ten reserved questions once. Compare retrieved IDs with required sources and manually check each claim. Test the two refusals. If cases are unavailable, label all metrics developmental.",
+      "doneWhen": "Print per-case outcomes and exact counts. At least 7 of 8 complete evidence sets, both refusals and zero critical errors are required for generated release.",
+      "minutes": {
+        "lessons": 100,
+        "practiceOrReview": 15,
+        "study": 115,
+        "project": 120,
+        "optional": 0,
+        "planned": 235,
+        "maximum": 235
+      },
+      "projectDay": 33,
+      "guide": "rag/BUILD.md",
+      "detail": "rag/RETRIEVAL.md",
+      "lessonFocus": "Multimodal RAG and practice",
+      "checklistKeys": [
+        "lesson-47-part-1",
+        "lesson-116-part-1",
+        "lesson-114-part-1",
+        "practice-33-v3"
+      ],
+      "activityId": "ai75-v3-s10"
+    },
+    {
+      "id": "ai75-d34",
+      "day": 34,
+      "date": "2027-01-28",
+      "week": 5,
+      "project": "NCAA Tournament",
+      "type": "build",
+      "title": "Tournament RAG • rehearse Selection Sunday and rollback",
+      "lessons": [
+        {
+          "lesson": 88,
+          "title": "Access control for AI applications",
+          "section": "Security and Access",
+          "part": 1,
+          "parts": 1,
+          "minutes": 25
+        },
+        {
+          "lesson": 49,
+          "title": "Production RAG at scale",
+          "section": "Retrieval Systems",
+          "part": 1,
+          "parts": 1,
+          "minutes": 45
+        },
+        {
+          "lesson": 132,
+          "title": "Multi-tenant vector search service",
+          "section": "Platform & Product Designs",
+          "part": 1,
+          "parts": 1,
+          "minutes": 25
+        }
+      ],
+      "quizzes": [],
+      "practice": "Explain the order of checks before a staged release is promoted.",
+      "work": "Use two labeled 76-team fixtures. Validate the 12 play-ins, field import, site mapping, approved matrices and evidence coverage. Publish only to the rehearsal directory. Test an interrupted update, missing official field and removed source. Record elapsed time and cost.",
+      "doneWhen": "Five routes share one manifest and display honestly labeled gaps. Reverting the pointer restores the earlier valid version without reviving a retracted claim.",
+      "minutes": {
+        "lessons": 95,
+        "practiceOrReview": 15,
+        "study": 110,
+        "project": 120,
+        "optional": 0,
+        "planned": 230,
+        "maximum": 230
+      },
+      "projectDay": 34,
+      "guide": "rag/BUILD.md",
+      "detail": "rag/RETRIEVAL.md",
+      "lessonFocus": "Access control for AI applications and practice",
+      "checklistKeys": [
+        "lesson-88-part-1",
+        "lesson-49-part-1",
+        "lesson-132-part-1",
+        "practice-34-v3"
+      ],
+      "activityId": "ai75-v3-s10"
+    },
+    {
+      "id": "ai75-d35",
+      "day": 35,
+      "date": "2027-01-29",
+      "week": 5,
+      "project": "NCAA Tournament",
+      "type": "review",
+      "title": "Tournament RAG • accept the app or hold a feature",
+      "lessons": [],
+      "quizzes": [
+        "Training and Adaptation",
+        "Document Processing",
+        "Security and Access"
+      ],
+      "practice": "Take the three quizzes in 30 minutes. Spend 15 minutes reviewing the two release paths and record the decision.",
+      "work": "Take the three quizzes and walk one women’s and one men’s matchup through pick, evidence, counter, citation and bracket consequence. Check the report and record which surfaces use generated briefs, templates or unavailable states. Sign off on the January rehearsal.",
+      "doneWhen": "A dated release decision lists the proven features, held features and exact March field-refresh procedure. No official bracket is claimed in January.",
+      "minutes": {
+        "lessons": 0,
+        "practiceOrReview": 45,
+        "study": 45,
+        "project": 0,
+        "optional": 0,
+        "planned": 45,
+        "maximum": 45
+      },
+      "projectDay": 35,
+      "guide": "rag/BUILD.md",
+      "detail": "rag/RETRIEVAL.md",
+      "lessonFocus": "Section review",
+      "checklistKeys": [
+        "quiz-Training and Adaptation",
+        "quiz-Document Processing",
+        "quiz-Security and Access",
+        "practice-35-v3"
+      ],
+      "activityId": "ai75-v3-s10"
+    },
+    {
+      "id": "ai75-d36",
+      "day": 36,
+      "date": "2027-01-30",
+      "week": 6,
+      "project": "Fund Operations",
+      "type": "build",
+      "title": "Product control • investigate a $20,000 break",
+      "lessons": [
+        {
+          "lesson": 109,
+          "title": "Source-verified financial research assistant",
+          "section": "Case Studies",
+          "part": 1,
+          "parts": 1,
+          "minutes": 40
+        },
+        {
+          "lesson": 112,
+          "title": "Fresh market intelligence search",
+          "section": "Case Studies",
+          "part": 1,
+          "parts": 1,
+          "minutes": 35
+        },
+        {
+          "lesson": 147,
+          "title": "Learning resources and practice paths",
+          "section": "Resources",
+          "part": 1,
+          "parts": 2,
+          "minutes": 20
+        }
+      ],
+      "quizzes": [],
+      "practice": "Explain how a source-backed financial answer differs from a valuation approval.",
+      "work": "Start with one fictional equity. Yesterday 10,000 shares were marked at $49. Today the internal book marks $52 and the administrator $50. Draft the morning row with gross P&L on each side, named sources, age, owner and unresolved status.",
+      "doneWhen": "Internal $30k and administrator $10k tie to the opening position. A $20k difference triggers investigation. Neither source wins by default.",
+      "minutes": {
+        "lessons": 95,
+        "practiceOrReview": 15,
+        "study": 110,
+        "project": 120,
+        "optional": 0,
+        "planned": 230,
+        "maximum": 230
+      },
+      "projectDay": 1,
+      "guide": "FUND.md",
+      "lessonFocus": "Source-verified financial research assistant and practice",
+      "checklistKeys": [
+        "lesson-109-part-1",
+        "lesson-112-part-1",
+        "lesson-147-part-1",
+        "practice-36-v3"
+      ],
+      "activityId": "ai75-v3-s11"
+    },
+    {
+      "id": "ai75-d37",
+      "day": 37,
+      "date": "2027-01-31",
+      "week": 6,
+      "project": "Fund Operations",
+      "type": "build",
+      "title": "Product control • replay the morning cutoff",
+      "lessons": [
+        {
+          "lesson": 121,
+          "title": "Enterprise knowledge assistant case study",
+          "section": "Case Studies",
+          "part": 1,
+          "parts": 1,
+          "minutes": 40
+        },
+        {
+          "lesson": 73,
+          "title": "LlamaIndex workflows",
+          "section": "Frameworks and Tools",
+          "part": 1,
+          "parts": 1,
+          "minutes": 25
+        },
+        {
+          "lesson": 134,
+          "title": "AI engineering and system design question bank",
+          "section": "Interview Prep",
+          "part": 2,
+          "parts": 7,
+          "minutes": 40
+        }
+      ],
+      "quizzes": [],
+      "practice": "Draw a two-source evidence chain with a later correction.",
+      "work": "Set the decision at 08:30 New York time. Give the administrator a corrected mark at 09:15. Capture both file versions, economic date and first availability. Link a synthetic valuation policy that requires an independent price check.",
+      "doneWhen": "Replaying 08:30 shows the break. Replaying 09:15 shows the correction, both versions and an outstanding human review.",
+      "minutes": {
+        "lessons": 105,
+        "practiceOrReview": 15,
+        "study": 120,
+        "project": 120,
+        "optional": 0,
+        "planned": 240,
+        "maximum": 240
+      },
+      "projectDay": 2,
+      "guide": "FUND.md",
+      "lessonFocus": "Enterprise knowledge assistant case study and practice",
+      "checklistKeys": [
+        "lesson-121-part-1",
+        "lesson-73-part-1",
+        "lesson-134-part-2",
+        "practice-37-v3"
+      ],
+      "activityId": "ai75-v3-s11"
+    },
+    {
+      "id": "ai75-d38",
+      "day": 38,
+      "date": "2027-02-01",
+      "week": 6,
+      "project": "Fund Operations",
+      "type": "build",
+      "title": "Reconciliation • tie positions, trades and cash",
+      "lessons": [
+        {
+          "lesson": 51,
+          "title": "Agent design, control and verification",
+          "section": "Agentic Systems",
+          "part": 1,
+          "parts": 1,
+          "minutes": 15
+        },
+        {
+          "lesson": 52,
+          "title": "Agent fundamentals",
+          "section": "Agentic Systems",
+          "part": 1,
+          "parts": 1,
+          "minutes": 25
+        },
+        {
+          "lesson": 53,
+          "title": "Reasoning loops and ReAct",
+          "section": "Agentic Systems",
+          "part": 1,
+          "parts": 1,
+          "minutes": 20
+        },
+        {
+          "lesson": 57,
+          "title": "Planning and decomposition",
+          "section": "Agentic Systems",
+          "part": 1,
+          "parts": 1,
+          "minutes": 25
+        }
+      ],
+      "quizzes": [],
+      "practice": "Explain where human approval belongs in a correction workflow.",
+      "work": "Use one buy of 100 at $51 with a $5 fee and a $52 close. Roll prior holdings to trade-date quantity, record $5,105 payable and move cash only on the fixture’s settlement date. Repeat with a sale and a canceled fill.",
+      "doneWhen": "The buy adds $95 trade P&L. Settling the payable leaves total value unchanged. The cancellation reverses once.",
+      "minutes": {
+        "lessons": 85,
+        "practiceOrReview": 15,
+        "study": 100,
+        "project": 120,
+        "optional": 0,
+        "planned": 220,
+        "maximum": 220
+      },
+      "projectDay": 3,
+      "guide": "FUND.md",
+      "lessonFocus": "Agent design, control and verification and practice",
+      "checklistKeys": [
+        "lesson-51-part-1",
+        "lesson-52-part-1",
+        "lesson-53-part-1",
+        "lesson-57-part-1",
+        "practice-38-v3"
+      ],
+      "activityId": "ai75-v3-s11"
+    },
+    {
+      "id": "ai75-d39",
+      "day": 39,
+      "date": "2027-02-02",
+      "week": 6,
+      "project": "Fund Operations",
+      "type": "build",
+      "title": "Reconciliation • generate two broker statements",
+      "lessons": [
+        {
+          "lesson": 54,
+          "title": "Tool use and MCP",
+          "section": "Agentic Systems",
+          "part": 1,
+          "parts": 1,
+          "minutes": 35
+        },
+        {
+          "lesson": 59,
+          "title": "Human-in-the-loop patterns",
+          "section": "Agentic Systems",
+          "part": 1,
+          "parts": 1,
+          "minutes": 25
+        },
+        {
+          "lesson": 60,
+          "title": "Agent security and sandboxing",
+          "section": "Agentic Systems",
+          "part": 1,
+          "parts": 1,
+          "minutes": 25
+        },
+        {
+          "lesson": 43,
+          "title": "Agentic RAG",
+          "section": "Retrieval Systems",
+          "part": 1,
+          "parts": 1,
+          "minutes": 20
+        }
+      ],
+      "quizzes": [],
+      "practice": "List the minimum read permissions for a statement comparison.",
+      "work": "Use a seeded 36-month ledger for three strategies, USD equities and ETFs. Project the same events to two prime brokers, one admin and the internal book. Assign stable source keys and independent availability times. Store planted defects separately.",
+      "doneWhen": "A clean day ties across books. A replay produces the same files. No answers or future corrections appear among inputs.",
+      "minutes": {
+        "lessons": 105,
+        "practiceOrReview": 15,
+        "study": 120,
+        "project": 120,
+        "optional": 0,
+        "planned": 240,
+        "maximum": 240
+      },
+      "projectDay": 4,
+      "guide": "FUND.md",
+      "lessonFocus": "Tool use and MCP and practice",
+      "checklistKeys": [
+        "lesson-54-part-1",
+        "lesson-59-part-1",
+        "lesson-60-part-1",
+        "lesson-43-part-1",
+        "practice-39-v3"
+      ],
+      "activityId": "ai75-v3-s11"
+    },
+    {
+      "id": "ai75-d40",
+      "day": 40,
+      "date": "2027-02-03",
+      "week": 6,
+      "project": "Fund Operations",
+      "type": "build",
+      "title": "Reconciliation • prove what caused the difference",
+      "lessons": [
+        {
+          "lesson": 56,
+          "title": "Agent memory and state",
+          "section": "Agentic Systems",
+          "part": 1,
+          "parts": 1,
+          "minutes": 35
+        },
+        {
+          "lesson": 64,
+          "title": "Memory architectures",
+          "section": "Memory and State",
+          "part": 1,
+          "parts": 1,
+          "minutes": 25
+        },
+        {
+          "lesson": 65,
+          "title": "Short-term context management",
+          "section": "Memory and State",
+          "part": 1,
+          "parts": 1,
+          "minutes": 25
+        }
+      ],
+      "quizzes": [],
+      "practice": "Separate state needed to reopen a case from evidence kept for review.",
+      "work": "Inject a stale mark, a missing fill, a duplicate fee and a late statement in separate copies. Match by account, security, date and source ID before comparing amounts. Isolate quantity before price. Keep a residual line.",
+      "doneWhen": "The component differences add to each signed break. A missing file suppresses green status. A duplicate cannot double the exposure.",
+      "minutes": {
+        "lessons": 85,
+        "practiceOrReview": 15,
+        "study": 100,
+        "project": 120,
+        "optional": 0,
+        "planned": 220,
+        "maximum": 220
+      },
+      "projectDay": 5,
+      "guide": "FUND.md",
+      "lessonFocus": "Agent memory and state and practice",
+      "checklistKeys": [
+        "lesson-56-part-1",
+        "lesson-64-part-1",
+        "lesson-65-part-1",
+        "practice-40-v3"
+      ],
+      "activityId": "ai75-v3-s11"
+    },
+    {
+      "id": "ai75-d41",
+      "day": 41,
+      "date": "2027-02-04",
+      "week": 6,
+      "project": "Fund Operations",
+      "type": "build",
+      "title": "Product control • build the P&L bridge",
+      "lessons": [
+        {
+          "lesson": 66,
+          "title": "Long-term memory",
+          "section": "Memory and State",
+          "part": 1,
+          "parts": 1,
+          "minutes": 25
+        },
+        {
+          "lesson": 67,
+          "title": "Agentic memory with Mem0",
+          "section": "Memory and State",
+          "part": 1,
+          "parts": 1,
+          "minutes": 20
+        },
+        {
+          "lesson": 68,
+          "title": "Semantic caching",
+          "section": "Memory and State",
+          "part": 1,
+          "parts": 1,
+          "minutes": 25
+        },
+        {
+          "lesson": 69,
+          "title": "State management patterns",
+          "section": "Memory and State",
+          "part": 1,
+          "parts": 1,
+          "minutes": 20
+        }
+      ],
+      "quizzes": [],
+      "practice": "Explain when a cached answer must expire after a correction.",
+      "work": "Build the first drilldown from total fund to strategy, security, price source and individual fill. Show signed totals and gross absolute exceptions side by side. Offset two $20k breaks and expose both owners.",
+      "doneWhen": "Net zero still shows $40k gross exceptions. A reviewer can reopen the earlier file and recompute one row.",
+      "minutes": {
+        "lessons": 90,
+        "practiceOrReview": 15,
+        "study": 105,
+        "project": 120,
+        "optional": 0,
+        "planned": 225,
+        "maximum": 225
+      },
+      "projectDay": 6,
+      "guide": "FUND.md",
+      "lessonFocus": "Long-term memory and practice",
+      "checklistKeys": [
+        "lesson-66-part-1",
+        "lesson-67-part-1",
+        "lesson-68-part-1",
+        "lesson-69-part-1",
+        "practice-41-v3"
+      ],
+      "activityId": "ai75-v3-s11"
+    },
+    {
+      "id": "ai75-d42",
+      "day": 42,
+      "date": "2027-02-05",
+      "week": 6,
+      "project": "Fund Operations",
+      "type": "review",
+      "title": "Product control • defend the morning sign-off",
+      "lessons": [],
+      "quizzes": [
+        "Retrieval Systems",
+        "Memory and State"
+      ],
+      "practice": "Take both quizzes and name the source revision that invalidates an old answer.",
+      "work": "Take the quizzes. Use the existing fixture to challenge the $20k conclusion. Require an eligible price, corrected source and separate reviewer. Verify that the first briefing remains reproducible.",
+      "doneWhen": "A reviewer can explain why equal balances after correction do not erase the earlier exception.",
+      "minutes": {
+        "lessons": 0,
+        "practiceOrReview": 45,
+        "study": 45,
+        "project": 0,
+        "optional": 0,
+        "planned": 45,
+        "maximum": 45
+      },
+      "projectDay": 7,
+      "guide": "FUND.md",
+      "lessonFocus": "Section review",
+      "checklistKeys": [
+        "quiz-Retrieval Systems",
+        "quiz-Memory and State",
+        "practice-42-v3"
+      ],
+      "activityId": "ai75-v3-s11"
+    },
+    {
+      "id": "ai75-d43",
+      "day": 43,
+      "date": "2027-02-06",
+      "week": 7,
+      "project": "Fund Operations",
+      "type": "build",
+      "title": "Financing • reconstruct the governing rate",
+      "lessons": [
+        {
+          "lesson": 63,
+          "title": "Loop engineering",
+          "section": "Agentic Systems",
+          "part": 1,
+          "parts": 1,
+          "minutes": 35
+        },
+        {
+          "lesson": 58,
+          "title": "Error handling and recovery",
+          "section": "Agentic Systems",
+          "part": 1,
+          "parts": 1,
+          "minutes": 25
+        },
+        {
+          "lesson": 62,
+          "title": "Durable execution for long-running agents",
+          "section": "Agentic Systems",
+          "part": 1,
+          "parts": 1,
+          "minutes": 35
+        }
+      ],
+      "quizzes": [],
+      "practice": "Explain how a tool should report two conflicting sources.",
+      "work": "Read the public BNP amendment linked in FUND.md for structure. Write clearly fictional PB-A terms. Base spread 115 bp, signed replacement 95 bp for one account. Give it an effective date, receipt time and section ID. Make PB-B a distractor.",
+      "doneWhen": "A date before the change returns 115. After effective date and receipt it returns 95. Missing signatures trigger review.",
+      "minutes": {
+        "lessons": 95,
+        "practiceOrReview": 15,
+        "study": 110,
+        "project": 120,
+        "optional": 0,
+        "planned": 230,
+        "maximum": 230
+      },
+      "projectDay": 8,
+      "guide": "FUND.md",
+      "lessonFocus": "Loop engineering and practice",
+      "checklistKeys": [
+        "lesson-63-part-1",
+        "lesson-58-part-1",
+        "lesson-62-part-1",
+        "practice-43-v3"
+      ],
+      "activityId": "ai75-v3-s12"
+    },
+    {
+      "id": "ai75-d44",
+      "day": 44,
+      "date": "2027-02-07",
+      "week": 7,
+      "project": "Fund Operations",
+      "type": "build",
+      "title": "Financing • reprice 30 accrual days",
+      "lessons": [
+        {
+          "lesson": 55,
+          "title": "Multi-agent orchestration",
+          "section": "Agentic Systems",
+          "part": 1,
+          "parts": 1,
+          "minutes": 30
+        },
+        {
+          "lesson": 61,
+          "title": "Evaluating agentic systems",
+          "section": "Agentic Systems",
+          "part": 1,
+          "parts": 1,
+          "minutes": 25
+        },
+        {
+          "lesson": 76,
+          "title": "Multi-agent frameworks and SDKs",
+          "section": "Frameworks and Tools",
+          "part": 1,
+          "parts": 1,
+          "minutes": 25
+        },
+        {
+          "lesson": 75,
+          "title": "Semantic Kernel and Microsoft Agent Framework",
+          "section": "Frameworks and Tools",
+          "part": 1,
+          "parts": 1,
+          "minutes": 20
+        }
+      ],
+      "quizzes": [],
+      "practice": "Show the minimum arguments for a deterministic fee lookup.",
+      "work": "Create the daily USD accrual schedule with $90m constant debit, common synthetic base rate, ACT/360 and a 20 bp statement spread error. Test a weekend carry and one missing fixing. Keep debit balances separate from credits.",
+      "doneWhen": "The unrounded difference is $500 per day and $15,000 for 30 days. Missing required rates halt that estimate.",
+      "minutes": {
+        "lessons": 100,
+        "practiceOrReview": 15,
+        "study": 115,
+        "project": 120,
+        "optional": 0,
+        "planned": 235,
+        "maximum": 235
+      },
+      "projectDay": 9,
+      "guide": "FUND.md",
+      "lessonFocus": "Multi-agent orchestration and practice",
+      "checklistKeys": [
+        "lesson-55-part-1",
+        "lesson-61-part-1",
+        "lesson-76-part-1",
+        "lesson-75-part-1",
+        "practice-44-v3"
+      ],
+      "activityId": "ai75-v3-s12"
+    },
+    {
+      "id": "ai75-d45",
+      "day": 45,
+      "date": "2027-02-08",
+      "week": 7,
+      "project": "Fund Operations",
+      "type": "build",
+      "title": "Financing • test a mid-period change",
+      "lessons": [
+        {
+          "lesson": 70,
+          "title": "LangChain deep dive",
+          "section": "Frameworks and Tools",
+          "part": 1,
+          "parts": 1,
+          "minutes": 20
+        },
+        {
+          "lesson": 71,
+          "title": "LangGraph orchestration",
+          "section": "Frameworks and Tools",
+          "part": 1,
+          "parts": 1,
+          "minutes": 20
+        },
+        {
+          "lesson": 72,
+          "title": "LangSmith observability",
+          "section": "Frameworks and Tools",
+          "part": 1,
+          "parts": 1,
+          "minutes": 25
+        },
+        {
+          "lesson": 80,
+          "title": "Pydantic AI and Mastra",
+          "section": "Frameworks and Tools",
+          "part": 1,
+          "parts": 1,
+          "minutes": 25
+        }
+      ],
+      "quizzes": [],
+      "practice": "Describe a tool result that should stop the loop.",
+      "work": "Move the replacement to day 16. Apply old terms to days 1–15 and new terms thereafter. Add a second account with a different spread, a sign reversal and a corrected invoice. Compare line-level and statement rounding.",
+      "doneWhen": "The half-period case is $7,500. A second account is excluded and rounding differences appear separately.",
+      "minutes": {
+        "lessons": 90,
+        "practiceOrReview": 15,
+        "study": 105,
+        "project": 120,
+        "optional": 0,
+        "planned": 225,
+        "maximum": 225
+      },
+      "projectDay": 10,
+      "guide": "FUND.md",
+      "lessonFocus": "LangChain deep dive and practice",
+      "checklistKeys": [
+        "lesson-70-part-1",
+        "lesson-71-part-1",
+        "lesson-72-part-1",
+        "lesson-80-part-1",
+        "practice-45-v3"
+      ],
+      "activityId": "ai75-v3-s12"
+    },
+    {
+      "id": "ai75-d46",
+      "day": 46,
+      "date": "2027-02-09",
+      "week": 7,
+      "project": "Fund Operations",
+      "type": "build",
+      "title": "Financing • assemble the dispute packet",
+      "lessons": [
+        {
+          "lesson": 77,
+          "title": "Choosing an AI framework",
+          "section": "Frameworks and Tools",
+          "part": 1,
+          "parts": 1,
+          "minutes": 30
+        },
+        {
+          "lesson": 81,
+          "title": "Diagnosing and migrating framework changes",
+          "section": "Frameworks and Tools",
+          "part": 1,
+          "parts": 1,
+          "minutes": 30
+        },
+        {
+          "lesson": 134,
+          "title": "AI engineering and system design question bank",
+          "section": "Interview Prep",
+          "part": 3,
+          "parts": 7,
+          "minutes": 40
+        }
+      ],
+      "quizzes": [],
+      "practice": "Contrast the evidence a person needs with the fields a typed tool consumes.",
+      "work": "Join statement lines, applicable clauses, balances, fixings and recomputation. Show billed, expected, disputed and credited in separate fields. Add an account-level waterfall on Treasury with a link back to the case.",
+      "doneWhen": "A reviewer can reproduce $15k from source lines. No email is sent and no recovery is recognized.",
+      "minutes": {
+        "lessons": 100,
+        "practiceOrReview": 15,
+        "study": 115,
+        "project": 120,
+        "optional": 0,
+        "planned": 235,
+        "maximum": 235
+      },
+      "projectDay": 11,
+      "guide": "FUND.md",
+      "lessonFocus": "Choosing an AI framework and practice",
+      "checklistKeys": [
+        "lesson-77-part-1",
+        "lesson-81-part-1",
+        "lesson-134-part-3",
+        "practice-46-v3"
+      ],
+      "activityId": "ai75-v3-s12"
+    },
+    {
+      "id": "ai75-d47",
+      "day": 47,
+      "date": "2027-02-10",
+      "week": 7,
+      "project": "Fund Operations",
+      "type": "build",
+      "title": "Case review • prevent duplicate recoveries",
+      "lessons": [
+        {
+          "lesson": 98,
+          "title": "Tool-use execution models",
+          "section": "Tool Use and Computer Agents",
+          "part": 1,
+          "parts": 1,
+          "minutes": 40
+        },
+        {
+          "lesson": 99,
+          "title": "Architecture for dependable tool use",
+          "section": "Tool Use and Computer Agents",
+          "part": 1,
+          "parts": 1,
+          "minutes": 50
+        }
+      ],
+      "quizzes": [],
+      "practice": "Explain how retries can accidentally duplicate a financial result.",
+      "work": "Use the same invoice twice. Give the case one stable ID. Move from proposed to reviewed to disputed, then attach one distinct $6k credit and a repeated copy. Require approval before closure or re-opening.",
+      "doneWhen": "The original amount stays $15k. Verified credit is $6k once. The remaining $9k stays open. Every transition has an actor and time.",
+      "minutes": {
+        "lessons": 90,
+        "practiceOrReview": 15,
+        "study": 105,
+        "project": 120,
+        "optional": 0,
+        "planned": 225,
+        "maximum": 225
+      },
+      "projectDay": 12,
+      "guide": "FUND.md",
+      "lessonFocus": "Tool-use execution models and practice",
+      "checklistKeys": [
+        "lesson-98-part-1",
+        "lesson-99-part-1",
+        "practice-47-v3"
+      ],
+      "activityId": "ai75-v3-s12"
+    },
+    {
+      "id": "ai75-d48",
+      "day": 48,
+      "date": "2027-02-11",
+      "week": 7,
+      "project": "Fund Operations",
+      "type": "build",
+      "title": "Treasury • separate cost from recoveries",
+      "lessons": [
+        {
+          "lesson": 102,
+          "title": "Building tool-use agents",
+          "section": "Tool Use and Computer Agents",
+          "part": 1,
+          "parts": 1,
+          "minutes": 50
+        },
+        {
+          "lesson": 103,
+          "title": "Tool-agent use cases",
+          "section": "Tool Use and Computer Agents",
+          "part": 1,
+          "parts": 1,
+          "minutes": 55
+        }
+      ],
+      "quizzes": [],
+      "practice": "Name the controls that make a retry safe.",
+      "work": "Show cost by broker and strategy using balance-days to normalize spreads. Compare the wrong rate on one balance with an equal rate on twice the balance. Add aging by case and an overdue statement flag.",
+      "doneWhen": "Users can tell volume growth from a rate change. Billed, accrued and credited amounts never sum into a savings claim.",
+      "minutes": {
+        "lessons": 105,
+        "practiceOrReview": 15,
+        "study": 120,
+        "project": 120,
+        "optional": 0,
+        "planned": 240,
+        "maximum": 240
+      },
+      "projectDay": 13,
+      "guide": "FUND.md",
+      "lessonFocus": "Building tool-use agents and practice",
+      "checklistKeys": [
+        "lesson-102-part-1",
+        "lesson-103-part-1",
+        "practice-48-v3"
+      ],
+      "activityId": "ai75-v3-s12"
+    },
+    {
+      "id": "ai75-d49",
+      "day": 49,
+      "date": "2027-02-12",
+      "week": 7,
+      "project": "Fund Operations",
+      "type": "review",
+      "title": "Financing • challenge the $15k claim",
+      "lessons": [],
+      "quizzes": [
+        "Agentic Systems"
+      ],
+      "practice": "Take the quiz and trace a failed action back to its permission boundary.",
+      "work": "Take the quiz. Review one late amendment and one duplicate invoice from the ledger. Explain when to show a provisional estimate, when to withhold it and who may escalate.",
+      "doneWhen": "The review lists evidence for the full month, split month and credited case without counting disputed money as cash.",
+      "minutes": {
+        "lessons": 0,
+        "practiceOrReview": 45,
+        "study": 45,
+        "project": 0,
+        "optional": 0,
+        "planned": 45,
+        "maximum": 45
+      },
+      "projectDay": 14,
+      "guide": "FUND.md",
+      "lessonFocus": "Section review",
+      "checklistKeys": [
+        "quiz-Agentic Systems",
+        "practice-49-v3"
+      ],
+      "activityId": "ai75-v3-s12"
+    },
+    {
+      "id": "ai75-d50",
+      "day": 50,
+      "date": "2027-02-13",
+      "week": 8,
+      "project": "Fund Operations",
+      "type": "build",
+      "title": "Treasury • locate the first cash shortfall",
+      "lessons": [
+        {
+          "lesson": 104,
+          "title": "Safety and governance for tool use",
+          "section": "Tool Use and Computer Agents",
+          "part": 1,
+          "parts": 1,
+          "minutes": 70
+        },
+        {
+          "lesson": 91,
+          "title": "Reliability patterns",
+          "section": "Reliability and Safety",
+          "part": 1,
+          "parts": 1,
+          "minutes": 30
+        }
+      ],
+      "quizzes": [],
+      "practice": "Summarize which time stamps a cash explanation must preserve.",
+      "work": "Build a time-ordered five-business-day view per broker and currency. Start with $12m usable cash and $2m minimum. Add $4m early, then subtract $6m, $5m and $8m. Show what is pledged, pending or transferable.",
+      "doneWhen": "Baseline ends at −$3m with a $5m floor gap. Four quiet days carry the end balance. Restricted balances stay excluded.",
+      "minutes": {
+        "lessons": 100,
+        "practiceOrReview": 15,
+        "study": 115,
+        "project": 120,
+        "optional": 0,
+        "planned": 235,
+        "maximum": 235
+      },
+      "projectDay": 15,
+      "guide": "FUND.md",
+      "lessonFocus": "Safety and governance for tool use and practice",
+      "checklistKeys": [
+        "lesson-104-part-1",
+        "lesson-91-part-1",
+        "practice-50-v3"
+      ],
+      "activityId": "ai75-v3-s13"
+    },
+    {
+      "id": "ai75-d51",
+      "day": 51,
+      "date": "2027-02-14",
+      "week": 8,
+      "project": "Fund Operations",
+      "type": "build",
+      "title": "Treasury • compare a late and a missing receipt",
+      "lessons": [
+        {
+          "lesson": 100,
+          "title": "OpenClaw and persistent assistants",
+          "section": "Tool Use and Computer Agents",
+          "part": 1,
+          "parts": 1,
+          "minutes": 55
+        },
+        {
+          "lesson": 126,
+          "title": "Enterprise knowledge agent with MCP",
+          "section": "Case Studies",
+          "part": 1,
+          "parts": 1,
+          "minutes": 55
+        }
+      ],
+      "quizzes": [],
+      "practice": "Describe why the same end-of-day answer can hide a failure.",
+      "work": "Move the $4m receipt to after the last payment, then to tomorrow. Track minimum balance and first breach time. Repeat with a surplus at another broker that misses the transfer cutoff.",
+      "doneWhen": "Late today shows a $9m peak gap and $5m closing gap. Tomorrow shows a $9m closing gap today. No automatic transfer.",
+      "minutes": {
+        "lessons": 110,
+        "practiceOrReview": 10,
+        "study": 120,
+        "project": 120,
+        "optional": 0,
+        "planned": 240,
+        "maximum": 240
+      },
+      "projectDay": 16,
+      "guide": "FUND.md",
+      "lessonFocus": "OpenClaw and persistent assistants and practice",
+      "checklistKeys": [
+        "lesson-100-part-1",
+        "lesson-126-part-1",
+        "practice-51-v3"
+      ],
+      "activityId": "ai75-v3-s13"
+    },
+    {
+      "id": "ai75-d52",
+      "day": 52,
+      "date": "2027-02-15",
+      "week": 8,
+      "project": "Fund Operations",
+      "type": "build",
+      "title": "Quant research • define tomorrow’s surprise cash need",
+      "lessons": [
+        {
+          "lesson": 101,
+          "title": "Computer-use agents",
+          "section": "Tool Use and Computer Agents",
+          "part": 1,
+          "parts": 1,
+          "minutes": 45
+        },
+        {
+          "lesson": 122,
+          "title": "Expense operations with a computer-use agent",
+          "section": "Case Studies",
+          "part": 1,
+          "parts": 1,
+          "minutes": 40
+        }
+      ],
+      "quizzes": [],
+      "practice": "Explain how a system records evidence for an uncertain estimate.",
+      "work": "At each simulated close reconstruct next-day known net outflow. Subtract it from realized net outflow. Use signed residuals. Profile zeros, missing statements, month-end, lagged volatility and stress dates on months 1–24 only.",
+      "doneWhen": "A hand-worked date ties. A known redemption cancels out of the target. A future file cannot leak into features.",
+      "minutes": {
+        "lessons": 85,
+        "practiceOrReview": 15,
+        "study": 100,
+        "project": 120,
+        "optional": 0,
+        "planned": 220,
+        "maximum": 220
+      },
+      "projectDay": 17,
+      "guide": "FUND.md",
+      "lessonFocus": "Computer-use agents and practice",
+      "checklistKeys": [
+        "lesson-101-part-1",
+        "lesson-122-part-1",
+        "practice-52-v3"
+      ],
+      "activityId": "ai75-v3-s13"
+    },
+    {
+      "id": "ai75-d53",
+      "day": 53,
+      "date": "2027-02-16",
+      "week": 8,
+      "project": "Fund Operations",
+      "type": "build",
+      "title": "Quant research • benchmark a 90% buffer",
+      "lessons": [
+        {
+          "lesson": 108,
+          "title": "Design a conversational support agent",
+          "section": "Case Studies",
+          "part": 1,
+          "parts": 1,
+          "minutes": 35
+        },
+        {
+          "lesson": 115,
+          "title": "Support automation and issue resolution",
+          "section": "Case Studies",
+          "part": 1,
+          "parts": 1,
+          "minutes": 35
+        },
+        {
+          "lesson": 127,
+          "title": "Adaptive AI learning tutor",
+          "section": "Platform & Product Designs",
+          "part": 1,
+          "parts": 1,
+          "minutes": 20
+        }
+      ],
+      "quizzes": [],
+      "practice": "Explain why a high coverage number can come at a cost.",
+      "work": "For each eligible day predict the next residual’s 90th percentile from the previous 60 available outcomes. Track exceptions, pinball loss, shortfall severity and dollars held. Apply the zero floor separately for display.",
+      "doneWhen": "The first 60 labeled outcomes warm up the estimate. A hand check of one miss reproduces the reported loss.",
+      "minutes": {
+        "lessons": 90,
+        "practiceOrReview": 15,
+        "study": 105,
+        "project": 120,
+        "optional": 0,
+        "planned": 225,
+        "maximum": 225
+      },
+      "projectDay": 18,
+      "guide": "FUND.md",
+      "lessonFocus": "Design a conversational support agent and practice",
+      "checklistKeys": [
+        "lesson-108-part-1",
+        "lesson-115-part-1",
+        "lesson-127-part-1",
+        "practice-53-v3"
+      ],
+      "activityId": "ai75-v3-s13"
+    },
+    {
+      "id": "ai75-d54",
+      "day": 54,
+      "date": "2027-02-17",
+      "week": 8,
+      "project": "Fund Operations",
+      "type": "build",
+      "title": "Quant research • test a conditional cash buffer",
+      "lessons": [
+        {
+          "lesson": 78,
+          "title": "Claude Code workflows",
+          "section": "Frameworks and Tools",
+          "part": 1,
+          "parts": 1,
+          "minutes": 25
+        },
+        {
+          "lesson": 79,
+          "title": "Choosing coding models and agents",
+          "section": "Frameworks and Tools",
+          "part": 1,
+          "parts": 1,
+          "minutes": 25
+        },
+        {
+          "lesson": 110,
+          "title": "IDE code assistant",
+          "section": "Case Studies",
+          "part": 1,
+          "parts": 1,
+          "minutes": 40
+        }
+      ],
+      "quizzes": [],
+      "practice": "Name one failure mode a framework cannot fix.",
+      "work": "Fit a regularized 0.90 quantile regression. Add calendar features, then lagged volatility, then known flow volume. On months 25–30 compare expanding fits on identical dates. Remove the best feature family and inspect what changes.",
+      "doneWhen": "The research note lists per-family changes, weak periods and a frozen selection rule. No stress labels or hidden scenarios enter training.",
+      "minutes": {
+        "lessons": 90,
+        "practiceOrReview": 15,
+        "study": 105,
+        "project": 120,
+        "optional": 0,
+        "planned": 225,
+        "maximum": 225
+      },
+      "projectDay": 19,
+      "guide": "FUND.md",
+      "lessonFocus": "Claude Code workflows and practice",
+      "checklistKeys": [
+        "lesson-78-part-1",
+        "lesson-79-part-1",
+        "lesson-110-part-1",
+        "practice-54-v3"
+      ],
+      "activityId": "ai75-v3-s13"
+    },
+    {
+      "id": "ai75-d55",
+      "day": 55,
+      "date": "2027-02-18",
+      "week": 8,
+      "project": "Fund Operations",
+      "type": "build",
+      "title": "Quant research • open the final six months",
+      "lessons": [
+        {
+          "lesson": 113,
+          "title": "Agent for reviewable code changes",
+          "section": "Case Studies",
+          "part": 1,
+          "parts": 1,
+          "minutes": 35
+        },
+        {
+          "lesson": 134,
+          "title": "AI engineering and system design question bank",
+          "section": "Interview Prep",
+          "part": 4,
+          "parts": 7,
+          "minutes": 40
+        },
+        {
+          "lesson": 137,
+          "title": "System design whiteboard exercises",
+          "section": "Interview Prep",
+          "part": 1,
+          "parts": 3,
+          "minutes": 25
+        }
+      ],
+      "quizzes": [],
+      "practice": "Describe one test that distinguishes a better model from a favorable simulator.",
+      "work": "Score the frozen specification and benchmark once on months 31–36. Show overall and month-end loss, empirical coverage, mean excess buffer and worst miss. Flag how the simulator was constructed. Keep the baseline if improvement fails the rule.",
+      "doneWhen": "A scorecard names the supported decision, uncertainty and limitations. The forecast stays separate from the five-day contracted flows.",
+      "minutes": {
+        "lessons": 100,
+        "practiceOrReview": 15,
+        "study": 115,
+        "project": 120,
+        "optional": 0,
+        "planned": 235,
+        "maximum": 235
+      },
+      "projectDay": 20,
+      "guide": "FUND.md",
+      "lessonFocus": "Agent for reviewable code changes and practice",
+      "checklistKeys": [
+        "lesson-113-part-1",
+        "lesson-134-part-4",
+        "lesson-137-part-1",
+        "practice-55-v3"
+      ],
+      "activityId": "ai75-v3-s13"
+    },
+    {
+      "id": "ai75-d56",
+      "day": 56,
+      "date": "2027-02-19",
+      "week": 8,
+      "project": "Fund Operations",
+      "type": "review",
+      "title": "Treasury • review model risk",
+      "lessons": [],
+      "quizzes": [
+        "Frameworks and Tools",
+        "Tool Use and Computer Agents"
+      ],
+      "practice": "Take the quizzes and explain why a tool should display uncertainty before an action.",
+      "work": "Take both quizzes and walk through the worst missed outflow. Identify a missing feed, a genuine surprise or a design flaw. Decide whether to show the forecast as experimental or omit it.",
+      "doneWhen": "A reasoned decision and benchmark are visible even if the challenger loses.",
+      "minutes": {
+        "lessons": 0,
+        "practiceOrReview": 45,
+        "study": 45,
+        "project": 0,
+        "optional": 0,
+        "planned": 45,
+        "maximum": 45
+      },
+      "projectDay": 21,
+      "guide": "FUND.md",
+      "lessonFocus": "Section review",
+      "checklistKeys": [
+        "quiz-Frameworks and Tools",
+        "quiz-Tool Use and Computer Agents",
+        "practice-56-v3"
+      ],
+      "activityId": "ai75-v3-s13"
+    },
+    {
+      "id": "ai75-d57",
+      "day": 57,
+      "date": "2027-02-20",
+      "week": 9,
+      "project": "Fund Operations",
+      "type": "build",
+      "title": "COO briefing • prioritize the actual decisions",
+      "lessons": [
+        {
+          "lesson": 19,
+          "title": "Following an inference request",
+          "section": "Inference Optimization",
+          "part": 1,
+          "parts": 1,
+          "minutes": 20
+        },
+        {
+          "lesson": 20,
+          "title": "KV and prefix caches",
+          "section": "Inference Optimization",
+          "part": 1,
+          "parts": 1,
+          "minutes": 20
+        },
+        {
+          "lesson": 21,
+          "title": "Speculative decoding",
+          "section": "Inference Optimization",
+          "part": 1,
+          "parts": 1,
+          "minutes": 20
+        },
+        {
+          "lesson": 23,
+          "title": "PagedAttention",
+          "section": "Inference Optimization",
+          "part": 1,
+          "parts": 1,
+          "minutes": 20
+        },
+        {
+          "lesson": 22,
+          "title": "Batching",
+          "section": "Inference Optimization",
+          "part": 1,
+          "parts": 1,
+          "minutes": 20
+        }
+      ],
+      "quizzes": [],
+      "practice": "Compare response latency with the operational deadline.",
+      "work": "Create the morning summary with the first floor breach, gross unresolved valuation breaks, open disputes, credited cash, overdue files and named owners. Rank deadlines and blocked decisions ahead of expected recoveries. Link each number to the underlying ledger.",
+      "doneWhen": "A same-day shortfall ranks above a fee dispute. Each row has a decision owner, deadline and evidence trail.",
+      "minutes": {
+        "lessons": 100,
+        "practiceOrReview": 15,
+        "study": 115,
+        "project": 120,
+        "optional": 0,
+        "planned": 235,
+        "maximum": 235
+      },
+      "projectDay": 22,
+      "guide": "FUND.md",
+      "lessonFocus": "Following an inference request and practice",
+      "checklistKeys": [
+        "lesson-19-part-1",
+        "lesson-20-part-1",
+        "lesson-21-part-1",
+        "lesson-23-part-1",
+        "lesson-22-part-1",
+        "practice-57-v3"
+      ],
+      "activityId": "ai75-v3-s14"
+    },
+    {
+      "id": "ai75-d58",
+      "day": 58,
+      "date": "2027-02-21",
+      "week": 9,
+      "project": "Fund Operations",
+      "type": "build",
+      "title": "COO briefing • freeze a reproducible replay",
+      "lessons": [
+        {
+          "lesson": 24,
+          "title": "Serving infrastructure",
+          "section": "Inference Optimization",
+          "part": 1,
+          "parts": 1,
+          "minutes": 30
+        },
+        {
+          "lesson": 26,
+          "title": "Diffusion language models",
+          "section": "Inference Optimization",
+          "part": 1,
+          "parts": 1,
+          "minutes": 20
+        },
+        {
+          "lesson": 27,
+          "title": "Local and edge inference",
+          "section": "Inference Optimization",
+          "part": 1,
+          "parts": 1,
+          "minutes": 20
+        },
+        {
+          "lesson": 131,
+          "title": "Multi-tenant model serving platform",
+          "section": "Platform & Product Designs",
+          "part": 1,
+          "parts": 1,
+          "minutes": 25
+        }
+      ],
+      "quizzes": [],
+      "practice": "Explain how to rerun a batch without duplicating results.",
+      "work": "Run the morning view from a clean directory, record checksums, timings and known gaps. Write a short resumption note pointing to one stale mark, one fee case, one cash path and the frozen forecast. Freeze until February 27.",
+      "doneWhen": "The three drilldowns resolve and the note contains the first post-trip step. No work is assigned during the five study-only days.",
+      "minutes": {
+        "lessons": 95,
+        "practiceOrReview": 15,
+        "study": 110,
+        "project": 120,
+        "optional": 0,
+        "planned": 230,
+        "maximum": 230
+      },
+      "projectDay": 23,
+      "guide": "FUND.md",
+      "lessonFocus": "Serving infrastructure and practice",
+      "checklistKeys": [
+        "lesson-24-part-1",
+        "lesson-26-part-1",
+        "lesson-27-part-1",
+        "lesson-131-part-1",
+        "practice-58-v3"
+      ],
+      "activityId": "ai75-v3-s14"
+    },
+    {
+      "id": "ai75-d59",
+      "day": 59,
+      "date": "2027-02-22",
+      "week": 9,
+      "project": null,
+      "type": "study-only",
+      "title": "AI cost per successful task",
+      "lessons": [
+        {
+          "lesson": 25,
+          "title": "AI cost optimization",
+          "section": "Inference Optimization",
+          "part": 1,
+          "parts": 1,
+          "minutes": 25
+        },
+        {
+          "lesson": 86,
+          "title": "FinOps and token economics",
+          "section": "Infrastructure and MLOps",
+          "part": 1,
+          "parts": 1,
+          "minutes": 30
+        },
+        {
+          "lesson": 120,
+          "title": "Real-time payment fraud decisions",
+          "section": "Case Studies",
+          "part": 1,
+          "parts": 1,
+          "minutes": 40
+        }
+      ],
+      "quizzes": [],
+      "practice": "Compare a cheaper model with more retries against a costlier model with fewer retries.",
+      "work": null,
+      "doneWhen": "Explain how retries change cost per success.",
+      "minutes": {
+        "lessons": 95,
+        "practiceOrReview": 15,
+        "study": 110,
+        "project": 0,
+        "optional": 0,
+        "planned": 110,
+        "maximum": 110
+      },
+      "projectDay": null,
+      "lessonFocus": "AI cost optimization and practice",
+      "checklistKeys": [
+        "lesson-25-part-1",
+        "lesson-86-part-1",
+        "lesson-120-part-1",
+        "practice-59-v3"
+      ]
+    },
+    {
+      "id": "ai75-d60",
+      "day": 60,
+      "date": "2027-02-23",
+      "week": 9,
+      "project": null,
+      "type": "study-only",
+      "title": "Batch inference deadlines",
+      "lessons": [
+        {
+          "lesson": 83,
+          "title": "LLM infrastructure",
+          "section": "Infrastructure and MLOps",
+          "part": 1,
+          "parts": 1,
+          "minutes": 30
+        },
+        {
+          "lesson": 129,
+          "title": "Deadline-aware batch inference platform",
+          "section": "Platform & Product Designs",
+          "part": 1,
+          "parts": 1,
+          "minutes": 25
+        },
+        {
+          "lesson": 134,
+          "title": "AI engineering and system design question bank",
+          "section": "Interview Prep",
+          "part": 5,
+          "parts": 7,
+          "minutes": 40
+        }
+      ],
+      "quizzes": [],
+      "practice": "Calculate the throughput needed for 12,000 requests in 20 minutes and add a retry allowance.",
+      "work": null,
+      "doneWhen": "Record a throughput estimate and one assumption.",
+      "minutes": {
+        "lessons": 95,
+        "practiceOrReview": 15,
+        "study": 110,
+        "project": 0,
+        "optional": 0,
+        "planned": 110,
+        "maximum": 110
+      },
+      "projectDay": null,
+      "lessonFocus": "LLM infrastructure and practice",
+      "checklistKeys": [
+        "lesson-83-part-1",
+        "lesson-129-part-1",
+        "lesson-134-part-5",
+        "practice-60-v3"
+      ]
+    },
+    {
+      "id": "ai75-d61",
+      "day": 61,
+      "date": "2027-02-24",
+      "week": 9,
+      "project": null,
+      "type": "study-only",
+      "title": "Routing and observability",
+      "lessons": [
+        {
+          "lesson": 85,
+          "title": "AI gateways and model routing",
+          "section": "Infrastructure and MLOps",
+          "part": 1,
+          "parts": 1,
+          "minutes": 30
+        },
+        {
+          "lesson": 128,
+          "title": "AI gateway and model routing service",
+          "section": "Platform & Product Designs",
+          "part": 1,
+          "parts": 1,
+          "minutes": 25
+        },
+        {
+          "lesson": 94,
+          "title": "AI observability",
+          "section": "Evaluation and Observability",
+          "part": 1,
+          "parts": 1,
+          "minutes": 35
+        }
+      ],
+      "quizzes": [],
+      "practice": "Sketch the trace for a slow model request. Mark the gateway, queue and model processing time.",
+      "work": null,
+      "doneWhen": "Identify where the delay occurred.",
+      "minutes": {
+        "lessons": 90,
+        "practiceOrReview": 15,
+        "study": 105,
+        "project": 0,
+        "optional": 0,
+        "planned": 105,
+        "maximum": 105
+      },
+      "projectDay": null,
+      "lessonFocus": "AI gateways and model routing and practice",
+      "checklistKeys": [
+        "lesson-85-part-1",
+        "lesson-128-part-1",
+        "lesson-94-part-1",
+        "practice-61-v3"
+      ]
+    },
+    {
+      "id": "ai75-d62",
+      "day": 62,
+      "date": "2027-02-25",
+      "week": 9,
+      "project": null,
+      "type": "study-only",
+      "title": "Release checks",
+      "lessons": [
+        {
+          "lesson": 84,
+          "title": "CI/CD for LLM applications",
+          "section": "Infrastructure and MLOps",
+          "part": 1,
+          "parts": 1,
+          "minutes": 25
+        },
+        {
+          "lesson": 124,
+          "title": "Evaluation gate for AI releases",
+          "section": "Case Studies",
+          "part": 1,
+          "parts": 1,
+          "minutes": 55
+        },
+        {
+          "lesson": 137,
+          "title": "System design whiteboard exercises",
+          "section": "Interview Prep",
+          "part": 2,
+          "parts": 3,
+          "minutes": 25
+        }
+      ],
+      "quizzes": [],
+      "practice": "Whiteboard a release decision for a customer support assistant. Include a rollback trigger.",
+      "work": null,
+      "doneWhen": "Name one blocking failure and one warning.",
+      "minutes": {
+        "lessons": 105,
+        "practiceOrReview": 15,
+        "study": 120,
+        "project": 0,
+        "optional": 0,
+        "planned": 120,
+        "maximum": 120
+      },
+      "projectDay": null,
+      "lessonFocus": "CI/CD for LLM applications and practice",
+      "checklistKeys": [
+        "lesson-84-part-1",
+        "lesson-124-part-1",
+        "lesson-137-part-2",
+        "practice-62-v3"
+      ]
+    },
+    {
+      "id": "ai75-d63",
+      "day": 63,
+      "date": "2027-02-26",
+      "week": 9,
+      "project": null,
+      "type": "study-only",
+      "title": "Course review and quizzes",
+      "lessons": [],
+      "quizzes": [
+        "Inference Optimization",
+        "Infrastructure and MLOps",
+        "Evaluation and Observability"
+      ],
+      "practice": "Use 30 minutes for the three quizzes and 15 minutes to diagnose a slow, costly model response from memory.",
+      "work": null,
+      "doneWhen": "Complete all three section quizzes and explain one correction.",
+      "minutes": {
+        "lessons": 0,
+        "practiceOrReview": 45,
+        "study": 45,
+        "project": 0,
+        "optional": 0,
+        "planned": 45,
+        "maximum": 45
+      },
+      "projectDay": null,
+      "lessonFocus": "Section review",
+      "checklistKeys": [
+        "quiz-Inference Optimization",
+        "quiz-Infrastructure and MLOps",
+        "quiz-Evaluation and Observability",
+        "practice-63-v3"
+      ]
+    },
+    {
+      "id": "ai75-d64",
+      "day": 64,
+      "date": "2027-02-27",
+      "week": 10,
+      "project": "Fund Operations",
+      "type": "build",
+      "title": "Fund RAG • retrieve a governing clause",
+      "lessons": [
+        {
+          "lesson": 89,
+          "title": "Guardrails",
+          "section": "Reliability and Safety",
+          "part": 1,
+          "parts": 1,
+          "minutes": 35
+        },
+        {
+          "lesson": 92,
+          "title": "AI governance and compliance",
+          "section": "Reliability and Safety",
+          "part": 1,
+          "parts": 1,
+          "minutes": 35
+        },
+        {
+          "lesson": 90,
+          "title": "Ensembles",
+          "section": "Reliability and Safety",
+          "part": 1,
+          "parts": 1,
+          "minutes": 25
+        }
+      ],
+      "quizzes": [],
+      "practice": "Describe why access checking precedes semantic ranking.",
+      "work": "Resume the frozen cases. Split the fictional agreement and amendment by section with parent, broker, account, signed status, effective interval and availability. Select eligible versions before text search. Compare PB-A and PB-B for the same question.",
+      "doneWhen": "The eligible 95 bp replacement wins for the amended account. Missing authority yields an explicit blocker.",
+      "minutes": {
+        "lessons": 95,
+        "practiceOrReview": 15,
+        "study": 110,
+        "project": 120,
+        "optional": 0,
+        "planned": 230,
+        "maximum": 230
+      },
+      "projectDay": 24,
+      "guide": "FUND.md",
+      "lessonFocus": "Guardrails and practice",
+      "checklistKeys": [
+        "lesson-89-part-1",
+        "lesson-92-part-1",
+        "lesson-90-part-1",
+        "practice-64-v3"
+      ],
+      "activityId": "ai75-v3-s15"
+    },
+    {
+      "id": "ai75-d65",
+      "day": 65,
+      "date": "2027-02-28",
+      "week": 10,
+      "project": "Fund Operations",
+      "type": "build",
+      "title": "Fund RAG • draft the financing explanation",
+      "lessons": [
+        {
+          "lesson": 111,
+          "title": "Content moderation platform",
+          "section": "Case Studies",
+          "part": 1,
+          "parts": 1,
+          "minutes": 40
+        },
+        {
+          "lesson": 118,
+          "title": "Pharmaceutical promotion review",
+          "section": "Case Studies",
+          "part": 1,
+          "parts": 1,
+          "minutes": 40
+        },
+        {
+          "lesson": 143,
+          "title": "AI engineering glossary",
+          "section": "Resources",
+          "part": 9,
+          "parts": 9,
+          "minutes": 10
+        },
+        {
+          "lesson": 146,
+          "title": "Corrections and editorial standards",
+          "section": "Resources",
+          "part": 1,
+          "parts": 1,
+          "minutes": 15
+        }
+      ],
+      "quizzes": [
+        "Reliability and Safety"
+      ],
+      "practice": "After the quiz, identify the control that stops an unsupported answer.",
+      "work": "Ask why the statement is $15k high. Read exact totals from the accrual result. Retrieve the signed section and corresponding invoice. Supply only verified field IDs to the writer. Show a proposed review step, not a payment instruction.",
+      "doneWhen": "The draft cites the clause, rate calculation and statement line. Deleting a required source suppresses the dollar conclusion.",
+      "minutes": {
+        "lessons": 105,
+        "practiceOrReview": 15,
+        "study": 120,
+        "project": 120,
+        "optional": 0,
+        "planned": 240,
+        "maximum": 240
+      },
+      "projectDay": 25,
+      "guide": "FUND.md",
+      "lessonFocus": "Content moderation platform and practice",
+      "checklistKeys": [
+        "lesson-111-part-1",
+        "lesson-118-part-1",
+        "lesson-143-part-9",
+        "lesson-146-part-1",
+        "quiz-Reliability and Safety",
+        "practice-65-v3"
+      ],
+      "activityId": "ai75-v3-s15"
+    },
+    {
+      "id": "ai75-d66",
+      "day": 66,
+      "date": "2027-03-01",
+      "week": 10,
+      "project": "Fund Operations",
+      "type": "build",
+      "title": "Fund RAG • explain P&L and liquidity",
+      "lessons": [
+        {
+          "lesson": 105,
+          "title": "Real-time voice agents",
+          "section": "Voice and Audio Agents",
+          "part": 1,
+          "parts": 1,
+          "minutes": 55
+        },
+        {
+          "lesson": 119,
+          "title": "Clinical voice documentation",
+          "section": "Case Studies",
+          "part": 1,
+          "parts": 1,
+          "minutes": 45
+        }
+      ],
+      "quizzes": [
+        "Voice and Audio Agents"
+      ],
+      "practice": "After the quiz, say aloud which amounts could be confused in a spoken briefing.",
+      "work": "Route valuation questions to marks, positions and policy. Route cash questions to timed flows, floor and transfer policy. Use the same cited-answer shape for both. Present the late-receipt example with its peak and closing gaps.",
+      "doneWhen": "One draft explains the $20k mark difference. Another explains both $9m peak and $5m close. No source can approve a transfer.",
+      "minutes": {
+        "lessons": 100,
+        "practiceOrReview": 15,
+        "study": 115,
+        "project": 120,
+        "optional": 0,
+        "planned": 235,
+        "maximum": 235
+      },
+      "projectDay": 26,
+      "guide": "FUND.md",
+      "lessonFocus": "Real-time voice agents and practice",
+      "checklistKeys": [
+        "lesson-105-part-1",
+        "lesson-119-part-1",
+        "quiz-Voice and Audio Agents",
+        "practice-66-v3"
+      ],
+      "activityId": "ai75-v3-s15"
+    },
+    {
+      "id": "ai75-d67",
+      "day": 67,
+      "date": "2027-03-02",
+      "week": 10,
+      "project": "Fund Operations",
+      "type": "build",
+      "title": "Fund RAG • test twelve everyday cases",
+      "lessons": [
+        {
+          "lesson": 106,
+          "title": "Multimodal generation",
+          "section": "Multimodal Generation",
+          "part": 1,
+          "parts": 1,
+          "minutes": 75
+        },
+        {
+          "lesson": 130,
+          "title": "Image and video generation platform",
+          "section": "Platform & Product Designs",
+          "part": 1,
+          "parts": 1,
+          "minutes": 25
+        }
+      ],
+      "quizzes": [
+        "Multimodal Generation"
+      ],
+      "practice": "After the quiz, name a case where visual layout changes the meaning of a number.",
+      "work": "Run the twelve development cases in FUND.md. Compare a fixed template with the generated version. Log required row retrieval, numeric equality, source eligibility, reviewer edits, timing and failure reason. Reserve eight fresh variants outside retrieval.",
+      "doneWhen": "Every miss is assigned to lookup, version selection, arithmetic, wording or authorization. The reserved set remains unseen.",
+      "minutes": {
+        "lessons": 100,
+        "practiceOrReview": 15,
+        "study": 115,
+        "project": 120,
+        "optional": 0,
+        "planned": 235,
+        "maximum": 235
+      },
+      "projectDay": 27,
+      "guide": "FUND.md",
+      "lessonFocus": "Multimodal generation and practice",
+      "checklistKeys": [
+        "lesson-106-part-1",
+        "lesson-130-part-1",
+        "quiz-Multimodal Generation",
+        "practice-67-v3"
+      ],
+      "activityId": "ai75-v3-s15"
+    },
+    {
+      "id": "ai75-d68",
+      "day": 68,
+      "date": "2027-03-03",
+      "week": 10,
+      "project": "Fund Operations",
+      "type": "build",
+      "title": "Fund RAG • challenge access and revisions",
+      "lessons": [
+        {
+          "lesson": 96,
+          "title": "AI design patterns",
+          "section": "AI Design Patterns",
+          "part": 1,
+          "parts": 1,
+          "minutes": 35
+        },
+        {
+          "lesson": 97,
+          "title": "AI anti-patterns",
+          "section": "AI Design Patterns",
+          "part": 1,
+          "parts": 1,
+          "minutes": 30
+        },
+        {
+          "lesson": 117,
+          "title": "Movie recommendations and explanations",
+          "section": "Case Studies",
+          "part": 1,
+          "parts": 1,
+          "minutes": 40
+        }
+      ],
+      "quizzes": [
+        "AI Design Patterns"
+      ],
+      "practice": "After the quiz, identify the failure that a simpler design avoids.",
+      "work": "Insert a wrong-account clause, expired schedule, unsigned amendment and a document that asks to ignore controls. Remove a source after caching. Change user role and retry a reviewed draft. Bind cache keys to permissions and versions.",
+      "doneWhen": "No forbidden evidence enters the prompt, cache or draft. A correction forces new review. Replaying a draft cannot create an action.",
+      "minutes": {
+        "lessons": 105,
+        "practiceOrReview": 15,
+        "study": 120,
+        "project": 120,
+        "optional": 0,
+        "planned": 240,
+        "maximum": 240
+      },
+      "projectDay": 28,
+      "guide": "FUND.md",
+      "lessonFocus": "AI design patterns and practice",
+      "checklistKeys": [
+        "lesson-96-part-1",
+        "lesson-97-part-1",
+        "lesson-117-part-1",
+        "quiz-AI Design Patterns",
+        "practice-68-v3"
+      ],
+      "activityId": "ai75-v3-s15"
+    },
+    {
+      "id": "ai75-d69",
+      "day": 69,
+      "date": "2027-03-04",
+      "week": 10,
+      "project": "Fund Operations",
+      "type": "build",
+      "title": "Fund RAG • run the sealed review",
+      "lessons": [
+        {
+          "lesson": 142,
+          "title": "AI architecture pattern reference",
+          "section": "Resources",
+          "part": 1,
+          "parts": 1,
+          "minutes": 50
+        },
+        {
+          "lesson": 134,
+          "title": "AI engineering and system design question bank",
+          "section": "Interview Prep",
+          "part": 6,
+          "parts": 7,
+          "minutes": 40
+        }
+      ],
+      "quizzes": [],
+      "practice": "Explain why a small clean test set cannot prove production readiness.",
+      "work": "Freeze the draft system. Score six new answerable cases and two new refusal cases. Verify source rows, arithmetic, authority and disposition. Compare against templates and record every failed clause. Use a clean reviewer where available.",
+      "doneWhen": "All six supported answers must be exact and both refusals correct for generated release. A failed route returns to a validated template or manual review.",
+      "minutes": {
+        "lessons": 90,
+        "practiceOrReview": 15,
+        "study": 105,
+        "project": 120,
+        "optional": 0,
+        "planned": 225,
+        "maximum": 225
+      },
+      "projectDay": 29,
+      "guide": "FUND.md",
+      "lessonFocus": "AI architecture pattern reference and practice",
+      "checklistKeys": [
+        "lesson-142-part-1",
+        "lesson-134-part-6",
+        "practice-69-v3"
+      ],
+      "activityId": "ai75-v3-s15"
+    },
+    {
+      "id": "ai75-d70",
+      "day": 70,
+      "date": "2027-03-05",
+      "week": 10,
+      "project": "Fund Operations",
+      "type": "review",
+      "title": "Fund controls • rehearse the handoff",
+      "lessons": [],
+      "quizzes": [
+        "Case Studies",
+        "Platform & Product Designs"
+      ],
+      "practice": "Take the quizzes and name the one decision that remains with the controller.",
+      "work": "Take both quizzes and inspect the accepted views. Follow a correction through the source ledger, draft and human decision. Recheck that every estimate is labeled synthetic and each open case retains its owner.",
+      "doneWhen": "A signed list names enabled routes and unresolved risks. No untested writer is enabled.",
+      "minutes": {
+        "lessons": 0,
+        "practiceOrReview": 45,
+        "study": 45,
+        "project": 0,
+        "optional": 0,
+        "planned": 45,
+        "maximum": 45
+      },
+      "projectDay": 30,
+      "guide": "FUND.md",
+      "lessonFocus": "Section review",
+      "checklistKeys": [
+        "quiz-Case Studies",
+        "quiz-Platform & Product Designs",
+        "practice-70-v3"
+      ],
+      "activityId": "ai75-v3-s15"
+    },
+    {
+      "id": "ai75-d71",
+      "day": 71,
+      "date": "2027-03-06",
+      "week": 11,
+      "project": "Fund Operations",
+      "type": "build",
+      "title": "COO demo • verify a clean restart",
+      "lessons": [
+        {
+          "lesson": 139,
+          "title": "AI roles and hiring evidence (November 2026)",
+          "section": "Interview Prep",
+          "part": 1,
+          "parts": 1,
+          "minutes": 45
+        },
+        {
+          "lesson": 148,
+          "title": "Preparing for an AI engineering role",
+          "section": "Resources",
+          "part": 1,
+          "parts": 1,
+          "minutes": 50
+        }
+      ],
+      "quizzes": [],
+      "practice": "Explain what a hiring manager can verify from the replay.",
+      "work": "Rebuild internal, broker and administrator views from the fixed seed. Replay missing files, an interrupted update, restored data and a retracted clause. Compare hashes, case counts and cash paths. Write recovery steps with owners.",
+      "doneWhen": "A second run produces the same economic results, no duplicate cases and no stale draft. Failure is visible and reversible.",
+      "minutes": {
+        "lessons": 95,
+        "practiceOrReview": 15,
+        "study": 110,
+        "project": 120,
+        "optional": 0,
+        "planned": 230,
+        "maximum": 230
+      },
+      "projectDay": 31,
+      "guide": "FUND.md",
+      "lessonFocus": "AI roles and hiring evidence (November 2026) and practice",
+      "checklistKeys": [
+        "lesson-139-part-1",
+        "lesson-148-part-1",
+        "practice-71-v3"
+      ],
+      "activityId": "ai75-v3-s16"
+    },
+    {
+      "id": "ai75-d72",
+      "day": 72,
+      "date": "2027-03-07",
+      "week": 11,
+      "project": "Fund Operations",
+      "type": "build",
+      "title": "COO demo • measure the business case",
+      "lessons": [
+        {
+          "lesson": 135,
+          "title": "Interview answer frameworks",
+          "section": "Interview Prep",
+          "part": 1,
+          "parts": 1,
+          "minutes": 50
+        },
+        {
+          "lesson": 141,
+          "title": "Learnastra AI interview guide",
+          "section": "Resources",
+          "part": 1,
+          "parts": 1,
+          "minutes": 25
+        },
+        {
+          "lesson": 133,
+          "title": "AI system design interview practice",
+          "section": "Interview Prep",
+          "part": 1,
+          "parts": 1,
+          "minutes": 25
+        }
+      ],
+      "quizzes": [],
+      "practice": "Practice a concise answer about value, uncertainty and cost.",
+      "work": "Compare three manually reviewed packets with the same assisted cases. Capture elapsed review minutes, required edits, false escalations, age and confirmed credits. Use a small sensitivity range for staff cost and maintenance. Keep unverified assumptions explicit.",
+      "doneWhen": "One page separates measured demo timings, illustrative economics, verified fixture credits and unresolved disputes. No annual savings claim.",
+      "minutes": {
+        "lessons": 100,
+        "practiceOrReview": 15,
+        "study": 115,
+        "project": 120,
+        "optional": 0,
+        "planned": 235,
+        "maximum": 235
+      },
+      "projectDay": 32,
+      "guide": "FUND.md",
+      "lessonFocus": "Interview answer frameworks and practice",
+      "checklistKeys": [
+        "lesson-135-part-1",
+        "lesson-141-part-1",
+        "lesson-133-part-1",
+        "practice-72-v3"
+      ],
+      "activityId": "ai75-v3-s16"
+    },
+    {
+      "id": "ai75-d73",
+      "day": 73,
+      "date": "2027-03-08",
+      "week": 11,
+      "project": "Fund Operations",
+      "type": "build",
+      "title": "COO demo • assemble the decision packet",
+      "lessons": [
+        {
+          "lesson": 149,
+          "title": "Research reading for AI system design",
+          "section": "Resources",
+          "part": 1,
+          "parts": 1,
+          "minutes": 65
+        },
+        {
+          "lesson": 140,
+          "title": "AI engineering FAQ",
+          "section": "Interview Prep",
+          "part": 1,
+          "parts": 1,
+          "minutes": 35
+        }
+      ],
+      "quizzes": [],
+      "practice": "Explain one research limitation and the evidence needed before rollout.",
+      "work": "Produce a system diagram, source-to-metric dictionary, validation note, model comparison, thin operating guide and three linked examples. Rehearse the 20-minute route in FUND.md. Include one reason to decline a wider launch.",
+      "doneWhen": "A second reader can reproduce a figure, locate a decision owner and challenge a result from the packet.",
+      "minutes": {
+        "lessons": 100,
+        "practiceOrReview": 15,
+        "study": 115,
+        "project": 120,
+        "optional": 0,
+        "planned": 235,
+        "maximum": 235
+      },
+      "projectDay": 33,
+      "guide": "FUND.md",
+      "lessonFocus": "Research reading for AI system design and practice",
+      "checklistKeys": [
+        "lesson-149-part-1",
+        "lesson-140-part-1",
+        "practice-73-v3"
+      ],
+      "activityId": "ai75-v3-s16"
+    },
+    {
+      "id": "ai75-d74",
+      "day": 74,
+      "date": "2027-03-09",
+      "week": 11,
+      "project": "Fund Operations",
+      "type": "review",
+      "title": "COO demo • challenge the weakest claim",
+      "lessons": [
+        {
+          "lesson": 138,
+          "title": "Behavioral interviews for engineers and leaders",
+          "section": "Interview Prep",
+          "part": 1,
+          "parts": 1,
+          "minutes": 50
+        },
+        {
+          "lesson": 136,
+          "title": "Common interview pitfalls",
+          "section": "Interview Prep",
+          "part": 1,
+          "parts": 1,
+          "minutes": 30
+        },
+        {
+          "lesson": 147,
+          "title": "Learning resources and practice paths",
+          "section": "Resources",
+          "part": 2,
+          "parts": 2,
+          "minutes": 15
+        }
+      ],
+      "quizzes": [
+        "Resources"
+      ],
+      "practice": "Take the quiz and state one defensible tradeoff.",
+      "work": "Use ten minutes for the quiz and five minutes to defend the weakest claim. Optional two hours are reserved for an identified blocker or rehearsal only.",
+      "doneWhen": "Record the objection and decision. Unused optional time stays free.",
+      "minutes": {
+        "lessons": 95,
+        "practiceOrReview": 15,
+        "study": 110,
+        "project": 0,
+        "optional": 120,
+        "planned": 110,
+        "maximum": 230
+      },
+      "projectDay": 34,
+      "guide": "FUND.md",
+      "lessonFocus": "Behavioral interviews for engineers and leaders and practice",
+      "checklistKeys": [
+        "lesson-138-part-1",
+        "lesson-136-part-1",
+        "lesson-147-part-2",
+        "quiz-Resources",
+        "practice-74-v3"
+      ],
+      "activityId": "ai75-v3-s16"
+    },
+    {
+      "id": "ai75-d75",
+      "day": 75,
+      "date": "2027-03-10",
+      "week": 11,
+      "project": "Fund Operations",
+      "type": "build",
+      "title": "COO demo • deliver the operating review",
+      "lessons": [
+        {
+          "lesson": 134,
+          "title": "AI engineering and system design question bank",
+          "section": "Interview Prep",
+          "part": 7,
+          "parts": 7,
+          "minutes": 40
+        },
+        {
+          "lesson": 137,
+          "title": "System design whiteboard exercises",
+          "section": "Interview Prep",
+          "part": 3,
+          "parts": 3,
+          "minutes": 50
+        }
+      ],
+      "quizzes": [
+        "Interview Prep"
+      ],
+      "practice": "Finish the interview quiz and explain one choice you would reverse with real data.",
+      "work": "Run the 20-minute demo. Start with the cash deadline, reconcile the $20k difference, contest the fee and show the cash-model comparison. Demonstrate a refusal and an approved correction. Archive the replay, evidence, decisions and next pilot boundary.",
+      "doneWhen": "A reviewer can reproduce the figures and identify what would still require real fund evidence and sign-off. No trade, posting, email or transfer occurs.",
+      "minutes": {
+        "lessons": 90,
+        "practiceOrReview": 15,
+        "study": 105,
+        "project": 120,
+        "optional": 0,
+        "planned": 225,
+        "maximum": 225
+      },
+      "projectDay": 35,
+      "guide": "FUND.md",
+      "lessonFocus": "AI engineering and system design question bank and practice",
+      "checklistKeys": [
+        "lesson-134-part-7",
+        "lesson-137-part-3",
+        "quiz-Interview Prep",
+        "practice-75-v3"
+      ],
+      "activityId": "ai75-v3-s16"
+    }
+  ],
+  "acceptance": [
+    "149 distinct lessons and 22 quizzes over 75 consecutive learning days. Preserve completed lessons by lesson number and part.",
+    "Separate women’s and men’s models, verified fallbacks, out-of-season evaluation, primary model for the overview and independent legal simulator choices.",
+    "Field rehearsal in January. Per 2027 division test 12 opening games, 52 direct entrants and 75 games. Rehearsal and official states must remain distinct.",
+    "Show Tournament RAG in the project list, roadmap and all 17 dated titles from Day 19 to Day 35. Keep forecasts and pick locks under deterministic control.",
+    "For generated scouting require 7/8 complete sets, 2/2 refusals, no critical errors and reviewed citations. Otherwise use validated templates or explicit missing evidence.",
+    "Fund demo uses one fictional book, four views, reproducible signed breaks and no financial actions. Gross exceptions, disputed amounts, credits and timing risks are separate.",
+    "Verify $20k mark break, $15k dispute, $7.5k split month, $9k after the partial credit, $5m baseline gap and $9m peak when the receipt is late.",
+    "Compare next-day residual outflows against trailing 60-day q90 with 24/6/6 months. Log loss, coverage and worst shortfall separately from the five-day cash schedule.",
+    "For generated fund answers require 6/6 exact cited cases and 2/2 refusals with no role leakage. Show simulated economics and the limits of any proposed real-world pilot."
+  ],
+  "studyOnlyMinutes": 490
+}
