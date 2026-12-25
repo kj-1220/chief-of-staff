@@ -1,4 +1,5 @@
 'use client';
+import {Interview,ReviewList} from './interview-practice';
 import {LearnAstra} from './learnastra';
 import {Fragment, useEffect, useRef, useState, type ReactNode} from 'react';
 import {fmt, type Activity} from './data';
@@ -30,11 +31,12 @@ function StudyChecks({day,progress,change}:{day:PlanDay}&Tracking) {
       {lesson ? (lesson.part===lesson.parts && <LearnAstra lesson={lesson.lesson} title={lesson.title} date={day.date}/>)
         : day.quizzes[i-day.lessons.length] && <LearnAstra title={day.quizzes[i-day.lessons.length]} date={day.date}/>}
     </Fragment>;
-  })}</div>;
+  })}<Interview day={day.day} progress={progress} change={change}/></div>;
 }
 export function PlanCourse({progress,change,hideFinished}:{hideFinished:boolean}&Tracking) {
   const done=(d:PlanDay)=>d.checklistKeys.every(key=>progress[key]===true);
   return <section><div className="toolbar"><h2>AI System Design</h2><small>{plan.days.filter(done).length} of 75 days complete</small></div>
+    <ReviewList progress={progress} change={change}/>
     {plan.days.filter(d=>!hideFinished||!done(d)).map(d=><details key={d.id} className="plan-group"><summary>
       {fmt(d.date)} · {plan.course.groups[d.day-1].title}{done(d)?' ✓':''}</summary><StudyChecks day={d} progress={progress} change={change}/></details>)}</section>;
 }
