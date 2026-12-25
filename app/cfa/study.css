@@ -179,3 +179,52 @@
     font-size: 21px;
   }
 }
+.cfastudy .cfalink button {
+  white-space: nowrap;
+}
+.cfastudy .reader iframe {
+  width: 100%;
+  height: 68vh;
+  border: 1px solid #ccd9de;
+  border-radius: 10px;
+  background: white;
+}
+.cfastudy .reader {
+  font-size: 13px;
+  padding-bottom: 14px;
+}
+.cfastudy .pack {
+  padding: 12px 0;
+  margin-top: 10px;
+  border-block: 1px solid #dce5e4;
+}
+.pack summary {
+  cursor: pointer;
+  font-weight: 600;
+}
+.pack input {
+  max-width: 100%;
+}
+.cfastudy .vignette {
+  background: #f0f8f5;
+  padding: 12px 16px;
+  border-radius: 8px;
+}
+.cfastudy .vignette pre {
+  overflow: auto;
+  line-height: 1.7;
+}
+.cfastudy .vignette p,
+.cfastudy .stem,
+.cfapicks.full button {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+.cfapicks.full {
+  align-items: stretch;
+  flex-direction: column;
+  margin-bottom: 24px;
+}
+.cfapicks.full button {
+  text-align: left;
+}

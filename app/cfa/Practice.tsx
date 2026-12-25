@@ -156,25 +156,7 @@ export default function Practice({
                   {index === 43 ? 'Open assessment' : 'Practice questions'} →
                 </button>
               )}
-              {index !== 43 && (
-                <>
-                  <h3>AnalystPrep · examples and short problems</h3>
-                  {day.resources.map(([label, url]) => (
-                    <div key={url} className="cfalink">
-                      <a href={url} target="_blank" rel="noopener">
-                        {label}
-                      </a>
-                      <a
-                        href={url + '#:~:text=Question'}
-                        target="_blank"
-                        rel="noopener"
-                      >
-                        Problem ↗
-                      </a>
-                    </div>
-                  ))}
-                </>
-              )}
+              {index !== 43 && <Problems key={day.date} day={day} />}
             </div>
           )}
           {tab === 'Flashcards' && (
@@ -315,6 +297,136 @@ function Result({ day, attempt }: { day: Day; attempt: Attempt }) {
   );
 }
 
+type Reading = {
+  name: string;
+  vignette: string;
+  exhibits?: string[];
+  questions: { prompt: string; choices: string[]; explanation?: string }[];
+};
+
+function validReading(
+  data: unknown,
+  set: Day['sets'][number],
+): data is Reading {
+  const item = data as Reading;
+  const text = (v: unknown) => typeof v === 'string' && v.trim().length > 0;
+  return (
+    item?.name === set.name &&
+    text(item.vignette) &&
+    (item.exhibits === undefined ||
+      (Array.isArray(item.exhibits) && item.exhibits.every(text))) &&
+    Array.isArray(item.questions) &&
+    item.questions.length === set.key.length &&
+    item.questions.every(
+      (q) =>
+        text(q?.prompt) &&
+        Array.isArray(q.choices) &&
+        q.choices.length === 3 &&
+        q.choices.every(text) &&
+        (q.explanation === undefined || text(q.explanation)),
+    )
+  );
+}
+
+function ReadingFiles({
+  sets,
+  storeKey,
+  readings,
+  onRead,
+}: {
+  sets: Day['sets'];
+  storeKey: string;
+  readings: Reading[];
+  onRead: (r: Reading[]) => void;
+}) {
+  const [notice, setNotice] = useState('');
+  const template = sets.map((s) => ({
+    name: s.name,
+    vignette: '',
+    exhibits: [],
+    questions: Array.from(s.key, () => ({ prompt: '', choices: ['', '', ''] })),
+  }));
+  async function attach(file: File) {
+    try {
+      if (file.size > 1000000) throw Error();
+      const data = JSON.parse(await file.text());
+      if (
+        !Array.isArray(data) ||
+        !data.length ||
+        !data.every((r) => sets.some((s) => validReading(r, s))) ||
+        new Set(data.map((r) => r.name)).size !== data.length
+      )
+        throw Error();
+      const next = [
+        ...readings.filter((r) => !data.some((d) => d.name === r.name)),
+        ...data,
+      ];
+      onRead(next);
+      try {
+        localStorage.setItem(storeKey, JSON.stringify(next));
+        setNotice('Saved in this browser.');
+      } catch {
+        setNotice('Opened for this session only. Browser storage unavailable.');
+      }
+    } catch {
+      setNotice(
+        'Use the JSON template for this date. Check case names, prompts and all three choices. Maximum size is 1 MB.',
+      );
+    }
+  }
+  return (
+    <details className="pack">
+      <summary>
+        Case materials · {readings.length} of {sets.length} attached
+      </summary>
+      <p>
+        Attach authorized text for the assigned sets. Match the original
+        question and choice order so that scores stay accurate. Include both
+        warm-ups on daily sessions. Use Q3–6 only for timed multi-case sessions.
+        Each exhibit is a plain-text table. Optional explanations appear after
+        scoring.
+      </p>
+      <a
+        href={
+          'data:application/json;charset=utf-8,' +
+          encodeURIComponent(JSON.stringify(template, null, 2))
+        }
+        download={storeKey + '.json'}
+      >
+        Download this session’s JSON template
+      </a>
+      <p>
+        <input
+          aria-label="Attach case materials"
+          type="file"
+          accept=".json"
+          onChange={(e) => {
+            const f = e.target.files?.[0];
+            if (f) void attach(f);
+            e.target.value = '';
+          }}
+        />
+      </p>
+      {readings.length > 0 && (
+        <button
+          onClick={() => {
+            try {
+              localStorage.removeItem(storeKey);
+              onRead([]);
+              setNotice('Removed from this browser.');
+            } catch {
+              setNotice('Unable to clear storage.');
+            }
+          }}
+        >
+          Remove local materials
+        </button>
+      )}
+      <p role="status">{notice}</p>
+    </details>
+  );
+}
+
 function Sheet({
   day,
   book,
@@ -322,6 +434,17 @@ function Sheet({
   review,
 }: Controls & { day: Day; review: () => void }) {
   const { date, sets } = day;
+  const storeKey = storageKey + '-materials-' + date;
+  const [readings, setReadings] = useState<Reading[]>(() => {
+    try {
+      const data = JSON.parse(localStorage.getItem(storeKey) || '[]');
+      return Array.isArray(data)
+        ? data.filter((r) => sets.some((s) => validReading(r, s)))
+        : [];
+    } catch {
+      return [];
+    }
+  });
   const key = sets.map((s) => s.key).join('');
   const daily = key.length === 6;
   const attempt = book.attempts[date] || { picks: '-'.repeat(key.length) };
@@ -359,11 +482,18 @@ function Sheet({
       <h2>
         {daily ? 'Two quick checks and one case' : sets.length + ' timed cases'}
       </h2>
-      <p>
-        Read the published questions in a separate tab. Record A, B or C here
-        before choosing anything on Analyst Dojo. Use its explanations after
-        scoring. If a jump misses, scroll to Checkpoint.
-      </p>
+      <ReadingFiles
+        sets={sets}
+        storeKey={storeKey}
+        readings={readings}
+        onRead={setReadings}
+      />
+      {readings.length < sets.length && (
+        <p>
+          Use the Analyst Dojo link for any set without attached text. Answer
+          here before revealing the publisher’s solutions.
+        </p>
+      )}
       {book.first[date] && (
         <>
           <small>FIRST SUBMISSION</small>
@@ -400,65 +530,91 @@ function Sheet({
           <Result day={day} attempt={attempt} />
         </>
       )}
-      {sets.map((s, i) => (
-        <div className="cfaset" key={s.url}>
-          {daily && (
-            <a
-              href={s.url.split('#')[0] + '#checkpoint'}
-              target="_blank"
-              rel="noopener"
-            >
-              Quick checks 1–2 ↗
-            </a>
-          )}
-          {s.key.split('').map((answer, j) => {
-            const q = i * 4 + j;
-            const isCase = !daily || j >= 2;
-            if (isCase && !start) return null;
-            return (
-              <div key={q}>
-                {isCase && j === (daily ? 2 : 0) && (
-                  <h3>
-                    Set {i + 1} ·{' '}
-                    <a href={s.url} target="_blank" rel="noopener">
-                      {s.name} ↗
-                    </a>
-                  </h3>
-                )}
-                <div className="cfapicks">
-                  <strong>Q{daily ? j + 1 : j + 3}</strong>
-                  {['A', 'B', 'C'].map((l) => (
-                    <button
-                      key={l}
-                      aria-label={
-                        'Set ' +
-                        (i + 1) +
-                        ' question ' +
-                        (daily ? j + 1 : j + 3) +
-                        ' ' +
-                        l
-                      }
-                      aria-pressed={picks[q] === l}
-                      disabled={!!submitted}
-                      onClick={() =>
-                        record({
-                          ...attempt,
-                          picks: picks.slice(0, q) + l + picks.slice(q + 1),
-                        })
-                      }
-                    >
-                      {l}
-                    </button>
-                  ))}
-                  {submitted && (
-                    <b>{picks[q] === answer ? '✓' : 'Key ' + answer}</b>
+      {sets.map((s, i) => {
+        const reading = readings.find((r) => r.name === s.name);
+        return (
+          <div className="cfaset" key={s.url}>
+            {daily && !reading && (
+              <a
+                href={s.url.split('#')[0] + '#checkpoint'}
+                target="_blank"
+                rel="noopener"
+              >
+                Quick checks 1–2 ↗
+              </a>
+            )}
+            {s.key.split('').map((answer, j) => {
+              const q = i * 4 + j;
+              const question = reading?.questions[j];
+              const isCase = !daily || j >= 2;
+              if (isCase && !start) return null;
+              return (
+                <div key={q}>
+                  {isCase && j === (daily ? 2 : 0) && (
+                    <>
+                      <h3>
+                        Set {i + 1} ·{' '}
+                        {reading ? (
+                          s.name
+                        ) : (
+                          <a href={s.url} target="_blank" rel="noopener">
+                            {s.name} ↗
+                          </a>
+                        )}
+                      </h3>
+                      {reading && (
+                        <div className="vignette">
+                          <p>{reading.vignette}</p>
+                          {reading.exhibits?.map((ex, k) => (
+                            <pre key={k} tabIndex={0}>
+                              {ex}
+                            </pre>
+                          ))}
+                        </div>
+                      )}
+                    </>
+                  )}
+                  {question && <p className="stem">{question.prompt}</p>}
+                  <div className={'cfapicks' + (question ? ' full' : '')}>
+                    <strong>Q{daily ? j + 1 : j + 3}</strong>
+                    {['A', 'B', 'C'].map((l, k) => (
+                      <button
+                        key={l}
+                        aria-label={
+                          'Set ' +
+                          (i + 1) +
+                          ' question ' +
+                          (daily ? j + 1 : j + 3) +
+                          ' ' +
+                          l +
+                          (question ? ' ' + question.choices[k] : '')
+                        }
+                        aria-pressed={picks[q] === l}
+                        disabled={!!submitted}
+                        onClick={() =>
+                          record({
+                            ...attempt,
+                            picks: picks.slice(0, q) + l + picks.slice(q + 1),
+                          })
+                        }
+                      >
+                        {l}
+                        {question && ' · ' + question.choices[k]}
+                      </button>
+                    ))}
+                    {submitted && (
+                      <b>{picks[q] === answer ? '✓' : 'Key ' + answer}</b>
+                    )}
+                  </div>
+                  {submitted && question?.explanation && (
+                    <p>{question.explanation}</p>
                   )}
                 </div>
-              </div>
-            );
-          })}
-        </div>
-      ))}
+              );
+            })}
+          </div>
+        );
+      })}
       {submitted ? (
         <button onClick={() => record({ picks: '-'.repeat(key.length) })}>
           Retry · keep first score
@@ -473,5 +629,50 @@ function Sheet({
         </button>
       )}
     </div>
+  );
+}
+
+function Problems({ day }: { day: Day }) {
+  const [active, open] = useState('');
+  return (
+    <>
+      <h3>AnalystPrep · examples and short problems</h3>
+      <p className="cfanote">
+        Open a live problem below. Scroll to Question near the end if the page
+        starts at the top. Stop before the solution.
+      </p>
+      {day.resources.map(([label, url], i) => (
+        <div key={url}>
+          <div className="cfalink">
+            <a href={url} target="_blank" rel="noopener">
+              {label} ↗
+            </a>
+            <button
+              aria-expanded={active === url}
+              onClick={() => open(active === url ? '' : url)}
+            >
+              {active === url ? 'Close' : 'Read here'}
+            </button>
+          </div>
+          {active === url && (
+            <div className="reader">
+              <iframe
+                title={'AnalystPrep problem ' + (i + 1)}
+                src={url + '#:~:text=Question'}
+                sandbox="allow-scripts allow-same-origin"
+                referrerPolicy="no-referrer"
+              />
+              <a
+                href={url + '#:~:text=Question'}
+                target="_blank"
+                rel="noopener"
+              >
+                Open on AnalystPrep if the reader is unavailable ↗
+              </a>
+            </div>
+          )}
+        </div>
+      ))}
+    </>
   );
 }
