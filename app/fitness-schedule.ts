@@ -1,5 +1,5 @@
 import {add, days, fitnessPhases, originalFitnessPhases, type Activity} from './data';
-import {programs} from './fitness-data';
+import {cardioFor} from './workout-plan';
 
 const prefixes = ['75hard-full:', '75hard-phase-1:', '75hard-phase-2:', '75hard-phase-3:'];
 const cycles = [
@@ -37,8 +37,7 @@ export function applyFitnessSchedule(activities: Activity[]): Activity[] {
       const name = inFlorida
         ? ['Florida Push', 'Florida Pull', 'Florida Legs'][days('2027-02-21', start) % 3]
         : cycle[day % cycle.length];
-      const workout = programs[phase.id].find(w => w.name === name)!;
-      const cardio = workout.activity && [workout.activity, workout.duration && workout.duration + ' min'].filter(Boolean).join(' ');
+      const cardio = cardioFor(phase.id, day + 1).title;
 
       // Match the original A/B workout within its six-day cycle before carrying progress forward.
       const oldDay = index < 2 && name !== 'Yoga' ? day + (day % 6 < 3 ? 3 : -3) : day;

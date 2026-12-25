@@ -1,6 +1,7 @@
 'use client';
 
 import {useEffect, useRef} from 'react';
+import {cardio, strength, trainingDay} from './workout-plan';
 import {fmt, type Activity} from './data';
 import {duration, sectionsFor, type Section} from './full-checklist';
 import {cleanTasks} from './full-checklist-clean';
@@ -28,6 +29,7 @@ export default function FullChecklistDialog({activity, onCheck, onClose, agenda}
     onClose();
   }
 
+  const training = trainingDay(activity);
   const rows = activity.checklist ?? {};
   const sections = sectionsFor(activity, !!agenda);
   const agendaRows = [];
@@ -58,7 +60,7 @@ export default function FullChecklistDialog({activity, onCheck, onClose, agenda}
           <th scope="col" className="check-cell">Done</th>
           <th scope="col">Section</th>
           <th scope="col">Task</th>
-          <th scope="col" className="checklist-time">Time</th>
+          <th scope="col" className="checklist-time" title="Hours and minutes">Time</th>
         </tr></thead>
         <tbody>{agenda && agendaRows.map(row=>{
           const checked=row.keys.every(key=>agenda.progress[key]===true);
@@ -70,7 +72,8 @@ export default function FullChecklistDialog({activity, onCheck, onClose, agenda}
         })}{sections.map(({name, minutes, fixed}) => {
           const row = rows[name];
           let task = row?.task;
-          if (name === 'Fitness') task = [activity.workout?.name, activity.workout?.cardio].filter(Boolean).join(' · ');
+          if (name === strength) task = activity.workout?.name ?? task;
+          if (name === cardio) task = training?.plan.title ?? task;
           if (name === 'Clean') task = cleanTasks[activity.start] ?? task;
           if (name === 'AI Project') task = aiProjectTasks[activity.start] ?? 'No task assigned';
           if (name === 'AI Learn') task = aiLearnTasks[activity.start] ?? task;
@@ -78,7 +81,24 @@ export default function FullChecklistDialog({activity, onCheck, onClose, agenda}
             <td className="check-cell"><label><input type="checkbox" checked={!!row?.done}
               aria-label={'Complete ' + name} onChange={event => onCheck(name, event.target.checked)} /></label></td>
             <th scope="row">{name}</th>
-            <td className="checklist-task">{fixed ? '-' : task}</td>
+            <td className="checklist-task">
+              {name === cardio && training ? (
+                <details>
+                  <summary style={{cursor:'pointer'}}>{task}</summary>
+                  <ol style={{paddingLeft:'1.3em',margin:'6px 0'}}>
+                    {training.plan.steps.map((step, i) => <li key={i}>{step}</li>)}
+                  </ol>
+                </details>
+              ) : name === strength && training?.exercises.length ? (
+                <details>
+                  <summary style={{cursor:'pointer'}}>{task}</summary>
+                  <ol style={{paddingLeft:'1.3em',margin:'6px 0'}}>
+                    {training.exercises.map(e => <li key={e.id}>{e.exercise} · {e.sets} × {e.reps}
+                      {e.exercise === 'Single-Arm Lat Pulldown' ? ' per arm' : ''} · {e.rest}s rest</li>)}
+                  </ol>
+                </details>
+              ) : fixed ? '-' : task}
+            </td>
             <td className="checklist-time">{duration(minutes)}</td>
           </tr>;
         })}</tbody>

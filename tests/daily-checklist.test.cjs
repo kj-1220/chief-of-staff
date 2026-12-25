@@ -21,7 +21,7 @@ test('moving 75 daily checklists preserves individual task progress across overl
         '3 Dog Walks': {done: i === 0}, Clean: {task: 'Chore ' + i}}, completed: false};
   });
   const all = loadFullChecklists(old);
-  const moved = all.filter(a => a.checklist);
+  const moved = all.filter(a => a.checklist && a.id.startsWith('75hard-full:'));
   assert.equal(moved.length, 75);
   assert.deepEqual(loadFullChecklists(all), all);
   for (let i = 0; i < moved.length; i++) {
@@ -30,7 +30,8 @@ test('moving 75 daily checklists preserves individual task progress across overl
     assert.equal(day.start, add('2026-12-26', i));
     assert(!names.includes('Work AI') && !('Work AI' in day.checklist));
     assert.deepEqual(Object.keys(toggleDay(day).checklist).sort(), names.sort());
-    assert.equal(names.length, 8);
+    assert.equal(names.length, 9);
+    assert(names.includes('Strength Workout') && names.includes('Cardio Workout'));
     assert.equal(day.checklist.Clean?.task, 'Chore ' + i);
     assert.equal(day.checklist['AI Learn']?.task, 'Lesson ' + i);
     assert.equal(day.checklist['3 Dog Walks']?.done, i === 0);
@@ -63,7 +64,7 @@ test('AI Project progress follows the revised tasks on a version 2 planner', () 
   assert.deepEqual(Object.values(aiProjectTasks).slice(-3), ['RAG update', 'App Review', 'App Launch Day']);
 });
 
-test('revised fitness phases use the A rotation, Florida beach runs and one workout per date', () => {
+test('revised fitness phases use the A rotation, Florida titles and one workout per date', () => {
   const {seed} = require('../app/data.ts');
   const old = {id: '75hard-full:2026-12-13', start: '2026-12-13', end: '2026-12-13',
     workout: {phaseId: 'fitness-2', name: 'Push B'}, dailyScheduleVersion: 3,
@@ -76,11 +77,12 @@ test('revised fitness phases use the A rotation, Florida beach runs and one work
   assert.equal(byDate.get('2026-12-26').checklist.Clean.done, true);
   assert(!byDate.has(old.start));
   assert.equal(byDate.get('2026-12-26').workout.name, 'Push A');
-  assert.equal(byDate.get('2026-12-29').checklist.Fitness.done, true);
+  assert.equal(byDate.get('2026-12-29').checklist['Strength Workout'].done, true);
+  assert.equal(byDate.get('2026-12-29').checklist['Cardio Workout'].done, true);
   for (let i = 0; i < 7; i++) {
     const w = byDate.get(add('2027-02-21', i)).workout;
     assert.equal(w.name, ['Florida Push','Florida Pull','Florida Legs'][i % 3]);
-    assert.equal(w.cardio, 'Beach Run');
+    assert.equal(w.cardio, 'Light Murph + Incline Walk');
   }
   assert.equal(byDate.get('2027-02-28').workout.name, 'Pull B');
   assert.equal(byDate.get('2027-03-21').workout.name, 'Push A');
@@ -110,4 +112,82 @@ test('the existing fitness planner moves only Clean by 13 days, including its la
   assert.equal(cleanTasks[moved[0].start], 'Christmas Party');
   assert.equal(cleanTasks[moved[74].start], 'Bills');
   assert.deepEqual(loadFullChecklists(moved), moved);
+});
+
+test('all 165 dates have two 45-minute sessions and correct Light Murph targets', () => {
+  const {trainingDay, cardioFor} = require('../app/workout-plan.ts');
+  const {seed} = require('../app/data.ts');
+  const dates = new Map(loadFullChecklists(seed).filter(a => a.workout).map(a => [a.start,a]));
+  const ranges = [
+    ['2026-12-26',25,10], ['2027-01-20',25,20], ['2027-02-14',25,30],
+    ['2027-03-21',30,40], ['2027-04-25',30,50], ['2027-05-30',30,60]
+  ];
+  assert.equal(dates.size, 165);
+  for (const [start, length, n] of ranges) for (let i=0; i<length; i++) {
+    const date = add(start,i);
+    const a = dates.get(date);
+    assert.ok(a,date);
+    const {plan,exercises} = trainingDay(a);
+    const full = n <= 30;
+    assert.equal(plan.title, 'Light Murph + ' + (full ? 'Incline Walk' : 'Yoga'));
+    assert.deepEqual(plan.steps, [
+      'Run 1 mile', n+' pull-ups', (n*2)+' push-ups', (n*3)+' air squats', 'Run 1 mile',
+      (full ? 'Incline walk' : 'Yoga')+' for the time remaining until 45:00'
+    ]);
+    assert.equal(a.workout.cardio,plan.title);
+    assert.ok(!exercises.some(e=>/^(pull|chin)[ -]?ups?$/i.test(e.exercise)));
+    const rows=sectionsFor(a,true);
+    assert.deepEqual(rows.filter(s=>s.name.endsWith(' Workout')).map(s=>[s.name,s.minutes]),
+      [['Strength Workout',45],['Cardio Workout',45]]);
+    assert.equal(rows.reduce((n,s)=>n+s.minutes,0), full ? 900 : 90);
+    assert.ok(!rows.some(r=>r.name==='Fitness'));
+  }
+  assert.throws(()=>cardioFor('fitness-2',76),RangeError);
+  assert.throws(()=>cardioFor('fitness-3',0),RangeError);
+});
+
+test('the six strength substitutions have fresh weight keys, with unchanged surrounding exercises', () => {
+  const {programs} = require('../app/fitness-data.ts');
+  for (const [phase,workout,slot,name,sets,reps] of [
+    ['fitness-3','Pull A',7,'Single-Arm Lat Pulldown','2','10-12'],
+    ['fitness-3','Pull B',7,'Reverse-Grip Lat Pulldown','2','10-12'],
+    ['fitness-5','Back',2,'Single-Arm Lat Pulldown','3','10-12'],
+    ['fitness-5','Vanity Pump',9,'Seated Cable Row','3','10-12'],
+    ['fitness-6','Back',0,'Straight Arm Cable Pulldown','4','10-12'],
+    ['fitness-6','Arms',0,'Neutral Grip Lat Pulldown','4','8-12']
+  ]) {
+    const rows=programs[phase].find(w=>w.name===workout).exercises;
+    const e=rows[slot];
+    assert.deepEqual([e.exercise,e.sets,e.reps,e.rest],[name,sets,reps,'90']);
+    assert.notEqual(e.id, 'exercise-'+(slot+1));
+    rows.forEach((r,i)=>{if(i!==slot)assert.equal(r.id,'exercise-'+(i+1))});
+  }
+});
+
+test('old combined checks persist, new checks are independent, and personal notes survive', () => {
+  const {setRowDone,isComplete} = require('../app/full-checklist.ts');
+  const old = loadFullChecklists([]).filter(a=>a.workout).map(a=>{
+    const full=a.workout.phaseId==='fitness-2';
+    const legacy={...a,notes:'My note',completed:!full,workout:{...a.workout,cardio:'HIIT 20 min'}};
+    if(full) legacy.checklist={Fitness:{done:true},Diet:{done:true}};
+    else {delete legacy.checklist;delete legacy.dailyScheduleVersion}
+    return legacy;
+  });
+  const migrated=loadFullChecklists(old);
+  assert.equal(migrated.length,165);
+  const changed=migrated.map(a=>{
+    assert.equal(a.notes,'My note');
+    assert.equal(a.checklist['Strength Workout'].done,true);
+    assert.equal(a.checklist['Cardio Workout'].done,true);
+    assert.ok(!('Fitness' in a.checklist));
+    const partial=setRowDone(a,'Cardio Workout',false,true);
+    assert.equal(partial.completed,false);
+    assert.equal(partial.checklist['Strength Workout'].done,true);
+    if (a.workout.phaseId==='fitness-2') assert.equal(partial.checklist.Diet.done,true);
+    else assert.equal(setRowDone(partial,'Cardio Workout',true).completed,true);
+    const complete=toggleDay(partial,true);
+    assert.ok(isComplete(complete,complete.checklist,true));
+    return partial;
+  });
+  assert.deepEqual(loadFullChecklists(JSON.parse(JSON.stringify(changed))),changed);
 });
