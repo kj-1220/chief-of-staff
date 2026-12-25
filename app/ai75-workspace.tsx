@@ -1,5 +1,6 @@
 'use client';
-import {useEffect, useRef, useState, type ReactNode} from 'react';
+import {LearnAstra} from './learnastra';
+import {Fragment, useEffect, useRef, useState, type ReactNode} from 'react';
 import {fmt, type Activity} from './data';
 import {plan, planDays, labName, timeLabel, workKey, decisionKey, noteKey, replaced,
   type Lab, type PlanDay, type Progress} from './ai75';
@@ -24,8 +25,11 @@ export function PlanDialog({title,close,children}:{title:string;close:()=>void;c
 function StudyChecks({day,progress,change}:{day:PlanDay}&Tracking) {
   return <div className="study-checks">{plan.course.groups[day.day-1].topics.map((topic,i)=>{
     const key=day.checklistKeys[i], lesson=day.lessons[i];
-    return <label key={key}><input type="checkbox" checked={progress[key]===true} onChange={e=>change({[key]:e.target.checked})}/>
-      <span>{lesson && <small>Lesson {lesson.lesson} · </small>}{topic}</span></label>;
+    return <Fragment key={key}><label><input type="checkbox" checked={progress[key]===true} onChange={e=>change({[key]:e.target.checked})}/>
+      <span>{lesson && <small>Lesson {lesson.lesson} · </small>}{topic}</span></label>
+      {lesson ? (lesson.part===lesson.parts && <LearnAstra lesson={lesson.lesson} title={lesson.title} date={day.date}/>)
+        : day.quizzes[i-day.lessons.length] && <LearnAstra title={day.quizzes[i-day.lessons.length]} date={day.date}/>}
+    </Fragment>;
   })}</div>;
 }
 export function PlanCourse({progress,change,hideFinished}:{hideFinished:boolean}&Tracking) {
