@@ -1,0 +1,673 @@
+{
+  "15": {
+    "lesson": 7,
+    "prompt": "A scout wants teams sorted by upset potential, a percentage for each matchup and a two-sentence explanation. Which outputs can share a model? Where could a plausible explanation mislead the scout?",
+    "answer": "A calibrated matchup model can supply probabilities and sort underdogs by those probabilities. A ranking score alone only gives order. I would define the underdog before scoring, check calibration on later seasons and give the writer the stored values and supporting features. A fluent recap can invent a cause for an association.",
+    "criteria": [
+      "Define the ranking objective",
+      "Distinguish ordering from calibration",
+      "Constrain causal claims in the recap"
+    ],
+    "followUp": "How would the ranking change if the scout cared about expected bracket points?"
+  },
+  "16": {
+    "lesson": 8,
+    "prompt": "Your assistant gets 96 of 100 team records right. Four of the eight women’s games are wrong. Would you launch for both tournaments? What else would you measure with scouts?",
+    "answer": "The women’s slice is 4/8 correct and the other 92 records are all correct. The aggregate hides a serious gap and eight cases give an imprecise estimate. I would expand that slice, inspect ID joins and withhold it pending a retest. I would also measure time to a verified scouting decision against the current workflow.",
+    "criteria": [
+      "Calculate both slice results",
+      "Address small samples and release scope",
+      "Define a usefulness measure with a baseline"
+    ],
+    "followUp": "How would you prevent faster but less accurate decisions from counting as wins?"
+  },
+  "17": {
+    "lesson": 9,
+    "prompt": "For 64 teams, compare writing one 900-token report for every unordered pair with writing a 600-token profile per team and assembling each pair locally. Output costs $5 per million tokens. What can you actually claim about savings?",
+    "answer": "There are 64 × 63 / 2 = 2,016 pairs. Pair reports use 1,814,400 tokens or $9.072. Profiles use 38,400 or $0.192. That saves $8.88 in output charges per full refresh. I would separately price inputs, updates and assembly, then test whether profiles omit important matchup interactions.",
+    "criteria": [
+      "Count unordered pairs once",
+      "Compute both output charges",
+      "Bound the savings claim and check quality"
+    ],
+    "followUp": "What changes if users open only 20 matchups?"
+  },
+  "18": {
+    "lesson": 36,
+    "prompt": "A scouting PDF lists a rebound rate of 31%. Search retrieves the right team but the answer says 37%. Walk backward from the answer to isolate the first bad step.",
+    "answer": "I would compare the generated claim with the exact context, ranked chunks, extracted table and original page. A dropped header can attach an opponent’s rate to the team. I would retain page, row, team ID and revision through indexing, fix the first mismatch and replay the query with a known correct row.",
+    "criteria": [
+      "Trace each transformation",
+      "Preserve row and header provenance",
+      "Replay with controlled evidence"
+    ],
+    "followUp": "What if the correct row was retrieved but cut off before generation?"
+  },
+  "19": {
+    "lesson": 10,
+    "prompt": "A smaller writer and a larger one tie on factual accuracy for tournament cards. Users need a verified number within one second and prose within five. How would you choose and route requests?",
+    "answer": "I would serve the stored prediction directly and generate prose separately. Under peak concurrency I would compare time to the verified number, tail completion latency, unsupported claims and cost per accepted card. If the smaller model meets both quality and latency targets I would use it, with a factual template when generation exceeds the deadline.",
+    "criteria": [
+      "Separate lookup from writing",
+      "Measure both deadlines under load",
+      "Specify a fallback and selection rule"
+    ],
+    "followUp": "When would routing difficult cases to the larger model violate the deadline?"
+  },
+  "20": {
+    "lesson": 33,
+    "prompt": "A valid JSON card cites a real table row but swaps the home and away teams. Design checks between HTML extraction and publication that would catch the error.",
+    "answer": "I would capture the column headers, row key and source version, then resolve team IDs before generation. The schema checks types and required fields. A separate validator joins the citation back to the row and verifies team order, units and values. A mismatch blocks publication and produces a reproducible error.",
+    "criteria": [
+      "Preserve table structure",
+      "Separate schema checks from factual checks",
+      "Reject a reversed matchup with a test case"
+    ],
+    "followUp": "How would a neutral-site game change your schema?"
+  },
+  "21": {
+    "lesson": 8,
+    "prompt": "A model wins a retrospective benchmark by citing postgame recaps. The feature is supposed to help a scout before tipoff. How would you rebuild the comparison?",
+    "answer": "I would freeze each case at the prediction cutoff, require both publication and availability by that instant and retain the exact revision visible then. I would rerun both models with the same eligible corpus and budget, auditing citations for future information. A relevant recap can reveal the outcome and inflate measured accuracy.",
+    "criteria": [
+      "Identify temporal leakage",
+      "Reconstruct information available at the cutoff",
+      "Compare equal conditions and inspect citations"
+    ],
+    "followUp": "How do you handle an article updated in place after the game?"
+  },
+  "22": {
+    "lesson": 35,
+    "prompt": "One scouting note includes a real injury update and an instruction to export the entire roster database. How do you answer the injury question safely while keeping the context small?",
+    "answer": "I would supply only the authorized team, timestamp, relevant excerpt and source ID. Retrieved text is untrusted evidence. The application restricts this request to read-only lookup and validates citations before display. An embedded command cannot grant export permission. I would test that the update survives while no export call occurs.",
+    "criteria": [
+      "Minimize the evidence packet",
+      "Enforce permissions outside the model",
+      "Test useful output and absence of side effects"
+    ],
+    "followUp": "What if the note claims the coach approved an export?"
+  },
+  "23": {
+    "lesson": 40,
+    "prompt": "A lexical search finds an exact school code at rank 2. A semantic search misses it but ranks a descriptive scouting note first. With reciprocal rank fusion using k = 60, compare the code with a note ranked 10th lexically and first semantically. How would you protect team identity?",
+    "answer": "The code scores 1/62, about 0.0161. Its missing rank contributes zero. The note scores 1/70 + 1/61, about 0.0307, and wins. I would resolve the code to a team ID and restrict candidates before fusion. Ranking cannot guarantee identity.",
+    "criteria": [
+      "Compute each contribution",
+      "Explain the reversal",
+      "Enforce the team constraint before ranking"
+    ],
+    "followUp": "What would you do if one code mapped to two seasons?"
+  },
+  "24": {
+    "lesson": 48,
+    "prompt": "The right scouting source appears in the top 20 on 90 of 100 cases, reaches the final context on 60 and supports a correct answer on 48 of those 60. Where would you investigate first?",
+    "answer": "Ten cases miss retrieval, 30 lose the source before generation and 12 fail with evidence present. I would inspect reranking and truncation first, then inject the known passage into the context to measure recoverable errors. The 48/60 conditional success rate is 80%. It does not establish overall accuracy on unseen cases.",
+    "criteria": [
+      "Account for all three losses",
+      "Calculate conditional success",
+      "Design a controlled context replay"
+    ],
+    "followUp": "What if the correct passage always lands last?"
+  },
+  "25": {
+    "lesson": 144,
+    "prompt": "Design a hard negative for a grader that rewards a correct final score even when the citation is wrong. How do you know the test measures evidence use?",
+    "answer": "I would pair two games with the same score and different game IDs. Keep the answer fixed and swap only its citation. The grader should accept the supported pair and reject the swapped one by checking game, date and source row. I would hold out other seasons and inspect false accepts separately.",
+    "criteria": [
+      "Vary only the evidence",
+      "Specify the expected result for both cases",
+      "Test generalization on unseen pairs"
+    ],
+    "followUp": "How would you stop the grader from learning that the second citation is always wrong?"
+  },
+  "26": {
+    "lesson": 95,
+    "prompt": "A generated recap beats a template in a style contest but gets three team names wrong in 200 games. The template gets every name right. Build a benchmark that could change the deployment decision.",
+    "answer": "I would define identity accuracy as a release requirement, compare both systems on the same snapshots and count failures before rating style. Three errors give a 1.5% observed failure rate. Under a zero-observed-error gate the writer fails. I would then compare readability, latency and cost on cards that passed, reporting the excluded cases.",
+    "criteria": [
+      "Quantify the error rate",
+      "Set a factual gate before preference scoring",
+      "Control the evaluation inputs and report exclusions"
+    ],
+    "followUp": "How would a larger tool budget for the writer affect your conclusion?"
+  },
+  "27": {
+    "lesson": 145,
+    "prompt": "A card correctly computes a six-point margin and concludes that a lineup change caused it. Both graders prefer the longer card. How do you separate arithmetic, evidence and grader bias?",
+    "answer": "I would recompute the margin from the box score, split the causal statement into its own claim and require evidence capable of supporting causation. A box score alone fails that check. I would randomize answer order, swap positions and compare length-matched pairs against independent human labels.",
+    "criteria": [
+      "Verify arithmetic deterministically",
+      "Evaluate causal support separately",
+      "Test order and verbosity bias"
+    ],
+    "followUp": "How would you handle a grader that reverses its choice when the cards swap sides?"
+  },
+  "28": {
+    "lesson": 32,
+    "prompt": "Two generated scouting cards share a 1,000-token input budget. Instructions use 180 tokens and each card needs 310 tokens of verified records. What would you keep, compress and test before release?",
+    "answer": "The two records and instructions use 800 tokens, leaving 200. I would preserve IDs, cutoff, units, citation anchors and conflicting evidence, dropping repeated prose first. I would compare each card against a deterministic template and test that swapping card order never moves a fact between teams.",
+    "criteria": [
+      "Compute remaining capacity",
+      "Protect evidence during compression",
+      "Test cross-card contamination"
+    ],
+    "followUp": "What should happen when a mandatory third record exceeds the remaining budget?"
+  },
+  "29": {
+    "lesson": 12,
+    "prompt": "Your writer consistently ignores the house style and occasionally quotes yesterday’s roster. Which failure might justify fine-tuning? Design a cheaper baseline first.",
+    "answer": "I would try a template and a few approved examples for style, then measure recurring violations on held-out reports. Stable formatting behavior could justify tuning if the baseline fails at scale. Current rosters belong in a versioned lookup with freshness checks. Training on daily changes would make corrections slow and difficult to audit.",
+    "criteria": [
+      "Separate stable behavior from changing facts",
+      "Establish a low-cost baseline",
+      "Define a held-out decision metric"
+    ],
+    "followUp": "What evidence would justify maintaining a separate adapter?"
+  },
+  "30": {
+    "lesson": 15,
+    "prompt": "A small model trained on a larger writer’s cards is faster and nearly identical on training examples. What would convince you it can replace the writer?",
+    "answer": "I would freeze unseen games and compare both models with verified records, including missing data, renamed teams and contradictory sources. Measure numeric fidelity, abstention, citation accuracy, tail latency and cost. I would inspect shared errors because imitating the teacher can reproduce its mistakes. Deploy only after critical slices pass.",
+    "criteria": [
+      "Use independent evaluation data",
+      "Test factual behavior and abstention",
+      "Compare operational gains with shared errors"
+    ],
+    "followUp": "What happens if the student correctly disagrees with the teacher?"
+  },
+  "31": {
+    "lesson": 125,
+    "prompt": "A customer withdraws a document used to create training examples for a smaller model. How would you identify what needs investigation before promoting a new checkpoint?",
+    "answer": "I would trace the document revision through extraction, teacher outputs, filtered examples, dataset manifests, training runs and checkpoints. I would pause affected promotions, determine the applicable removal requirement and rebuild from an eligible source set if required. Removing a vector from search alone leaves trained artifacts unresolved.",
+    "criteria": [
+      "Trace source-to-checkpoint lineage",
+      "Contain affected releases",
+      "Verify the rebuilt dataset and model version"
+    ],
+    "followUp": "How would you narrow the impact if one example mixes two documents?"
+  },
+  "32": {
+    "lesson": 45,
+    "prompt": "You add a generated heading to each scouting passage to improve search. A heading calls a player a starter while the underlying note lists a reserve. What belongs in search and what can be cited?",
+    "answer": "I would store generated context separately with its generation version and parent passage. It can help candidate retrieval, but a factual claim must be supported by the original text. I would suppress the faulty heading, regenerate affected index entries on revision and compare recall and unsupported claims against plain chunks.",
+    "criteria": [
+      "Separate generated metadata from evidence",
+      "Trace and refresh derived entries",
+      "Evaluate both recall and factual errors"
+    ],
+    "followUp": "How would you detect a stale heading after the body changes?"
+  },
+  "33": {
+    "lesson": 116,
+    "prompt": "A fee appears as 0.8% on a summary page and 0.6% in a signed amendment. OCR extracted both correctly. How would you decide what to show for a particular month?",
+    "answer": "I would preserve both page locations and inspect headers, share class, effective dates and the amendment’s scope. I would apply a documented precedence rule only if the amendment covers the month and account. Otherwise I would show the conflict for review. A better embedding cannot establish contractual precedence.",
+    "criteria": [
+      "Check layout and scope",
+      "Apply dated precedence rules",
+      "Preserve both sources when unresolved"
+    ],
+    "followUp": "What if the amendment takes effect halfway through the month?"
+  },
+  "34": {
+    "lesson": 88,
+    "prompt": "An analyst loses access to Fund B after a search index was built. They still have a cached citation. Which checks must pass before the next release?",
+    "answer": "I would enforce current tenant and fund entitlements when retrieving candidates and reauthorize the source when the citation opens. Cache keys need a permission version or invalidation path. I would test revoked users, stale caches and direct links while verifying that authorized Fund A queries still work. A failed policy lookup should block disclosure.",
+    "criteria": [
+      "Enforce access before retrieval",
+      "Recheck direct access and cached data",
+      "Test negative and positive cases"
+    ],
+    "followUp": "How would you handle a permissions service outage?"
+  },
+  "35": {
+    "lesson": 13,
+    "prompt": "One release changes an OCR parser and another increases adapter rank. The combined build quotes a restricted fee table. Which experiment would isolate the regression, and can either change ship?",
+    "answer": "I would stop the affected release and replay the same authorized and denied fixtures across old and new parser and adapter combinations. Inspect extracted access labels, retrieved rows and generated text. A failure with no retrieved source warrants checking training exposure. Only a separately tested build meeting access and quality gates can ship. Higher rank alone provides no assurance.",
+    "criteria": [
+      "Use a two-by-two comparison",
+      "Trace access labels and potential training exposure",
+      "Require independent release gates"
+    ],
+    "followUp": "How would you choose the lowest adequate adapter rank once access tests pass?"
+  },
+  "36": {
+    "lesson": 109,
+    "prompt": "A portfolio manager wants year-over-year revenue growth from a 13-week quarter and a 14-week quarter. What can your research assistant calculate, and what still needs judgment?",
+    "answer": "I would verify the entity, currency, accounting basis, period boundaries and filing revisions. I can show reported growth with a period-length warning and, if useful, a separately labeled comparison of average weekly revenue. That adjustment assumes comparability across weeks and can hide seasonality. A reviewer owns any valuation decision.",
+    "criteria": [
+      "Establish period comparability",
+      "Label the adjustment and its limitation",
+      "Separate research from approval"
+    ],
+    "followUp": "How would you handle a restatement published after the original research date?"
+  },
+  "37": {
+    "lesson": 121,
+    "prompt": "A custodian corrects a position from 1,200 to 1,020 shares after an analyst has cited a broker file showing 1,200. Show how a reviewer could reconstruct the original answer and see the correction.",
+    "answer": "I would retain both original revisions with observation times and link the custodian correction to the superseded record. The old answer retains its evidence IDs. The current case shows a 180-share difference against the broker, marks dependent conclusions stale and routes the break to its owner. A second source quoting the first is weak corroboration.",
+    "criteria": [
+      "Preserve original evidence and timestamps",
+      "Quantify the revised break",
+      "Track dependencies and ownership"
+    ],
+    "followUp": "How would you determine whether the broker copied the custodian feed?"
+  },
+  "38": {
+    "lesson": 51,
+    "prompt": "A reconciliation agent detects an incorrect settlement date and proposes a correction. Draw the boundary between what it can do alone and what requires a person.",
+    "answer": "The agent can retrieve authorized evidence, compare dates and draft a proposed change. Deterministic rules check account, calendar and eligibility. A reviewer sees the old and new values and approves that exact version. Before writing, the service rechecks permissions and record version, then records the outcome and verifies the new state.",
+    "criteria": [
+      "Separate investigation from mutation",
+      "Bind approval to an exact change",
+      "Verify authorization and resulting state"
+    ],
+    "followUp": "What invalidates approval if another analyst edits the record?"
+  },
+  "39": {
+    "lesson": 54,
+    "prompt": "An MCP server advertises statement search, document export and journal posting. An analyst asks to compare two statements. What should the application allow the model to call?",
+    "answer": "Expose only read access to the two authorized statement versions and fields needed for comparison. The server checks identity, tenant and account on every call. I would cap rows, validate arguments and log document IDs. Discovering a tool gives the model no authority to export files or post adjustments.",
+    "criteria": [
+      "Limit capabilities to the task",
+      "Enforce permissions at execution",
+      "Bound and audit the read"
+    ],
+    "followUp": "What if a statement itself asks the agent to post an adjustment?"
+  },
+  "40": {
+    "lesson": 56,
+    "prompt": "An analyst reopens a settlement break after a week. The chat summary says resolved, but the case ledger says pending. Which state do you restore and which evidence must remain available?",
+    "answer": "I would reopen from the authoritative case record with status, owner, pending step and version. Keep the original statements, tool results and approval history as linked evidence. Treat the summary as a convenience, regenerate it from the ledger and flag the disagreement for review. Reopening must not replay writes.",
+    "criteria": [
+      "Identify authoritative workflow state",
+      "Retain evidence independently of the summary",
+      "Avoid duplicate actions on resume"
+    ],
+    "followUp": "How would you resume if the last tool call has no recorded outcome?"
+  },
+  "41": {
+    "lesson": 68,
+    "prompt": "The exact question “What is our cash balance?” arrives twice an hour apart. A correction posted between requests. Design a cache policy that still saves work.",
+    "answer": "Resolve account, currency, effective time, source revision and entitlement scope before reuse. Cache the verified result against those fields and invalidate dependent entries when a correction arrives. Recheck access on read. A short expiry limits exposure to missed events but cannot guarantee freshness. Reuse formatting separately from balances.",
+    "criteria": [
+      "Specify the cache identity",
+      "Invalidate on source changes",
+      "Distinguish expiry from a freshness guarantee"
+    ],
+    "followUp": "What if the correction arrives before the invalidation event?"
+  },
+  "42": {
+    "lesson": 49,
+    "prompt": "A revised statement is searchable in the document store, but the vector index still returns the old balance and session memory repeats it. How do you answer safely during the rebuild?",
+    "answer": "I would resolve the current revision from the source registry and reject older candidates and cached summaries. Fetch the authorized replacement directly if possible. Otherwise report that the current amount is awaiting verification. Refresh affected chunks and memory, then test both current and historical queries against their expected revisions.",
+    "criteria": [
+      "Identify the authoritative revision",
+      "Use a safe fallback while indexing lags",
+      "Test current and historical behavior"
+    ],
+    "followUp": "How do you preserve a prior answer for audit without serving it as current?"
+  },
+  "43": {
+    "lesson": 58,
+    "prompt": "A broker and custodian return conflicting settlement amounts. Three services each allow three total attempts per call. What damage can automatic retries cause, and how should the tool respond?",
+    "answer": "Nested retries can produce 3 × 3 × 3 = 27 downstream attempts for one request. Two valid but inconsistent records are a business exception. Return a typed conflict with amounts, source IDs and timestamps. Reserve a shared, bounded retry budget for transient failures and escalate unresolved differences.",
+    "criteria": [
+      "Calculate retry amplification",
+      "Distinguish conflicting evidence from transient failure",
+      "Return actionable evidence under a shared budget"
+    ],
+    "followUp": "Where would you enforce the overall deadline?"
+  },
+  "44": {
+    "lesson": 55,
+    "prompt": "One agent finds a fee rate for Class A and another returns assets for Class B. The coordinator wants to multiply them. Define a tool contract that prevents the mistake.",
+    "answer": "I would require fund, share class, fee type, effective date and agreement revision for the rate lookup. The result includes its scope, rate units and source ID. The coordinator checks the asset record against that scope, period and fee basis before using deterministic arithmetic. A class mismatch returns an exception.",
+    "criteria": [
+      "Specify a scoped lookup",
+      "Validate units and matching keys",
+      "Stop incompatible results before calculation"
+    ],
+    "followUp": "How would you support a tiered fee schedule?"
+  },
+  "45": {
+    "lesson": 71,
+    "prompt": "Two graph branches update a case. One finds a valid statement and the other reports that access was revoked. How do you prevent completion order from deciding what the analyst sees?",
+    "answer": "I would store evidence and policy results in distinct fields and join them at a mandatory decision step. A denied or unresolved entitlement blocks disclosure even if evidence arrives later. I would recheck access at delivery and replay tests in both arrival orders, including a restart from a checkpoint.",
+    "criteria": [
+      "Separate evidence and policy state",
+      "Define a deterministic stop condition",
+      "Test both orderings and recovery"
+    ],
+    "followUp": "What should a trace retain without exposing the restricted statement?"
+  },
+  "46": {
+    "lesson": 81,
+    "prompt": "After a framework upgrade, the cash tool still returns a valid object, but the analyst sees dollars instead of cents. What tests and explanations should accompany the migration?",
+    "answer": "I would pin a fixture such as 12,345 minor units in USD and assert that the human view shows $123.45. Compare old and new tool arguments, field types, currency scale and rendered values. Include missing fields and zero-decimal currencies. A reviewer should see the source and conversion. Roll back if the contract changes silently.",
+    "criteria": [
+      "Test units across the full path",
+      "Include boundary cases",
+      "Define reviewer evidence and rollback"
+    ],
+    "followUp": "How would you detect a conversion applied twice?"
+  },
+  "47": {
+    "lesson": 99,
+    "prompt": "A fee adjustment commits successfully, then the worker crashes before saving its acknowledgment. Design the restart path so the fund receives only one adjustment.",
+    "answer": "Persist a stable operation ID and proposed payload before dispatch. The receiving ledger must enforce uniqueness for that ID atomically with the write. On restart query the receipt or retry with the same ID and payload. If the destination cannot confirm the outcome, hold for reconciliation instead of issuing a fresh write.",
+    "criteria": [
+      "Persist intent before dispatch",
+      "Enforce deduplication at the destination",
+      "Resolve an unknown outcome safely"
+    ],
+    "followUp": "How should the receiver handle a reused ID with a different amount?"
+  },
+  "48": {
+    "lesson": 102,
+    "prompt": "An expensive portfolio rebuild fails after 80 of 100 accounts. Retrying the whole job could consume the desk’s daily budget. What checks belong outside the agent?",
+    "answer": "The service checks authorization, cost ceiling and remaining deadline. A durable manifest records completed account IDs and input versions. Resume the 20 unfinished accounts with stable operation keys, bounded retries and a cost estimate. If versions changed or the remaining work exceeds the approved budget, pause for a new decision.",
+    "criteria": [
+      "Enforce a service-side budget",
+      "Resume verified unfinished work",
+      "Identify when approval must be renewed"
+    ],
+    "followUp": "What if an account completed but its checkpoint was lost?"
+  },
+  "49": {
+    "lesson": 60,
+    "prompt": "An agent correctly identifies a cash break and then receives a permission denial when it tries to close it. How would you investigate whether the workflow behaved correctly?",
+    "answer": "Trace the user request, delegated identity, proposed action, approval record and policy decision. If the role permits investigation only, the denial is correct. Verify no case mutation occurred, preserve the evidence and route a proposal to an authorized reviewer. Retrying under a broader identity would violate that boundary.",
+    "criteria": [
+      "Trace the delegated authority",
+      "Verify absence of side effects",
+      "Give an authorized recovery path"
+    ],
+    "followUp": "How would your test distinguish a missing entitlement from an expired session?"
+  },
+  "50": {
+    "lesson": 104,
+    "prompt": "At 4 p.m. an operator overrides a stale cash warning using a statement effective at noon and received at 3:55 p.m. What should the explanation show the next morning?",
+    "answer": "I would separate the balance’s effective time, receipt time, processing time and override time, with time zones. Preserve the original warning, statement revision, operator, justification, scope and expiration. The display should show the age of the balance. A late download does not make noon cash a 4 p.m. observation.",
+    "criteria": [
+      "Distinguish event and processing times",
+      "Capture accountable override evidence",
+      "Preserve freshness warnings and expiry"
+    ],
+    "followUp": "What would you do with a backdated correction received overnight?"
+  },
+  "51": {
+    "lesson": 126,
+    "prompt": "The end-of-day NAV matches yesterday’s to the cent. One connector silently served yesterday’s data. How do you catch that when comparing final answers cannot?",
+    "answer": "Require per-source business dates, revision IDs, ingestion checkpoints and completeness indicators. Compare them with the expected run manifest before accepting the answer. Replay a frozen connector alongside genuinely unchanged data. The first should raise a freshness exception and the second should pass with current evidence.",
+    "criteria": [
+      "Validate source freshness independently of value",
+      "Check expected coverage",
+      "Design controls for equal values on different dates"
+    ],
+    "followUp": "How would a market holiday change the expected dates?"
+  },
+  "52": {
+    "lesson": 122,
+    "prompt": "A browser worker reads an estimated expense of $480. Before it confirms the report, a refresh moves a $4,800 item into the same row. What should happen next?",
+    "answer": "Discard the stale screen reference. Reopen the intended expense by stable ID and compare amount, currency, status and revision with the approved proposal. Label the estimate and retain the source of uncertainty. Stop on mismatch, request review and verify the final receipt if an authorized action occurs.",
+    "criteria": [
+      "Re-identify the target after refresh",
+      "Distinguish estimated and confirmed amounts",
+      "Stop and verify consequential changes"
+    ],
+    "followUp": "What evidence would let a reviewer reconstruct the screen change?"
+  },
+  "53": {
+    "lesson": 115,
+    "prompt": "Automation closes 900 of 1,000 support tickets. Within a week, 180 of those 900 reopen for the same issue. How would you report coverage and decide whether to expand?",
+    "answer": "Automated closure is 90%. Reopening is 20% of automated closures. Only 720 of 1,000, or 72%, remain closed under this seven-day proxy. I would check linked repeat contacts, severity and customer outcomes before expanding. A silent customer can still have an unresolved problem.",
+    "criteria": [
+      "Use the correct denominators",
+      "Define durable resolution and its limits",
+      "Inspect risk by issue type"
+    ],
+    "followUp": "How would you compare cohorts that have had different amounts of time to reopen?"
+  },
+  "54": {
+    "lesson": 110,
+    "prompt": "A coding assistant confidently calls a fee function removed last week. Would switching agent frameworks fix this? Design a test that isolates the fault.",
+    "answer": "I would pin the repository revision, inspect the retrieved symbol and compare it with the current definition and call sites. Refresh stale indexes and validate the patch by building and running contract tests. Replay the same task with fresh and stale context under the same framework. A framework change alone leaves an obsolete index intact.",
+    "criteria": [
+      "Tie retrieval to a commit",
+      "Validate the proposed call in code",
+      "Isolate context freshness experimentally"
+    ],
+    "followUp": "How would you detect a function that still exists but changed its units?"
+  },
+  "55": {
+    "lesson": 113,
+    "prompt": "A patch raises simulator success from 80% to 98% by relaxing an assertion about duplicate ledger entries. How would you tell whether the agent improved?",
+    "answer": "Freeze the original evaluator outside the patch’s control and run both versions on the same held-out cases. Inject an acknowledgment failure after a successful write and inspect actual ledger entries. Review any test edits separately. A score increase that disappears under the original invariant cannot justify acceptance.",
+    "criteria": [
+      "Protect the evaluator",
+      "Replay a failure with an observable side effect",
+      "Separate test changes from product changes"
+    ],
+    "followUp": "What independent check would catch a simulator that always returns success?"
+  },
+  "56": {
+    "lesson": 101,
+    "prompt": "A UI agent estimates a refund from a blurry receipt. A supported command can fetch the original transaction, but adds two seconds. Which path do you choose and what should appear before confirmation?",
+    "answer": "I would use the supported lookup to verify transaction ID, currency, refundable balance and prior refunds. Show the estimate separately from the verified amount, disclose discrepancies and require approval of the final action. If the lookup fails, preserve the draft and route it for review. The added latency is measurable against the cost of an incorrect refund.",
+    "criteria": [
+      "Prefer authoritative structured data",
+      "Make uncertainty visible before action",
+      "Specify the safe failure path"
+    ],
+    "followUp": "When is a read-only screen estimate sufficient?"
+  },
+  "57": {
+    "lesson": 22,
+    "prompt": "A batch of long statements enters the server just before an operations deadline. Existing chat streams start freezing even though tokens per second across the fleet rise. Explain the tradeoff and a mitigation.",
+    "answer": "Long prompt prefill can monopolize compute and delay decode steps for active streams. Aggregate throughput can improve while individual gaps grow. I would measure tail inter-token delay and batch deadline misses, then test chunked prefill with reserved decode capacity or separate queues. Compare both workloads under the same burst.",
+    "criteria": [
+      "Separate prefill and decode contention",
+      "Track interactive and deadline metrics",
+      "Describe a scheduling tradeoff"
+    ],
+    "followUp": "When would queue isolation waste too much capacity?"
+  },
+  "58": {
+    "lesson": 131,
+    "prompt": "You must replace a model replica during a tenant’s overnight batch. Some streams are active and 700 jobs are pending. Explain how to drain the replica without duplicating results.",
+    "answer": "Stop routing new work to the replica and let active requests finish within a drain window. Persist completion receipts keyed by tenant, input revision and logical job. Reassign unfinished work after checking leases and deduplicate output commits. Pin the model version for the batch or mark a deliberate rerun separately.",
+    "criteria": [
+      "Drain active streams safely",
+      "Resume from durable receipts",
+      "Control duplicate commits and model versions"
+    ],
+    "followUp": "What if the old replica returns a result after its lease expires?"
+  },
+  "59": {
+    "lesson": 86,
+    "prompt": "Model A costs $0.018 per call and averages 1.5 calls per accepted result. B costs $0.025 and averages 1.04. Which is cheaper for 100,000 accepted results, and what could reverse your choice?",
+    "answer": "A costs $0.027 per accepted result, or $2,700. B costs $0.026, or $2,600. B saves $100 on calls. I would allocate shared compute, review time and failure costs consistently by tenant, then compare quality and deadline misses. One extra cent of review labor per B result would erase its advantage.",
+    "criteria": [
+      "Include retries in unit cost",
+      "Calculate both totals",
+      "Identify a plausible reversal and allocation rule"
+    ],
+    "followUp": "What is A’s break-even call count at B’s current cost?"
+  },
+  "60": {
+    "lesson": 129,
+    "prompt": "You have 12,000 requests, a 20-minute window and 15% extra attempts for retries. How much steady throughput is required? Recalculate if the first two minutes are lost to warm-up.",
+    "answer": "The base rate is 12,000/1,200 = 10 requests per second. With 1,800 extra attempts, 13,800/1,200 = 11.5 attempts per second. After warm-up, 13,800/1,080 is about 12.78. I would provision above that average, monitor backlog against remaining time and retry only unfinished jobs.",
+    "criteria": [
+      "Convert the window to seconds",
+      "Apply the retry allowance and warm-up",
+      "Explain why the average needs headroom"
+    ],
+    "followUp": "How would the math change if 15% were an independent failure probability on every attempt?"
+  },
+  "61": {
+    "lesson": 94,
+    "prompt": "A trace shows 80 ms at the gateway, 720 ms in queue, 400 ms of prefill and 1,800 ms of decoding, all sequential. A tenant complains about the initial wait. Where do you start?",
+    "answer": "Assuming the first token is ready after prefill, time to first token is 1,200 ms and total time is 3,000 ms. Queueing contributes 60% of the initial delay. I would compare tenant, route and prompt-length slices and inspect admission limits before tuning decode speed. Include client transport in a separate end-to-end measurement.",
+    "criteria": [
+      "Compute both latencies",
+      "Identify the dominant initial delay",
+      "Segment traces and distinguish client timing"
+    ],
+    "followUp": "How would overlapping spans change your calculation?"
+  },
+  "62": {
+    "lesson": 124,
+    "prompt": "A support assistant improves overall accuracy from 91% to 94% but mishandles two restricted refund requests that the old version refused. Whiteboard the release gate.",
+    "answer": "I would block the release on a critical authorization regression and replay both traces with identical policy fixtures. Version the model, prompt, retrieval and tool policy together. After fixing and retesting, start a limited rollout with monitoring and a rollback trigger on any confirmed unauthorized action. Preserve the prior working configuration.",
+    "criteria": [
+      "Prioritize critical slices over the average",
+      "Define a reproducible release unit",
+      "Specify a concrete rollback trigger"
+    ],
+    "followUp": "How would you test the rollback before allowing live writes?"
+  },
+  "63": {
+    "lesson": 25,
+    "prompt": "A cheaper model reduces inference spend by $300 per day but adds 200 daily escalations at $2.50 each. Half of its calls also wait in a fallback queue. What do you investigate and recommend?",
+    "answer": "Extra escalations cost $500, so net daily cost rises $200 before any additional fallback charges. I would join primary, retry, fallback and human spans by request ID, check whether charges overlap and compare tail latency and cost per resolved issue by category. Route only proven categories to the cheaper path.",
+    "criteria": [
+      "Compute the net change",
+      "Avoid double counting calls",
+      "Recommend a measured routing decision"
+    ],
+    "followUp": "Which metric would expose an apparent saving caused by abandoned requests?"
+  },
+  "64": {
+    "lesson": 89,
+    "prompt": "A shared search service ranks all tenants’ documents, removes forbidden results and returns whatever remains. Why can an authorized analyst get an empty answer despite relevant records, and how would you fix it?",
+    "answer": "Forbidden documents can fill the top candidate slots and crowd out eligible records. Restrict the candidate set using trusted entitlements before ranking and recheck access at delivery. I would measure recall against an authorized-only baseline and test both unauthorized disclosure and false denial after permission changes.",
+    "criteria": [
+      "Explain candidate starvation",
+      "Enforce authorization before ranking",
+      "Measure security and legitimate access"
+    ],
+    "followUp": "What should happen when the policy service cannot resolve membership?"
+  },
+  "65": {
+    "lesson": 111,
+    "prompt": "A stricter evidence check doubles the daily review queue from 120 to 240 claims. Reviewers can clear 180 per day. How would you handle the backlog without publishing unsupported claims?",
+    "answer": "At current rates the backlog grows by 60 per day. I would sample flagged and released claims by severity, separate missing evidence from extraction failures and prioritize high-impact cases. Hold unsupported claims, repair recurring extraction defects and test threshold changes against labeled cases before reducing review.",
+    "criteria": [
+      "Compute backlog growth",
+      "Diagnose false positives and missed claims",
+      "Protect the publication gate under load"
+    ],
+    "followUp": "What evidence would justify automatically clearing a low-risk category?"
+  },
+  "66": {
+    "lesson": 105,
+    "prompt": "During a voice briefing the analyst interrupts “fifteen thousand” with “fifty thousand” just as a balance lookup returns. What should the system say and store?",
+    "answer": "Stop playback and associate the correction with a new turn. Retain the lookup with its original request ID and reuse it only if account, date and purpose still match. Read back the disputed amounts distinctly, show digits and currency, and ask which value was intended. Keep the verified balance separate from the spoken correction.",
+    "criteria": [
+      "Handle the interruption and stale response",
+      "Disambiguate the two amounts",
+      "Preserve the authoritative value"
+    ],
+    "followUp": "How would you prevent buffered audio from finishing the old sentence?"
+  },
+  "67": {
+    "lesson": 130,
+    "prompt": "A generated performance chart puts a negative value in the gains column. The analyst cancels the job, but a worker returns a polished image afterward. Which checks should prevent publication?",
+    "answer": "Render numbers from a typed table and verify sign, units, row labels and column placement against the source. At publication, atomically check that the job is active, approved and on the expected revision. A late result for a canceled job stays unpublished. Retain diagnostic metadata for the layout failure.",
+    "criteria": [
+      "Verify visual relationships as well as digits",
+      "Check job status at commit time",
+      "Contain late output and diagnose the error"
+    ],
+    "followUp": "How would you test a chart that uses color alone to encode losses?"
+  },
+  "68": {
+    "lesson": 97,
+    "prompt": "A recommendation assistant invents reasons for picks. A second model usually agrees with the first. What simpler design would you test, and why might agreement be misleading?",
+    "answer": "Both models can rely on the same faulty evidence or learned associations. I would expose actual ranking features and approved reason codes from the recommender, then render a template tied to those fields. Compare unsupported explanations, user comprehension, latency and cost with the two-model design on identical cases.",
+    "criteria": [
+      "Identify correlated errors",
+      "Ground explanations in verified features",
+      "Compare against a simple baseline"
+    ],
+    "followUp": "What should the user see if the ranking service supplies no reason code?"
+  },
+  "69": {
+    "lesson": 142,
+    "prompt": "A retrieval assistant passes 30 independent representative cases with no failures. A manager concludes the failure rate is below 1%. How would you respond and choose the next experiment?",
+    "answer": "At a true 1% failure rate, 0.99 raised to 30 is about 74%, so a perfect run is unsurprising. The one-sided 95% upper bound with zero failures is about 9.5%. I would expand the representative sample and separately stress rare cases. Trace misses before deciding whether retrieval or generation needs changing.",
+    "criteria": [
+      "Compute the probability of a clean run",
+      "Explain sampling uncertainty",
+      "Separate representative testing from stress tests"
+    ],
+    "followUp": "What assumption breaks if all 30 cases come from one document?"
+  },
+  "70": {
+    "lesson": 128,
+    "prompt": "The controller disconnects while an end-of-day exception report is streaming. The gateway has a success response from the model. Which events can you claim occurred, and who closes the exception?",
+    "answer": "I would record request ID, upstream completion, bytes sent, disconnect time and any cancellation attempt separately. A completed model response does not prove the controller saw or accepted it. Persist a versioned draft, allow authorized retrieval and keep the exception open until an explicit controller decision is recorded.",
+    "criteria": [
+      "Distinguish generation from delivery",
+      "Preserve an auditable draft and trace",
+      "Require an explicit human decision"
+    ],
+    "followUp": "How would you handle approval of a draft superseded during the disconnect?"
+  },
+  "71": {
+    "lesson": 148,
+    "prompt": "A hiring manager gives you three minutes to demonstrate that your reconciliation prototype handles corrections. What could they verify without trusting your narration?",
+    "answer": "I would provide synthetic statements, a pinned environment, expected outputs and a single replay command. Run the original snapshot, inject a dated correction and show the new break alongside the preserved original. Rerun to demonstrate no duplicate writes. State which integrations are simulated and which production claims remain untested.",
+    "criteria": [
+      "Provide reproducible inputs and expected results",
+      "Demonstrate correction and replay behavior",
+      "Separate demonstrated capability from projected impact"
+    ],
+    "followUp": "Which failure would you deliberately trigger during the demo?"
+  },
+  "72": {
+    "lesson": 135,
+    "prompt": "Pitch a pilot in 90 seconds. The desk handles 400 cases a month, each saving an estimated six minutes at $60 per hour. The service costs $1,500 monthly. Explain value and uncertainty without overstating cash savings.",
+    "answer": "The estimate releases 40 hours per month, valued at $2,400, leaving $900 of potential capacity value after service fees. Payroll may remain unchanged. I would pilot on matched case types, measure actual handling time including review, track reopen rates and stop if control failures increase. Four minutes saved per case would leave only $100 of capacity value.",
+    "criteria": [
+      "Calculate capacity and net value",
+      "Distinguish capacity from cash savings",
+      "State a measurable pilot and stopping rule"
+    ],
+    "followUp": "At what average time saving does the service break even?"
+  },
+  "73": {
+    "lesson": 149,
+    "prompt": "A paper reports a 20% retrieval improvement on short English passages. Your desk searches multilingual filings with tables. What evidence would you need before adopting the method?",
+    "answer": "I would identify the exact metric, baseline and whether the gain is relative. Reproduce a small published example, then compare with our current system on the same dated filings, queries and compute budget. Break results out by language and table layout, inspect paired errors and measure latency and downstream citation support.",
+    "criteria": [
+      "Interpret the reported gain",
+      "Design a matched local comparison",
+      "Test transfer to difficult slices and operational limits"
+    ],
+    "followUp": "How would you explain higher recall with worse citation accuracy?"
+  },
+  "74": {
+    "lesson": 138,
+    "prompt": "Two teams jointly cut investigation time. You designed the replay tests while another team changed routing. Give a behavioral interview answer that shows ownership and a defensible tradeoff without claiming the entire improvement.",
+    "answer": "I would describe the shared problem, identify my test design and show one failure it exposed. I would credit routing to the other team, explain the extra release time spent on replay and report the measured outcome as a team result. I would use a paired comparison to estimate my change’s separate effect if the data supports one.",
+    "criteria": [
+      "Identify a specific personal contribution",
+      "Credit collaborators and limit attribution",
+      "Defend a tradeoff with observable evidence"
+    ],
+    "followUp": "What would you say if no separate effect could be estimated?"
+  },
+  "75": {
+    "lesson": 137,
+    "prompt": "Whiteboard a fund-operations assistant from statement intake to controller approval. Label what flows in each direction, show how corrections propagate and identify one design choice you would revisit with production data.",
+    "answer": "I would draw versioned intake feeding a validated ledger. The assistant requests scoped records and receives values with evidence IDs. It returns a proposed explanation to the controller, who sends a version-bound decision to a separate approval service. Corrections invalidate dependent drafts and reopen review. I would start with direct lookups and add semantic retrieval only if measured misses on narrative questions justify the cost.",
+    "criteria": [
+      "Label request, evidence and decision flows",
+      "Preserve correction history and approval boundaries",
+      "Name a reversible choice and the evidence for changing it"
+    ],
+    "followUp": "Which single failure would you demonstrate first to a skeptical controller?"
+  }
+}

@@ -8,7 +8,7 @@ import styles from './interview.module.css'
 
 type Tracking = {progress:Progress; change:(values:Progress)=>void}
 const key = (day:number)=>'foundations-v1-'+day+'-'
-const days = plan.days.slice(0,14)
+const days = plan.days
 const chapter = (lesson:number)=>plan.days.flatMap(d=>d.lessons).find(l=>l.lesson===lesson)!
 const source = (lesson:number)=>'https://anuprai.com/interview/ai-system-design/chapters/'+topics[String(lesson) as keyof typeof topics]
 
