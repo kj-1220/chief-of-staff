@@ -23,15 +23,15 @@ export function PlanDialog({title,close,children}:{title:string;close:()=>void;c
   return <dialog ref={ref} className="plan-dialog" aria-label={title} onCancel={e=>{e.preventDefault();close()}}>
     <header className="toolbar"><h2>{title}</h2><button className="secondary" onClick={close}>Close</button></header>{children}</dialog>;
 }
-function StudyChecks({day,progress,change}:{day:PlanDay}&Tracking) {
+export function StudyChecks({day,progress,change,room=false}:{day:PlanDay;room?:boolean}&Tracking) {
   return <div className="study-checks">{plan.course.groups[day.day-1].topics.map((topic,i)=>{
     const key=day.checklistKeys[i], lesson=day.lessons[i];
     return <Fragment key={key}><label><input type="checkbox" checked={progress[key]===true} onChange={e=>change({[key]:e.target.checked})}/>
       <span>{lesson && <small>Lesson {lesson.lesson} · </small>}{topic}</span></label>
-      {lesson ? (lesson.part===lesson.parts && <LearnAstra lesson={lesson.lesson} title={lesson.title} date={day.date}/>)
+      {lesson ? (<LearnAstra lesson={lesson.lesson} title={lesson.title} date={day.date}/>)
         : day.quizzes[i-day.lessons.length] && <LearnAstra title={day.quizzes[i-day.lessons.length]} date={day.date}/>}
     </Fragment>;
-  })}<Interview day={day.day} progress={progress} change={change}/></div>;
+  })}{!room&&<><a href={'/learnastra?tab=flashcards&day='+day.day}>LearnAstra · Flashcards ↗</a><Interview day={day.day} progress={progress} change={change}/></>}</div>;
 }
 export function PlanCourse({progress,change,hideFinished}:{hideFinished:boolean}&Tracking) {
   const done=(d:PlanDay)=>d.checklistKeys.every(key=>progress[key]===true);

@@ -1,0 +1,7 @@
+.rooms{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:0 0 16px}
+.rooms div{padding:12px 16px;border-radius:10px;background:#e3f3ef;color:#11594e;border:1px solid #b9dbd3}
+.rooms div+div{background:#e8effa;color:#194c79;border-color:#c8daee}
+.rooms a{display:inline-block;color:inherit;text-underline-offset:3px;padding:5px 0}
+.rooms div>a{font-weight:bold;font-size:17px;text-decoration:none}
+.rooms span{display:flex;gap:16px;flex-wrap:wrap}
+@media(max-width:680px){.rooms{grid-template-columns:1fr;gap:7px}.rooms div{padding:6px 12px}}

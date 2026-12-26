@@ -1,0 +1,13 @@
+.room{max-width:820px;margin:auto;padding:24px 16px 70px;line-height:1.55;color:#193b53}
+.room header,.room nav{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.room header{justify-content:space-between;border-bottom:1px solid #cdd9de;padding-bottom:16px;margin-bottom:22px}
+.room nav{margin:15px 0}
+.room p{margin:8px 0;color:#486379}
+.room a{color:#155e80;text-underline-offset:3px}
+.room select,.room button{border-radius:8px;padding:10px 12px;background:white;border:1px solid #c6d3e0;min-height:44px}
+.room select{width:100%;font-size:16px;margin-top:12px;color:inherit}
+.room button[aria-pressed=true],.room button:hover{background:#175679;color:white}
+.room .card,.room .card:hover{background:#153e5c;color:white;display:grid;place-content:center;gap:18px;width:100%;margin:14px 0;min-height:230px;padding:24px;font-size:17px}
+.card strong{font-size:24px}
+.panel{border:1px solid #d6e1ea;padding:16px;background:white;border-radius:12px;overflow-wrap:anywhere}
+.panel h2{margin-bottom:12px}

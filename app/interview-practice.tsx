@@ -1,5 +1,5 @@
 'use client'
-import {useState} from 'react'
+import {useState,useEffect} from 'react'
 import {plan, type Progress} from './ai75'
 import type {Exercise} from './api/interview/foundations'
 import {fmt} from './data'
@@ -20,11 +20,11 @@ export function ReviewList(props:Tracking) {
   </section>
 }
 
-export function Interview({day,progress,change,review=false}:Tracking & {day:number; review?:boolean}) {
+export function Interview({day,progress,change,review=false,expanded=false}:Tracking & {day:number; review?:boolean; expanded?:boolean}) {
   const [item,setItem] = useState<Exercise>()
   const [message,setMessage] = useState('')
   const [loading,setLoading] = useState(false)
-  if(day>days.length) return null
+  useEffect(()=>{if(expanded)void toggle()},[expanded])
   const date=fmt(days[day-1].date)
   const id=key(day)
   const draft=String(progress[id+'draft']||'')

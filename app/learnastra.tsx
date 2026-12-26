@@ -25,7 +25,7 @@ export function LearnAstra({lesson, date, title}:{lesson?:number; date:string; t
   const chapter = root+'chapters/'+slug;
   const sourceUrl = lesson ? chapter+'#study-terms' : root+'sections/'+sectionSlug(title)
   return <div style={{margin:'4px 0 12px'}}>
-    {sample ? <>
+    {lesson && <a href={chapter} target="_blank" rel="noreferrer">Read {title} ↗</a>} {sample ? <>
       <button type="button" className="secondary" aria-expanded={!!section}
         onClick={()=>setSection(section?'':'terms')}>{sample} terms & flashcards</button>
       {section && <iframe title={'LearnAstra · '+title} src={sourceUrl} referrerPolicy="no-referrer"

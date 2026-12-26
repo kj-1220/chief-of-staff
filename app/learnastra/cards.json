@@ -1,0 +1,302 @@
+[
+  [
+    "Token confidence",
+    "A likely continuation is not a verified fact. Check the underlying prediction or source."
+  ],
+  [
+    "Token budget",
+    "Subtract formatting, instructions and reserved output from the context window. Count the serialized input with the deployed tokenizer."
+  ],
+  [
+    "Inference state",
+    "New tokens change the context and cached representations. Ordinary inference leaves model weights fixed."
+  ],
+  [
+    "Causal attention",
+    "Each query scores allowed keys. The softmax weights combine values from the current and earlier positions."
+  ],
+  [
+    "Temperature",
+    "Lower positive temperature concentrates probability on higher logits. It cannot guarantee factual accuracy."
+  ],
+  [
+    "Feed-forward layer",
+    "After attention mixes positions, the feed-forward network applies a learned nonlinear transformation separately at each position."
+  ],
+  [
+    "Teacher forcing",
+    "Known previous tokens let training process many positions together. Live decoding depends on the generated prefix."
+  ],
+  [
+    "Decoder loop",
+    "Project to logits, apply constraints, choose a token, test stopping conditions and extend the prefix."
+  ],
+  [
+    "Cosine similarity",
+    "The normalized dot product measures alignment. Similar vectors can still represent different teams."
+  ],
+  [
+    "Vector normalization",
+    "For nonzero vectors scaled to unit length, dot product equals cosine similarity."
+  ],
+  [
+    "Renormalization",
+    "Divide each surviving token probability by the total probability mass still allowed."
+  ],
+  [
+    "Streaming latency",
+    "Time to first token measures initial delay. High-percentile inter-token gaps expose freezes afterward."
+  ],
+  [
+    "Grounding test",
+    "Replay with verified evidence to help separate retrieval failures from unsupported generation."
+  ],
+  [
+    "Stale response",
+    "Tie requests to the selected entity and revision. Discard late results from superseded requests."
+  ],
+  [
+    "Calibration",
+    "Among comparable predictions near 60%, the outcome should occur about 60% of the time. Ranking alone cannot establish that."
+  ],
+  [
+    "Slice evaluation",
+    "Check accuracy and sample size within each important group. Aggregate scores can hide concentrated failures."
+  ],
+  [
+    "Unordered pairs",
+    "For n teams there are n(n−1)/2 distinct pairs. Shared profiles require only n records."
+  ],
+  [
+    "Retrieval provenance",
+    "Keep source ID, revision, row and header together so a claim can be traced to its original evidence."
+  ],
+  [
+    "Model routing",
+    "Use direct lookup for known facts, deterministic code for arithmetic and a writer for prose."
+  ],
+  [
+    "Schema validation",
+    "A correctly typed object can contain false values. Check those values against the cited record."
+  ],
+  [
+    "Temporal leakage",
+    "An evaluation leaks future information if the answer depends on evidence unavailable at prediction time."
+  ],
+  [
+    "Untrusted context",
+    "Retrieved content supplies evidence. Only application policy and user authority can permit an action."
+  ],
+  [
+    "Reciprocal rank fusion",
+    "Sum 1/(k + rank) across lists containing the item. A missing item contributes zero for that list."
+  ],
+  [
+    "Context recall",
+    "Measure whether supporting evidence survives retrieval, reranking and truncation into the final prompt."
+  ],
+  [
+    "Hard negative",
+    "Change a relevant detail such as game ID while holding the score fixed to test whether the grader checks evidence."
+  ],
+  [
+    "Benchmark parity",
+    "Compare candidates with the same input snapshots, tool budget and release requirements."
+  ],
+  [
+    "Position bias",
+    "Swap answer order while keeping content fixed. Preference reversals can reveal an order effect."
+  ],
+  [
+    "Context compression",
+    "Preserve identifiers, time cutoffs, units and contradictory evidence before removing redundant prose."
+  ],
+  [
+    "Fine-tuning",
+    "Use stable examples to teach recurring behavior. Keep rapidly changing facts in a versioned lookup."
+  ],
+  [
+    "Distillation",
+    "A smaller student learns from teacher outputs. Validate independently on unseen cases to detect inherited errors."
+  ],
+  [
+    "Training lineage",
+    "Track source revisions through derived examples, dataset manifests, training runs and checkpoints."
+  ],
+  [
+    "Contextual retrieval",
+    "Generated context can aid search. Factual citations must still lead to supporting original evidence."
+  ],
+  [
+    "Document precedence",
+    "Resolve conflicting terms using document scope, effective dates and approved precedence rules."
+  ],
+  [
+    "Revocation",
+    "Recheck authorization when serving cached answers and opening citations, even after retrieval."
+  ],
+  [
+    "Factorial test",
+    "Compare old and new versions of two components in all four combinations to find interactions."
+  ],
+  [
+    "Reporting periods",
+    "Check period length, currency, entity and accounting basis before comparing reported values."
+  ],
+  [
+    "Correction history",
+    "Keep the original evidence and link the correction to its predecessor so past and current views remain explainable."
+  ],
+  [
+    "Approval binding",
+    "Tie approval to an exact action, payload and record revision. Revalidate before executing."
+  ],
+  [
+    "Least privilege",
+    "Expose only the operations and fields required for the task. Tool discovery does not grant permission."
+  ],
+  [
+    "Durable state",
+    "Resume from the authoritative case record and verified receipts. Chat summaries can be stale."
+  ],
+  [
+    "Cache identity",
+    "Include entity, time, source revision and access scope in the reuse decision."
+  ],
+  [
+    "Index lag",
+    "Reject stale revisions and read the current authorized source directly, or withhold an unverified answer."
+  ],
+  [
+    "Retry amplification",
+    "Nested retries multiply. Three layers with three attempts each can create 27 downstream calls."
+  ],
+  [
+    "Join compatibility",
+    "Verify fund, share class, dates, units and fee basis before combining outputs."
+  ],
+  [
+    "Deterministic merge",
+    "Keep policy and evidence in separate fields. Enforce the access decision regardless of branch completion order."
+  ],
+  [
+    "Contract test",
+    "Check a known input across the full path, including conversion from stored units to displayed amounts."
+  ],
+  [
+    "Idempotency",
+    "A repeated logical operation with the same key must not create a second committed effect."
+  ],
+  [
+    "Checkpoint",
+    "Persist completed work and input versions so recovery can resume only the eligible unfinished portion."
+  ],
+  [
+    "Permission denial",
+    "A correctly denied write is a successful control. Verify no mutation and route the proposal to an authorized reviewer."
+  ],
+  [
+    "Effective time",
+    "When a balance applies differs from when it was received, processed or approved."
+  ],
+  [
+    "Freshness",
+    "Verify business date, revision and ingestion status independently of the numeric result."
+  ],
+  [
+    "Stale UI target",
+    "After a refresh, re-identify a record by stable ID and compare its version and amount before acting."
+  ],
+  [
+    "Durable resolution",
+    "Count cases that stay resolved over a defined window. Initial closure can overstate success."
+  ],
+  [
+    "Code retrieval",
+    "Pin the repository revision, verify retrieved symbols against definitions and run contract tests."
+  ],
+  [
+    "Evaluator integrity",
+    "Keep acceptance tests independent of the patch being scored. Recheck invariants after test changes."
+  ],
+  [
+    "Transaction verification",
+    "Compare the estimate with the authoritative record and surface discrepancies before confirmation."
+  ],
+  [
+    "Prefill contention",
+    "A long prompt can delay active decode steps. Chunked prefill can protect interactive latency."
+  ],
+  [
+    "Replica draining",
+    "Stop new admissions, allow active work to finish and reassign only verified unfinished requests."
+  ],
+  [
+    "Cost per accepted result",
+    "Divide total spend including retries and review by the number of accepted results."
+  ],
+  [
+    "Throughput",
+    "Divide total attempts including expected retries by the processing seconds left after warm-up."
+  ],
+  [
+    "Latency attribution",
+    "Measure queue, prefill and decode spans separately. Avoid summing overlapping spans."
+  ],
+  [
+    "Release gate",
+    "A critical authorization regression can block deployment even when average quality improves."
+  ],
+  [
+    "Resolution cost",
+    "Include escalation labor, fallback calls and repeat contacts when comparing models."
+  ],
+  [
+    "Candidate starvation",
+    "Unauthorized results can crowd out eligible records. Apply access restrictions before ranking."
+  ],
+  [
+    "Queue growth",
+    "Daily arrivals minus daily completions gives the change in backlog while work remains available."
+  ],
+  [
+    "Voice interruption",
+    "Stop stale playback, bind responses to turns and confirm ambiguous amounts with digits and currency."
+  ],
+  [
+    "Publication check",
+    "At commit time verify the job is active, the revision matches and the output passed validation."
+  ],
+  [
+    "Correlated errors",
+    "Two models can agree because they share faulty evidence. Compare claims with independent records."
+  ],
+  [
+    "Zero observed failures",
+    "With zero failures in n independent representative trials, the approximate 95% upper error bound is 3/n for large n."
+  ],
+  [
+    "Delivery receipts",
+    "Generation, client delivery and human approval are distinct events. Record each independently."
+  ],
+  [
+    "Reproducibility",
+    "Pin inputs and environment, define expected outputs and provide a replay that demonstrates a correction."
+  ],
+  [
+    "Capacity value",
+    "Hours saved multiplied by hourly cost estimates freed capacity. Payroll savings require an actual expense reduction."
+  ],
+  [
+    "Transferability",
+    "Retest a published gain on local data with matched budgets and relevant workload slices."
+  ],
+  [
+    "Attribution",
+    "Describe your decision, show an artifact and distinguish your contribution from the measured team outcome."
+  ],
+  [
+    "Design review",
+    "Label requests, evidence and approval flows. Explain one reversible choice and what evidence would change it."
+  ]
+]

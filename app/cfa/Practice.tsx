@@ -45,6 +45,9 @@ export default function Practice({
     } catch {
       warn(true);
     }
+    const tabName = new URLSearchParams(location.search).get('tab');
+    if (tabName === 'flashcards' || tabName === 'flagged') switchTab('Flashcards');
+    if (tabName === 'questions') switchTab('Questions');
     setReady(true);
   }, []);
   useEffect(() => {
@@ -200,6 +203,10 @@ function Deck({
   save,
 }: Controls & { cards: Day[]; index: number }) {
   const [mode, setMode] = useState('Review');
+  useEffect(() => {
+    if (new URLSearchParams(location.search).get('tab') === 'flagged') setMode('Again');
+  }, []);
+  const flagged = cards.filter(c => book.ratings[c.date] === 'Again');
   const [pos, move] = useState(0);
   const [flip, show] = useState(false);
   const review = [index, index - 1, index - 7, index - 21]
@@ -209,7 +216,7 @@ function Deck({
     mode === 'All'
       ? cards
       : mode === 'Again'
-        ? cards.filter((c) => book.ratings[c.date] === 'Again')
+        ? flagged
         : review;
   const current = pos % Math.max(1, deck.length);
   const card = deck[current];
@@ -232,14 +239,14 @@ function Deck({
             step(0);
           }}
         >
-          {t}
+          {t === 'Again' ? 'Flagged (' + flagged.length + ')' : t === 'All' ? 'All (' + cards.length + ')' : t}
         </button>
       ))}
       <p>
         {mode === 'Review'
-          ? 'Selected day and cards from 1, 7 and 21 days earlier.'
+          ? 'Selected day and cards from 1, 7 and 21 days earlier. Flip a card and choose Again to flag it.'
           : mode === 'Again'
-            ? 'Cards marked for another try.'
+            ? 'Cards marked Again across all unlocked days. Choose Got it to remove a flag.'
             : 'All released cards.'}
       </p>
       {card ? (
@@ -263,7 +270,7 @@ function Deck({
           )}
         </>
       ) : (
-        <p>No cards in this group. Select All to browse.</p>
+        <p>No cards here yet. Select All, flip a card and choose Again to flag it.</p>
       )}
     </div>
   );

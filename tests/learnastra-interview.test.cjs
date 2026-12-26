@@ -31,3 +31,15 @@ test('Each source is scheduled today or previously covered in a section under re
     assert.ok(assigned || review, 'Incorrect reading on day '+d.day)
   }
 })
+
+test('Every study date has a native flashcard and all assigned chapters have reading links', () => {
+  const cards = require('../app/learnastra/cards.json')
+  assert.equal(cards.length, days.length)
+  assert.equal(new Set(cards.map(c=>c[0])).size,days.length)
+  for (const d of days) {
+    const pair = cards[d.day-1]
+    assert.equal(pair.length,2)
+    assert.ok(pair.every(value=>value.trim().length>0))
+    for (const lesson of d.lessons) assert.ok(topics[lesson.lesson])
+  }
+})
