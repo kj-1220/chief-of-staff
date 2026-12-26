@@ -3,7 +3,7 @@ import {Interview,ReviewList} from './interview-practice';
 import {LearnAstra} from './learnastra';
 import {Fragment, useEffect, useRef, useState, type ReactNode} from 'react';
 import {fmt, type Activity} from './data';
-import {plan, planDays, labName, timeLabel, workKey, decisionKey, noteKey, replaced,
+import {plan, scheduledItems, planDays, labName, timeLabel, workKey, decisionKey, noteKey, replaced,
   type Lab, type PlanDay, type Progress} from './ai75';
 
 type Tracking = {progress:Progress; change:(values:Progress)=>void};
@@ -42,18 +42,18 @@ export function PlanCourse({progress,change,hideFinished}:{hideFinished:boolean}
 }
 export function DayDetail({day:d,progress,change,openLab}:{day:PlanDay;openLab:(lab:Lab)=>void}&Tracking) {
   const lab=labName(d.project),week=plan.weeks[d.week-1];
-  const prior=plan.days.filter(x=>lab && x.project===d.project && x.day<d.day && progress[decisionKey(x)]);
+  const prior=scheduledItems.filter(x=>lab && x.project===d.project && x.date<d.date && progress[decisionKey(x)]);
   return <div className="plan-detail">
     <p className="subtle">{fmt(d.date,{dateStyle:'full'})} · America/Chicago · Day {d.day} of 75</p>
-    {lab&&<button className="activity-page-link" onClick={()=>openLab(lab)}>{lab} · Project day {d.projectDay} ↗</button>}
-    <p><strong>{timeLabel(d.minutes.planned)} planned</strong> · {timeLabel(d.minutes.study)} study{d.type==='review'?' including review':''}{d.minutes.project>0?' + '+timeLabel(d.minutes.project)+' build':''}</p>
+    {lab&&<button className="activity-page-link" onClick={()=>openLab(lab)}>{lab}{d.minutes.study > 0 && <> · Project day {d.projectDay}</>} ↗</button>}
+    <p><strong>{timeLabel(d.minutes.planned)} planned</strong> · {d.minutes.study===0?'Build':<>{timeLabel(d.minutes.study)} study{d.type==='review'?' including review':''}{d.minutes.project>0?' + '+timeLabel(d.minutes.project)+' build':''}</>}</p>
     {d.minutes.optional>0&&<p><strong>Optional · {timeLabel(d.minutes.optional)}</strong> for a blocker or rehearsal</p>}
     {prior.length>0&&<section><h3>Earlier open decisions</h3>{prior.map(x=><p key={x.id}>{fmt(x.date)} · {progress[decisionKey(x)]}</p>)}</section>}
     {d.work&&<section><h3>{d.type==='review'?'Review':'Build'}</h3><p>{d.work}</p></section>}
     <section><h3>Finish when</h3><p>{d.doneWhen}</p></section>
     {d.work&&<label className="plan-check"><input type="checkbox" checked={progress[workKey(d)]===true} onChange={e=>change({[workKey(d)]:e.target.checked})}/>{d.type==='review'?'Review':'Project work'} complete</label>}
-    <section><h3>AI System Design</h3><StudyChecks day={d} progress={progress} change={change}/></section>
-    {lab&&<details><summary>Week {d.week} · {week.name}</summary><p>{week.review}</p><p>{week.ifBehind}</p></details>}
+    {d.minutes.study>0&&<section><h3>AI System Design</h3><StudyChecks day={d} progress={progress} change={change}/></section>}
+    {lab&&d.minutes.study>0&&<details><summary>Week {d.week} · {week.name}</summary><p>{week.review}</p><p>{week.ifBehind}</p></details>}
     <div className="plan-links">{[d.guide,d.detail].filter((x):x is string=>!!x).map(f=><Reference key={f} file={f}/>)}</div>
     <label>Notes<textarea value={String(progress[noteKey(d)]||'')} onChange={e=>change({[noteKey(d)]:e.target.value})}/></label>
     {lab&&<label>Open decision<textarea value={String(progress[decisionKey(d)]||'')} onChange={e=>change({[decisionKey(d)]:e.target.value})}/></label>}
@@ -66,7 +66,7 @@ export function DayList({days,progress,open}:{days:PlanDay[];progress:Progress;o
 export function LabWorkspace({lab,progress,open,hideFinished,extra,edit}:{lab:Lab;progress:Progress;open:(d:PlanDay)=>void;hideFinished:boolean;extra:Activity[];edit:(a:Activity)=>void}) {
   const [query,setQuery]=useState('');
   const bars=plan.calendar.activities.filter(b=>labName(b.project)===lab);
-  const all=plan.days.filter(d=>labName(d.project)===lab);
+  const all=scheduledItems.filter(d=>labName(d.project)===lab);
   const term=query.trim().toLowerCase();
   const groups=bars.map(b=>({b,dates:planDays(b).filter(d=>(!hideFinished||progress[workKey(d)]!==true)&&
     [b.title,d.title,d.work,d.date,d.doneWhen].join(' ').toLowerCase().includes(term))})).filter(g=>g.dates.length);

@@ -11,12 +11,12 @@
     "activities": [
       {
         "id": "ai75-v3-s01",
-        "title": "Data Science Team Skill and SportsDataverse",
+        "title": "SportsDataverse",
         "category": "AI Projects",
         "project": "NCAA Tournament",
-        "start": "2026-12-27",
+        "start": "2026-12-28",
         "end": "2026-12-28",
-        "notes": "Days 1–2 • 4h project. Reproduce the picks and check two seasons per division.",
+        "notes": "Day 2 • 2h project. Check two seasons per division.",
         "completed": false
       },
       {
@@ -130,6 +130,16 @@
         "completed": false
       },
       {
+        "id": "ai75-v3-ds-team",
+        "title": "Data Science Team Skill",
+        "category": "AI Projects",
+        "project": "NCAA Tournament",
+        "start": "2027-02-13",
+        "end": "2027-02-13",
+        "notes": "Day 49 • 2h project. Reproduce the tournament picks.",
+        "completed": false
+      },
+      {
         "id": "ai75-v3-s13",
         "title": "Fund • cash timing and 90% buffer model",
         "category": "AI Projects",
@@ -173,6 +183,11 @@
     "note": "75 consecutive learning dates. Schedule project work only on days with a project. No project reminders, reviews or catch-up tasks February 23–27.",
     "studyOnly": [
       {
+        "start": "2026-12-27",
+        "end": "2026-12-27",
+        "reason": "AI System Design"
+      },
+      {
         "start": "2027-02-23",
         "end": "2027-02-27",
         "reason": "Florida • course only"
@@ -191,20 +206,19 @@
   "projects": [
     {
       "group": "NCAA Tournament",
-      "fromDay": 1,
-      "toDay": 35,
+      "fromDay": 2,
+      "toDay": 49,
       "minutes": {
-        "lessons": 2885,
-        "practiceOrReview": 675,
-        "study": 3560,
+        "lessons": 2785,
+        "practiceOrReview": 660,
+        "study": 3445,
         "project": 3600,
         "optional": 0,
-        "planned": 7160,
-        "maximum": 7160
+        "planned": 7045,
+        "maximum": 7045
       },
       "activeDays": 35,
       "days": [
-        1,
         2,
         3,
         4,
@@ -238,7 +252,8 @@
         32,
         33,
         34,
-        35
+        35,
+        49
       ]
     },
     {
@@ -1035,10 +1050,10 @@
         "lessons": 570,
         "practiceOrReview": 135,
         "study": 705,
-        "project": 720,
+        "project": 600,
         "optional": 0,
-        "planned": 1425,
-        "maximum": 1425
+        "planned": 1305,
+        "maximum": 1305
       },
       "review": "Defend one out-of-season pick and verify whether site handling changes it.",
       "ifBehind": "Use verified boxes and the simplest eligible baseline.",
@@ -1049,7 +1064,6 @@
         "ai75-v3-s02"
       ],
       "projectDays": [
-        1,
         2,
         3,
         4,
@@ -1221,17 +1235,18 @@
         "lessons": 580,
         "practiceOrReview": 135,
         "study": 715,
-        "project": 720,
+        "project": 840,
         "optional": 0,
-        "planned": 1435,
-        "maximum": 1435
+        "planned": 1555,
+        "maximum": 1555
       },
       "review": "Recompute the dispute and verify the partial credit once.",
       "ifBehind": "Use a fixed test rate and disclose the assumption.",
       "id": "ai75-w07",
       "name": "Financing and verified credits",
       "activityIds": [
-        "ai75-v3-s12"
+        "ai75-v3-s12",
+        "ai75-v3-ds-team"
       ],
       "projectDays": [
         43,
@@ -1357,15 +1372,46 @@
       ]
     }
   ],
+  "separateBuilds": [
+    {
+      "id": "ai75-ds-team",
+      "day": 49,
+      "date": "2027-02-13",
+      "week": 7,
+      "project": "NCAA Tournament",
+      "type": "build",
+      "title": "Data Science Team Skill • reproduce a tournament pick",
+      "lessons": [],
+      "quizzes": [],
+      "practice": "",
+      "work": "Open the existing women's run and men's run. Record the command, feature list, cutoff, version and score for one known matchup each. Give the principal the question “Does offensive rebounding change this pick after controlling for strength?” Assign three isolated tests and two independent sign-offs as in TOURNAMENT.md.",
+      "doneWhen": "Two reproducible picks or explicit missing-file blockers. A dummy model cannot be called the incumbent.",
+      "minutes": {
+        "lessons": 0,
+        "practiceOrReview": 0,
+        "study": 0,
+        "project": 120,
+        "optional": 0,
+        "planned": 120,
+        "maximum": 120
+      },
+      "projectDay": 1,
+      "guide": "TOURNAMENT.md",
+      "lessonFocus": "",
+      "checklistKeys": [],
+      "activityId": "ai75-v3-ds-team",
+      "progressId": "ai75-d01"
+    }
+  ],
   "days": [
     {
       "id": "ai75-d01",
       "day": 1,
       "date": "2026-12-27",
       "week": 1,
-      "project": "NCAA Tournament",
-      "type": "build",
-      "title": "Data Science Team Skill • reproduce a tournament pick",
+      "project": null,
+      "type": "study-only",
+      "title": "LLM internals and practice",
       "lessons": [
         {
           "lesson": 1,
@@ -1386,26 +1432,24 @@
       ],
       "quizzes": [],
       "practice": "Explain the difference between a stored prediction and text generated about it.",
-      "work": "Open the existing women's run and men's run. Record the command, feature list, cutoff, version and score for one known matchup each. Give the principal the question “Does offensive rebounding change this pick after controlling for strength?” Assign three isolated tests and two independent sign-offs as in TOURNAMENT.md.",
-      "doneWhen": "Two reproducible picks or explicit missing-file blockers. A dummy model cannot be called the incumbent.",
+      "work": null,
+      "doneWhen": "Explain the difference between a stored prediction and text generated about it.",
       "minutes": {
         "lessons": 100,
         "practiceOrReview": 15,
         "study": 115,
-        "project": 120,
+        "project": 0,
         "optional": 0,
-        "planned": 235,
-        "maximum": 235
+        "planned": 115,
+        "maximum": 115
       },
-      "projectDay": 1,
-      "guide": "TOURNAMENT.md",
+      "projectDay": null,
       "lessonFocus": "LLM internals and practice",
       "checklistKeys": [
         "lesson-1-part-1",
         "lesson-143-part-1",
         "practice-1-v3"
-      ],
-      "activityId": "ai75-v3-s01"
+      ]
     },
     {
       "id": "ai75-d02",
@@ -5326,5 +5370,5 @@
     "Compare next-day residual outflows against trailing 60-day q90 with 24/6/6 months. Log loss, coverage and worst shortfall separately from the five-day cash schedule.",
     "For generated fund answers require 6/6 exact cited cases and 2/2 refusals with no role leakage. Show simulated economics and the limits of any proposed real-world pilot."
   ],
-  "studyOnlyMinutes": 490
+  "studyOnlyMinutes": 605
 }

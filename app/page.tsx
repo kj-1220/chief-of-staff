@@ -1,5 +1,5 @@
 'use client';
-import {plan, labs, labName, dayById, dayByDate, barById, planDays, calendarDays, roadmapBars, retainedSchedule, replaced, keysFor, finished, type Lab, type PlanDay} from './ai75';
+import {plan, labs, labName, dayById, dayByDate, barById, planDays, calendarDays, roadmapBars, retainedSchedule, replaced, keysFor, dayKeys, finished, type Lab, type PlanDay} from './ai75';
 import links from './study-links.module.css';
 import {useAi75} from './use-ai75';
 import {DayDetail, DayList, PlanCourse, LabWorkspace, PlanDialog, PlanHistory} from './ai75-workspace';
@@ -138,7 +138,7 @@ function Planner(){
   try {plannerStorage().setItem(completionFilterKey(page),String(checked))}
   catch {setError('The filter applies for this visit. Your preference could not be saved.')}
  }
- const retained=retainedSchedule(activities).map(a=>a.checklist&&dayByDate.has(a.start)?{...a,completed:isComplete(a,a.checklist,true)&&finished(dayByDate.get(a.start)!,tracking.progress)}:a);
+ const retained=retainedSchedule(activities).map(a=>a.checklist&&dayByDate.has(a.start)?{...a,completed:isComplete(a,a.checklist,true)&&dayKeys(dayByDate.get(a.start)!).every(key=>tracking.progress[key]===true)}:a);
  const bars=roadmapBars(tracking.progress);
  const schedule=page==='Calendar'?[...retained,...calendarDays(tracking.progress)]:[...retained,...bars];
  const visible=schedule.filter(a=>(page!=='Calendar'||a.onCalendar!==false)&&(filter==='All'||a.category===filter||a.project===filter)&&(!hideFinished||!a.completed));
@@ -172,7 +172,7 @@ function Planner(){
   const d=dayById.get(id);
   if(d){const done=!finished(d,tracking.progress);tracking.change(Object.fromEntries(keysFor(d).map(k=>[k,done])));return}
   const host=retained.find(a=>a.id===id&&a.checklist), agenda=host&&dayByDate.get(host.start);
-  if(host&&agenda) tracking.change(Object.fromEntries(keysFor(agenda).map(k=>[k,!host.completed])));
+  if(host&&agenda) tracking.change(Object.fromEntries(dayKeys(agenda).map(k=>[k,!host.completed])));
   if(id.startsWith(bassKey)){const d=id.slice(bassKey.length);setBassProgress(p=>setSessionCompletion(p,d,p.sessions[d]?.status!=='completed'));return}setActivities(old=>old.map(a=>a.id!==id?a:a.checklist?toggleDay({...a,completed:host?.completed ?? a.completed},dayByDate.has(a.start)):{...a,completed:!a.completed}))}
  const monthFirst=anchor.slice(0,7)+'-01';const first=weekStart(monthFirst);const nextMonth=date(monthFirst);nextMonth.setUTCMonth(nextMonth.getUTCMonth()+1);const last=add(iso(nextMonth),-1);const weekCount=Math.ceil((days(first,last)+1)/7);
  function weekRow(start:string){const end=add(start,6);const events=visible.filter(a=>overlaps(a,start,end)).sort((a,b)=>a.start.localeCompare(b.start)||a.title.localeCompare(b.title));return <div className="calendar-week" key={start}><div className="day-grid">{Array.from({length:7},(_,i)=>{const d=add(start,i);return <button key={d} className={'day-cell '+(view==='Month'&&d.slice(0,7)!==anchor.slice(0,7)?'muted ':'')+(d===anchor?'selected':'')} onClick={()=>setAnchor(d)} aria-label={fmt(d,{dateStyle:'full'})}>{date(d).getUTCDate()}</button>})}</div><div className="event-grid">{events.map(a=><button key={a.id} className={'event '+(a.completed?'done':'')} style={{...tint(a.category),gridColumn:`${Math.max(0,days(start,a.start))+1} / ${Math.min(6,days(start,a.end))+2}`}} onClick={()=>openActivity(a)} title={a.title}>{a.title}</button>)}</div></div>}
@@ -199,7 +199,7 @@ function Planner(){
  </main>{planSelection==='history'?<PlanDialog title="75-day plan and earlier entries" close={()=>setPlanSelection('')}><PlanHistory activities={activities}/></PlanDialog>
  :planDay?<PlanDialog title={planDay.title} close={()=>setPlanSelection('')}><DayDetail key={planDay.id} day={planDay} {...tracking} openLab={lab=>{setPlanSelection('');navigate(lab)}}/></PlanDialog>
  :planBar?<PlanDialog title={planBar.title} close={()=>setPlanSelection('')}><p>{planBar.notes}</p><DayList days={planDays(planBar)} progress={tracking.progress} open={openDay}/></PlanDialog>
- :checklistItem?<FullChecklistDialog activity={checklistItem} agenda={dayByDate.has(checklistItem.start)?{day:dayByDate.get(checklistItem.start)!,...tracking,open:()=>openDay(dayByDate.get(checklistItem.start)!)}:undefined} onClose={()=>setEditing(null)}
+ :checklistItem?<FullChecklistDialog activity={checklistItem} agenda={dayByDate.has(checklistItem.start)?{day:dayByDate.get(checklistItem.start)!,...tracking,open:openDay}:undefined} onClose={()=>setEditing(null)}
    onCheck={(name,done)=>setActivities(old=>old.map(a=>a.id===checklistItem.id?setRowDone(a,name,done,dayByDate.has(a.start)):a))}/>:practiceItem?<div className="overlay" onClick={()=>setEditing(null)}>
   <section className="dialog" role="dialog" aria-modal="true" aria-label={practiceItem.title} onClick={e=>e.stopPropagation()}>
    <div className="toolbar"><h2>{practiceItem.title}</h2><button type="button" className="secondary" onClick={()=>setEditing(null)}>Close</button></div>

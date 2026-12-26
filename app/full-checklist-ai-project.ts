@@ -1,5 +1,4 @@
 export const aiProjectTasks: Partial<Record<string, string>> = {
-  '2026-12-27': 'Design Data Science Team Skill',
   '2026-12-28': 'Dataverse Data Exploration',
   '2026-12-29': "Dataverse Women's Data",
   '2026-12-30': "Women's Tournament Model: First Round",
@@ -36,4 +35,5 @@ export const aiProjectTasks: Partial<Record<string, string>> = {
   '2027-01-30': 'RAG update',
   '2027-01-31': 'App Review',
   '2027-02-01': 'App Launch Day',
+  '2027-02-13': 'Design Data Science Team Skill',
 };

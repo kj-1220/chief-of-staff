@@ -60,8 +60,8 @@ test('AI Project progress follows the revised tasks on a version 2 planner', () 
   assert.equal(row('2027-02-01')['AI Project'].task, '2027-01-09');
   assert.equal(row('2027-03-11')['AI Project'].task, '2027-02-25');
   assert.deepEqual(loadFullChecklists(updated), updated);
-  assert.deepEqual(Object.keys(aiProjectTasks), Array.from({length: 37}, (_, i) => add('2026-12-27', i)));
-  assert.deepEqual(Object.values(aiProjectTasks).slice(-3), ['RAG update', 'App Review', 'App Launch Day']);
+  assert.deepEqual(Object.keys(aiProjectTasks), [...Array.from({length: 36}, (_, i) => add('2026-12-28', i)), '2027-02-13']);
+  assert.deepEqual(Object.values(aiProjectTasks).slice(-4,-1), ['RAG update', 'App Review', 'App Launch Day']);
 });
 
 test('revised fitness phases use the A rotation, Florida titles and one workout per date', () => {
