@@ -1,0 +1,1584 @@
+[
+  {
+    "date": "2026-12-26",
+    "title": "Intercorporate investments",
+    "minutes": 180,
+    "goal": "Start cold with the question. Then draw a decision tree linking influence, control and financial asset classification to the accounting treatment.",
+    "resources": [
+      [
+        "Classification, Measurement, and Disclosure under International Financial Reporting Standards (IFRS) for Intercorporate Investments",
+        "https://analystprep.com/study-notes/cfa-level-2/classification-measurement-and-disclosure-under-international-financial-reporting-standards-ifrs-for-intercorporate-investments/"
+      ]
+    ],
+    "cards": [
+      [
+        "Significant influence",
+        "Look for participation in policy decisions. A 20% holding is a presumption that other evidence can overturn."
+      ]
+    ],
+    "sets": [
+      {
+        "name": "Tarnbrook Group",
+        "url": "https://analystdojo.com/level-2/financial-statement-analysis/intercorporate-investments/investment-categories-and-influence#l2-fsa-01-cat-case-h",
+        "key": "ABBABC"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-27",
+    "title": "Equity method vs. consolidation",
+    "minutes": 180,
+    "goal": "Use the worked examples. Build the same investment under both methods and reconcile revenue, net income and equity. Rework the numbers without notes.",
+    "resources": [
+      [
+        "Effect of Different Accounting Methods for Intercorporate Investments on the Financial Statements",
+        "https://analystprep.com/study-notes/cfa-level-2/effect-of-different-accounting-methods-for-intercorporate-investments-on-the-financial-statements/"
+      ]
+    ],
+    "cards": [
+      [
+        "Equity method roll-forward",
+        "Opening carrying value + share of adjusted earnings + share of OCI − dividends received − impairments. Dividends reduce the investment balance."
+      ]
+    ],
+    "sets": [
+      {
+        "name": "Ravenglass Ports",
+        "url": "https://analystdojo.com/level-2/financial-statement-analysis/intercorporate-investments/equity-method#l2-fsa-01-em-case-h",
+        "key": "BCBACA"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-28",
+    "title": "Employee compensation",
+    "minutes": 120,
+    "goal": "Separate salary, pension and equity awards. Trace an award from grant through vesting. Explain which date sets the expense.",
+    "resources": [
+      [
+        "Types of Employee Compensation",
+        "https://analystprep.com/study-notes/cfa-level-2/los-14a-types-of-post-employment-benefit-plans-and-implications-for-financial-reports/"
+      ],
+      [
+        "Accounting for Share-Based Compensation",
+        "https://analystprep.com/study-notes/cfa-level-2/financial-reporting-and-analysis-fra/accounting-for-share-based-compensation/"
+      ]
+    ],
+    "cards": [
+      [
+        "Compensation timing",
+        "Recognize compensation as employees earn it. Payment, vesting and service dates can fall in different periods."
+      ]
+    ],
+    "sets": [
+      {
+        "name": "Carnforth Home Systems",
+        "url": "https://analystdojo.com/level-2/financial-statement-analysis/employee-compensation/types-of-employee-compensation#l2-fsa-02-toec-case-h",
+        "key": "ACBBAC"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-29",
+    "title": "Pensions",
+    "minutes": 120,
+    "goal": "Build a funded-status bridge. Separate service cost, interest and remeasurement. Redo yesterday’s compensation check from memory.",
+    "resources": [
+      [
+        "Effects of Post-Employment Benefits on Financial Statements",
+        "https://analystprep.com/study-notes/cfa-level-2/financial-reporting-and-analysis-fra/effects-of-post-employment-benefits-on-financial-statements/"
+      ],
+      [
+        "Types of Employee Compensation",
+        "https://analystprep.com/study-notes/cfa-level-2/los-14a-types-of-post-employment-benefit-plans-and-implications-for-financial-reports/"
+      ]
+    ],
+    "cards": [
+      [
+        "Funded status",
+        "Fair value of plan assets − present value of the defined benefit obligation. A negative result indicates a deficit."
+      ]
+    ],
+    "sets": [
+      {
+        "name": "Lindale Ceramics",
+        "url": "https://analystdojo.com/level-2/financial-statement-analysis/employee-compensation/defined-benefit-plans-on-the-statements#l2-fsa-02-dbps-case-h",
+        "key": "CABBAC"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-30",
+    "title": "Compensation in valuation",
+    "minutes": 120,
+    "goal": "Reconcile diluted shares and the expense in a forecast. Explain where a model could count the cost twice.",
+    "resources": [
+      [
+        "Share-Based Compensation in Financial Statement Modeling and Valuation",
+        "https://analystprep.com/study-notes/cfa-level-2/financial-reporting-and-analysis-fra/share-based-compensation-in-financial-statement-modeling-and-valuation/"
+      ],
+      [
+        "Accounting for Share-Based Compensation",
+        "https://analystprep.com/study-notes/cfa-level-2/financial-reporting-and-analysis-fra/accounting-for-share-based-compensation/"
+      ]
+    ],
+    "cards": [
+      [
+        "Stock compensation in a forecast",
+        "Reconcile the expense, any noncash add-back and dilution. Treating awards as costless overstates value."
+      ]
+    ],
+    "sets": [
+      {
+        "name": "Bramshott Cloud",
+        "url": "https://analystdojo.com/level-2/financial-statement-analysis/employee-compensation/modeling-share-based-compensation#l2-fsa-02-msbc-case-h",
+        "key": "ABBACC"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-31",
+    "title": "Accounting comparisons",
+    "minutes": 120,
+    "goal": "Rebuild one acquisition and one pension example with the solutions hidden. Show what changes in operating margin and leverage.",
+    "resources": [
+      [
+        "Effect of Different Accounting Methods for Intercorporate Investments on the Financial Statements",
+        "https://analystprep.com/study-notes/cfa-level-2/effect-of-different-accounting-methods-for-intercorporate-investments-on-the-financial-statements/"
+      ],
+      [
+        "Effects of Post-Employment Benefits on Financial Statements",
+        "https://analystprep.com/study-notes/cfa-level-2/financial-reporting-and-analysis-fra/effects-of-post-employment-benefits-on-financial-statements/"
+      ]
+    ],
+    "cards": [
+      [
+        "Consolidation",
+        "Include 100% of a controlled subsidiary’s assets and liabilities. Show the other owners’ claim as noncontrolling interest."
+      ]
+    ],
+    "sets": [
+      {
+        "name": "Holmgarth Tools",
+        "url": "https://analystdojo.com/level-2/financial-statement-analysis/intercorporate-investments/acquisition-method-and-consolidation#l2-fsa-01-acq-case-h",
+        "key": "ACBACB"
+      }
+    ]
+  },
+  {
+    "date": "2027-01-01",
+    "title": "First weekly check",
+    "minutes": 120,
+    "goal": "Give yourself 18 minutes for six retries. Explain each rejected choice. Spend the remaining time rebuilding the two weakest calculations.",
+    "resources": [
+      [
+        "Classification, Measurement, and Disclosure under International Financial Reporting Standards (IFRS) for Intercorporate Investments",
+        "https://analystprep.com/study-notes/cfa-level-2/classification-measurement-and-disclosure-under-international-financial-reporting-standards-ifrs-for-intercorporate-investments/"
+      ],
+      [
+        "Effect of Different Accounting Methods for Intercorporate Investments on the Financial Statements",
+        "https://analystprep.com/study-notes/cfa-level-2/effect-of-different-accounting-methods-for-intercorporate-investments-on-the-financial-statements/"
+      ],
+      [
+        "Types of Employee Compensation",
+        "https://analystprep.com/study-notes/cfa-level-2/los-14a-types-of-post-employment-benefit-plans-and-implications-for-financial-reports/"
+      ],
+      [
+        "Accounting for Share-Based Compensation",
+        "https://analystprep.com/study-notes/cfa-level-2/financial-reporting-and-analysis-fra/accounting-for-share-based-compensation/"
+      ],
+      [
+        "Share-Based Compensation in Financial Statement Modeling and Valuation",
+        "https://analystprep.com/study-notes/cfa-level-2/financial-reporting-and-analysis-fra/share-based-compensation-in-financial-statement-modeling-and-valuation/"
+      ],
+      [
+        "Effects of Post-Employment Benefits on Financial Statements",
+        "https://analystprep.com/study-notes/cfa-level-2/financial-reporting-and-analysis-fra/effects-of-post-employment-benefits-on-financial-statements/"
+      ]
+    ],
+    "cards": [
+      [
+        "Comparing methods",
+        "Consolidation can raise reported sales while leaving income attributable to the parent unchanged. Recompute both sides of each ratio."
+      ]
+    ],
+    "sets": [
+      {
+        "name": "Brindlecote Media",
+        "url": "https://analystdojo.com/level-2/financial-statement-analysis/intercorporate-investments/effects-of-method-on-ratios#l2-fsa-01-ratio-case-h",
+        "key": "ACABCA"
+      }
+    ]
+  },
+  {
+    "date": "2027-01-02",
+    "title": "Foreign currency basics",
+    "minutes": 180,
+    "goal": "Map local, functional and reporting currencies. Construct a rate table for assets, liabilities, revenue and inventory.",
+    "resources": [
+      [
+        "Presentation Currency, Functional Currency, and Local Currency",
+        "https://analystprep.com/study-notes/cfa-level-2/presentation-currency-functional-currency-local-currency/"
+      ],
+      [
+        "Current Rate Method and Temporal Method of Translation",
+        "https://analystprep.com/study-notes/cfa-level-2/current-rate-temporal-methods-translation-applicable-scenarios-effect-parent-companys-balance-sheet-income-statement/"
+      ]
+    ],
+    "cards": [
+      [
+        "Functional currency",
+        "Start with the currency of the primary economic environment. The group can present its accounts in a different currency."
+      ]
+    ],
+    "sets": [
+      {
+        "name": "Drayford Instruments",
+        "url": "https://analystdojo.com/level-2/financial-statement-analysis/multinational-operations/local-functional-and-presentation-currency#l2-fsa-03-lfp-case-h",
+        "key": "BCABCA"
+      }
+    ]
+  },
+  {
+    "date": "2027-01-03",
+    "title": "Translation mechanics",
+    "minutes": 180,
+    "goal": "Translate the worked balance sheet by hand. Explain the treatment of highly inflationary operations and where gains and losses go.",
+    "resources": [
+      [
+        "Translation Effects of a Subsidiary’s Balance Sheet and Income Statement",
+        "https://analystprep.com/study-notes/cfa-level-2/calculation-translation-effects-evaluation-translation-subsidiarys-balance-sheet-income-statement-parent-companys-presentation-currency/"
+      ],
+      [
+        "Subsidiaries Operating in Hyperinflationary Economies",
+        "https://analystprep.com/study-notes/cfa-level-2/effects-alternative-translation-methods-financial-statements-subsidiaries-operating-hyperinflationary-economies/"
+      ]
+    ],
+    "cards": [
+      [
+        "Current-rate method",
+        "Assets and liabilities use the closing rate. Income uses transaction-date rates or a representative average. Translation differences generally enter OCI."
+      ]
+    ],
+    "sets": [
+      {
+        "name": "Fairlight Dairy",
+        "url": "https://analystdojo.com/level-2/financial-statement-analysis/multinational-operations/current-rate-method#l2-fsa-03-crm-case-h",
+        "key": "BBABCC"
+      }
+    ]
+  },
+  {
+    "date": "2027-01-04",
+    "title": "Tax rates and revenue",
+    "minutes": 120,
+    "goal": "Reconcile sales growth to volume, price and currency. Show how the geographic mix changes the effective tax rate.",
+    "resources": [
+      [
+        "Impact of Multinational Operations on a Company’s Effective Tax Rate",
+        "https://analystprep.com/study-notes/cfa-level-2/impact-multinational-operations-companys-effective-tax-rate/"
+      ],
+      [
+        "Impact of Changes in the Components of Sales on Sales Growth Sustainability",
+        "https://analystprep.com/study-notes/cfa-level-2/impact-changes-components-sales-sales-growth-sustainability/"
+      ]
+    ],
+    "cards": [
+      [
+        "Organic growth",
+        "Isolate price and volume from currency and changes in the companies consolidated. Check whether the exhibit uses additive or compounded effects."
+      ]
+    ],
+    "sets": [
+      {
+        "name": "Noverra Therapeutics",
+        "url": "https://analystdojo.com/level-2/financial-statement-analysis/multinational-operations/multinational-taxes-and-organic-growth#l2-fsa-03-tax-case-h",
+        "key": "BABAAC"
+      }
+    ]
+  },
+  {
+    "date": "2027-01-05",
+    "title": "Banks and regulation",
+    "minutes": 120,
+    "goal": "Explain why ordinary industrial ratios can mislead for a bank. Distinguish regulatory capital, liquidity and asset quality.",
+    "resources": [
+      [
+        "How Financial Institutions Differ from Other Companies",
+        "https://analystprep.com/study-notes/cfa-level-2/how-financial-institutions-differ-from-other-companies/"
+      ],
+      [
+        "Financial Regulations of Financial Institutions",
+        "https://analystprep.com/study-notes/cfa-level-2/key-aspects-of-financial-regulations-of-financial-institutions/"
+      ]
+    ],
+    "cards": [
+      [
+        "Bank funding",
+        "Deposits are liabilities and loans are assets. Funding spreads and credit losses are central to bank earnings."
+      ]
+    ],
+    "sets": [
+      {
+        "name": "Cawdrey Bank and Thistlewick Tools",
+        "url": "https://analystdojo.com/level-2/financial-statement-analysis/analysis-of-financial-institutions/why-banks-and-insurers-are-different#l2-fsa-04-bank-case-h",
+        "key": "BACCAB"
+      }
+    ]
+  },
+  {
+    "date": "2027-01-06",
+    "title": "CAMELS analysis",
+    "minutes": 120,
+    "goal": "Make a six-row CAMELS table with one indicator and one warning sign per row. Revisit the bank comparison.",
+    "resources": [
+      [
+        "The CAMELS Approach",
+        "https://analystprep.com/study-notes/cfa-level-2/the-camels-approach/"
+      ],
+      [
+        "How Financial Institutions Differ from Other Companies",
+        "https://analystprep.com/study-notes/cfa-level-2/how-financial-institutions-differ-from-other-companies/"
+      ]
+    ],
+    "cards": [
+      [
+        "Capital adequacy",
+        "CET1 ratio = common equity Tier 1 capital ÷ risk-weighted assets. Check changes in both the capital base and the risk weights."
+      ]
+    ],
+    "sets": [
+      {
+        "name": "Marrowgate Bank",
+        "url": "https://analystdojo.com/level-2/financial-statement-analysis/analysis-of-financial-institutions/camels-capital-and-asset-quality#l2-fsa-04-capq-case-h",
+        "key": "CBBBAC"
+      }
+    ]
+  },
+  {
+    "date": "2027-01-07",
+    "title": "Insurance companies",
+    "minutes": 120,
+    "goal": "Contrast life and property insurers. Work through underwriting, combined ratios and investment returns.",
+    "resources": [
+      [
+        "Analyzing Insurance Companies",
+        "https://analystprep.com/study-notes/cfa-level-2/analyzing-insurance-companies/"
+      ],
+      [
+        "Financial Regulations of Financial Institutions",
+        "https://analystprep.com/study-notes/cfa-level-2/key-aspects-of-financial-regulations-of-financial-institutions/"
+      ]
+    ],
+    "cards": [
+      [
+        "Insurer underwriting",
+        "Combined ratio = loss ratio + expense ratio. Below 100% indicates underwriting profit before investment income."
+      ]
+    ],
+    "sets": [
+      {
+        "name": "Garrick Shoals Insurance",
+        "url": "https://analystdojo.com/level-2/financial-statement-analysis/analysis-of-financial-institutions/analyzing-insurance-companies#l2-fsa-04-ins-case-h",
+        "key": "CABACB"
+      }
+    ]
+  },
+  {
+    "date": "2027-01-08",
+    "title": "Second weekly check",
+    "minutes": 120,
+    "goal": "Time six retries in 18 minutes. Rebuild the translation table and explain the bank and insurance ratios you missed.",
+    "resources": [
+      [
+        "Presentation Currency, Functional Currency, and Local Currency",
+        "https://analystprep.com/study-notes/cfa-level-2/presentation-currency-functional-currency-local-currency/"
+      ],
+      [
+        "Current Rate Method and Temporal Method of Translation",
+        "https://analystprep.com/study-notes/cfa-level-2/current-rate-temporal-methods-translation-applicable-scenarios-effect-parent-companys-balance-sheet-income-statement/"
+      ],
+      [
+        "Translation Effects of a Subsidiary’s Balance Sheet and Income Statement",
+        "https://analystprep.com/study-notes/cfa-level-2/calculation-translation-effects-evaluation-translation-subsidiarys-balance-sheet-income-statement-parent-companys-presentation-currency/"
+      ],
+      [
+        "Impact of Multinational Operations on a Company’s Effective Tax Rate",
+        "https://analystprep.com/study-notes/cfa-level-2/impact-multinational-operations-companys-effective-tax-rate/"
+      ],
+      [
+        "The CAMELS Approach",
+        "https://analystprep.com/study-notes/cfa-level-2/the-camels-approach/"
+      ],
+      [
+        "Analyzing Insurance Companies",
+        "https://analystprep.com/study-notes/cfa-level-2/analyzing-insurance-companies/"
+      ]
+    ],
+    "cards": [
+      [
+        "Liquidity coverage",
+        "Liquidity coverage ratio = high-quality liquid assets ÷ projected 30-day net cash outflows under stress."
+      ]
+    ],
+    "sets": [
+      {
+        "name": "Fernhurst Bank",
+        "url": "https://analystdojo.com/level-2/financial-statement-analysis/analysis-of-financial-institutions/camels-liquidity-and-sensitivity#l2-fsa-04-liq-case-h",
+        "key": "BABBBC"
+      }
+    ]
+  },
+  {
+    "date": "2027-01-09",
+    "title": "Reporting quality",
+    "minutes": 180,
+    "goal": "Distinguish reporting quality from economic performance. Trace one aggressive revenue decision through all three statements.",
+    "resources": [
+      [
+        "Conceptual Framework for Assessing the Financial Reporting Quality",
+        "https://analystprep.com/study-notes/cfa-level-2/conceptual-framework-assessing-financial-reporting-quality/"
+      ],
+      [
+        "Potential Problems Affecting the Quality of Financial Reports",
+        "https://analystprep.com/study-notes/cfa-level-2/potential-problems-affecting-quality-financial-reports/"
+      ]
+    ],
+    "cards": [
+      [
+        "Reporting quality",
+        "Separate the reliability of reported numbers from the sustainability of the underlying business results."
+      ]
+    ],
+    "sets": [
+      {
+        "name": "Choosing among three home-goods makers",
+        "url": "https://analystdojo.com/level-2/financial-statement-analysis/financial-report-quality/quality-spectrum-and-warning-signs#l2-fsa-05-qsw-case-h",
+        "key": "BCCABA"
+      }
+    ]
+  },
+  {
+    "date": "2027-01-10",
+    "title": "Recurring earnings",
+    "minutes": 180,
+    "goal": "Strip out nonrecurring gains and estimate sustainable earnings. Explain what should revert toward the mean.",
+    "resources": [
+      [
+        "Sustainable (Persistent) Earnings",
+        "https://analystprep.com/study-notes/cfa-level-2/sustainable-persistent-earnings/"
+      ],
+      [
+        "Mean Reversion in Earnings",
+        "https://analystprep.com/study-notes/cfa-level-2/mean-reversion-earnings/"
+      ]
+    ],
+    "cards": [
+      [
+        "Accruals",
+        "Compare earnings with cash flow over several periods. Growth in accruals calls for an explanation of reversals and working capital."
+      ]
+    ],
+    "sets": [
+      {
+        "name": "Haldor Outdoor and Pennick Paint",
+        "url": "https://analystdojo.com/level-2/financial-statement-analysis/financial-report-quality/accruals-and-earnings-persistence#l2-fsa-05-accr-case-h",
+        "key": "ACBBCA"
+      }
+    ]
+  },
+  {
+    "date": "2027-01-11",
+    "title": "Cash flow quality",
+    "minutes": 120,
+    "goal": "Reconcile earnings to operating cash flow. Test whether a receivables change explains the gap.",
+    "resources": [
+      [
+        "Indicators of Cash Flow Quality",
+        "https://analystprep.com/study-notes/cfa-level-2/indicators-cash-flow-quality/"
+      ],
+      [
+        "Sustainable (Persistent) Earnings",
+        "https://analystprep.com/study-notes/cfa-level-2/sustainable-persistent-earnings/"
+      ]
+    ],
+    "cards": [
+      [
+        "Receivables and cash",
+        "An increase in operating receivables generally reduces operating cash flow relative to earnings. Compare collection days with sales growth."
+      ]
+    ],
+    "sets": [
+      {
+        "name": "Berrow Cycles",
+        "url": "https://analystdojo.com/level-2/financial-statement-analysis/financial-report-quality/cash-flow-quality#l2-fsa-05-cash-case-h",
+        "key": "CAABBC"
+      }
+    ]
+  },
+  {
+    "date": "2027-01-12",
+    "title": "Balance sheet quality",
+    "minutes": 120,
+    "goal": "Identify one overstated asset, one understated obligation and one risk disclosure. Trace the impact on leverage.",
+    "resources": [
+      [
+        "Indicators of Balance Sheet Quality",
+        "https://analystprep.com/study-notes/cfa-level-2/indicators-balance-sheet-quality/"
+      ],
+      [
+        "Sources of Information about Risk",
+        "https://analystprep.com/study-notes/cfa-level-2/sources-information-risk/"
+      ]
+    ],
+    "cards": [
+      [
+        "Balance sheet risk",
+        "Check commitments, guarantees and estimates in the notes. Recalculate leverage after any defensible adjustment."
+      ]
+    ],
+    "sets": [
+      {
+        "name": "Hexton Chemicals",
+        "url": "https://analystdojo.com/level-2/financial-statement-analysis/financial-report-quality/balance-sheet-quality-and-risk-disclosures#l2-fsa-05-bs-case-h",
+        "key": "CABABC"
+      }
+    ]
+  },
+  {
+    "date": "2027-01-13",
+    "title": "Integrated analysis",
+    "minutes": 120,
+    "goal": "Use a financial statement framework to normalize earnings and adjust the balance sheet. Record assumptions before doing arithmetic.",
+    "resources": [
+      [
+        "Use of a Framework to Analyze a Firm’s Financial Statements",
+        "https://analystprep.com/study-notes/cfa-level-2/use-of-a-framework-to-analyze-a-firms-financial-statements/"
+      ],
+      [
+        "Issues Related to Balance Sheet Modifications, Earnings Normalization, and Cash Flow Statement Related Modifications on a Company’s Financial Condition",
+        "https://analystprep.com/study-notes/cfa-level-2/issues-related-balance-sheet-modifications-earnings-normalization-cash-flow-statement-related-modifications-companys-financial-condition/"
+      ]
+    ],
+    "cards": [
+      [
+        "Normalization",
+        "Start with reported figures, identify a specific nonrecurring or noncomparable item, then adjust taxes and all affected ratios consistently."
+      ]
+    ],
+    "sets": [
+      {
+        "name": "Dallowgill Ceramics",
+        "url": "https://analystdojo.com/level-2/financial-statement-analysis/integrated-statement-analysis/analysis-framework#l2-fsa-06-af-case-h",
+        "key": "BBACAC"
+      }
+    ]
+  },
+  {
+    "date": "2027-01-14",
+    "title": "Cross-topic repair",
+    "minutes": 120,
+    "goal": "Redo four items in 12 minutes. Use remaining time to explain each answer and reproduce one translation and one cash flow example.",
+    "resources": [
+      [
+        "Translation Effects of a Subsidiary’s Balance Sheet and Income Statement",
+        "https://analystprep.com/study-notes/cfa-level-2/calculation-translation-effects-evaluation-translation-subsidiarys-balance-sheet-income-statement-parent-companys-presentation-currency/"
+      ],
+      [
+        "Analyzing Insurance Companies",
+        "https://analystprep.com/study-notes/cfa-level-2/analyzing-insurance-companies/"
+      ],
+      [
+        "Potential Problems Affecting the Quality of Financial Reports",
+        "https://analystprep.com/study-notes/cfa-level-2/potential-problems-affecting-quality-financial-reports/"
+      ],
+      [
+        "Indicators of Cash Flow Quality",
+        "https://analystprep.com/study-notes/cfa-level-2/indicators-cash-flow-quality/"
+      ]
+    ],
+    "cards": [
+      [
+        "Testing earnings",
+        "Compare margins and working capital with peers and history. Trace unusual gains or changes in estimates to the relevant notes."
+      ]
+    ],
+    "sets": [
+      {
+        "name": "Straven Elevators",
+        "url": "https://analystdojo.com/level-2/financial-statement-analysis/financial-report-quality/testing-earnings-quality#l2-fsa-05-test-case-h",
+        "key": "ABBBCA"
+      }
+    ]
+  },
+  {
+    "date": "2027-01-15",
+    "title": "Financial statements checkpoint",
+    "minutes": 120,
+    "goal": "Time eight questions in 24 minutes. Revisit every guessed answer and write a one-page reference from memory.",
+    "resources": [
+      [
+        "Effect of Different Accounting Methods for Intercorporate Investments on the Financial Statements",
+        "https://analystprep.com/study-notes/cfa-level-2/effect-of-different-accounting-methods-for-intercorporate-investments-on-the-financial-statements/"
+      ],
+      [
+        "Accounting for Share-Based Compensation",
+        "https://analystprep.com/study-notes/cfa-level-2/financial-reporting-and-analysis-fra/accounting-for-share-based-compensation/"
+      ],
+      [
+        "Effects of Post-Employment Benefits on Financial Statements",
+        "https://analystprep.com/study-notes/cfa-level-2/financial-reporting-and-analysis-fra/effects-of-post-employment-benefits-on-financial-statements/"
+      ],
+      [
+        "Current Rate Method and Temporal Method of Translation",
+        "https://analystprep.com/study-notes/cfa-level-2/current-rate-temporal-methods-translation-applicable-scenarios-effect-parent-companys-balance-sheet-income-statement/"
+      ],
+      [
+        "Impact of Multinational Operations on a Company’s Effective Tax Rate",
+        "https://analystprep.com/study-notes/cfa-level-2/impact-multinational-operations-companys-effective-tax-rate/"
+      ],
+      [
+        "The CAMELS Approach",
+        "https://analystprep.com/study-notes/cfa-level-2/the-camels-approach/"
+      ],
+      [
+        "Sustainable (Persistent) Earnings",
+        "https://analystprep.com/study-notes/cfa-level-2/sustainable-persistent-earnings/"
+      ],
+      [
+        "Indicators of Balance Sheet Quality",
+        "https://analystprep.com/study-notes/cfa-level-2/indicators-balance-sheet-quality/"
+      ]
+    ],
+    "cards": [
+      [
+        "DuPont identity",
+        "ROE = net margin × asset turnover × financial leverage. Use consistent average assets and equity."
+      ]
+    ],
+    "sets": [
+      {
+        "name": "Haddiscoe Dairies",
+        "url": "https://analystdojo.com/level-2/financial-statement-analysis/integrated-statement-analysis/earnings-sources-and-dupont#l2-fsa-06-dupont-case-h",
+        "key": "ACCCAB"
+      }
+    ]
+  },
+  {
+    "date": "2027-01-16",
+    "title": "Equity valuation framework",
+    "minutes": 180,
+    "goal": "Match the purpose of each valuation to the model. Explain when market price and estimated intrinsic value diverge.",
+    "resources": [
+      [
+        "Valuation, Intrinsic Value, and Sources of Perceived Mispricing",
+        "https://analystprep.com/study-notes/cfa-level-2/valuation-intrinsic-value-and-sources-of-perceived-mispricing/"
+      ],
+      [
+        "Going Concern vs. Liquidation Value",
+        "https://analystprep.com/study-notes/cfa-level-2/going-concern-vs-liquidation-value/"
+      ],
+      [
+        "The Valuation Process",
+        "https://analystprep.com/study-notes/cfa-level-2/the-valuation-process/"
+      ],
+      [
+        "Valuation Models",
+        "https://analystprep.com/study-notes/cfa-level-2/valuation-models/"
+      ]
+    ],
+    "cards": [
+      [
+        "Model selection",
+        "Match the claim being valued to its cash flows. Equity cash flows use cost of equity. Firm cash flows use WACC."
+      ]
+    ],
+    "sets": [
+      {
+        "name": "Fennimore Holdings",
+        "url": "https://analystdojo.com/level-2/equity/equity-valuation-applications/choosing-a-valuation-model#l2-ei-01-cvm-case-h",
+        "key": "ACACBB"
+      }
+    ]
+  },
+  {
+    "date": "2027-01-17",
+    "title": "Dividend discount models",
+    "minutes": 180,
+    "goal": "Draw a dividend timeline. Separate the last dividend from the next one. Solve for implied growth using the quoted price.",
+    "resources": [
+      [
+        "Present Value Models",
+        "https://analystprep.com/study-notes/cfa-level-2/present-value-models/"
+      ],
+      [
+        "The Dividend Discount Model",
+        "https://analystprep.com/study-notes/cfa-level-2/the-dividend-discount-model/"
+      ],
+      [
+        "The Gordon Growth Model",
+        "https://analystprep.com/study-notes/cfa-level-2/the-gordon-growth-model/"
+      ],
+      [
+        "The Implied Dividend Growth Rate",
+        "https://analystprep.com/study-notes/cfa-level-2/the-implied-dividend-growth-rate/"
+      ]
+    ],
+    "cards": [
+      [
+        "Gordon growth",
+        "Value today = D₁ ÷ (r − g), with r greater than g. Grow the last dividend once to get D₁."
+      ]
+    ],
+    "sets": [
+      {
+        "name": "Merriden Gas Networks",
+        "url": "https://analystdojo.com/level-2/equity/dividend-discount-valuation/gordon-growth-model#l2-ei-02-ggm-case-h",
+        "key": "BACACB"
+      }
+    ]
+  },
+  {
+    "date": "2027-01-18",
+    "title": "Growth and value",
+    "minutes": 105,
+    "goal": "Connect reinvestment, return on equity, justified P/E and the value of growth opportunities.",
+    "resources": [
+      [
+        "The Present Value of Growth Opportunities (PVGO)",
+        "https://analystprep.com/study-notes/cfa-level-2/the-present-value-of-growth-opportunities/"
+      ],
+      [
+        "Gordon Growth Model and the Price-to-Earnings Ratio",
+        "https://analystprep.com/study-notes/cfa-level-2/gordon-growth-model-and-the-price-to-earnings-ratio/"
+      ],
+      [
+        "Financial Determinants of Growth Rates",
+        "https://analystprep.com/study-notes/cfa-level-2/financial-determinants-of-growth-rates/"
+      ]
+    ],
+    "cards": [
+      [
+        "Growth opportunities",
+        "PVGO = price − E₁ ÷ r. The second term is the value under a no-growth policy that distributes all earnings."
+      ]
+    ],
+    "sets": [
+      {
+        "name": "Astley Robotics and Dunlin Power",
+        "url": "https://analystdojo.com/level-2/equity/dividend-discount-valuation/pvgo-and-justified-pe#l2-ei-02-pvgo-case-h",
+        "key": "ACBCBA"
+      }
+    ]
+  },
+  {
+    "date": "2027-01-19",
+    "title": "Multistage dividends",
+    "minutes": 105,
+    "goal": "Build the high-growth and stable periods. Discount terminal value from the correct date and test sensitivity to growth.",
+    "resources": [
+      [
+        "Stages of a Company’s Growth",
+        "https://analystprep.com/study-notes/cfa-level-2/stages-of-a-companys-growth/"
+      ],
+      [
+        "Multiperiod Models",
+        "https://analystprep.com/study-notes/cfa-level-2/multiperiod-models/"
+      ],
+      [
+        "Terminal Value",
+        "https://analystprep.com/study-notes/cfa-level-2/terminal-value/"
+      ]
+    ],
+    "cards": [
+      [
+        "Terminal date",
+        "At time N the Gordon terminal value uses Dₙ₊₁. Discount that value back N periods and include the explicit dividends once."
+      ]
+    ],
+    "sets": [
+      {
+        "name": "Zephyrine Imaging",
+        "url": "https://analystdojo.com/level-2/equity/dividend-discount-valuation/growth-phases-and-terminal-value#l2-ei-02-phase-case-h",
+        "key": "BCACBA"
+      }
+    ]
+  },
+  {
+    "date": "2027-01-20",
+    "title": "Free cash flow foundations",
+    "minutes": 105,
+    "goal": "Derive FCFF and FCFE from net income and cash flow from operations. Match each cash flow with its discount rate.",
+    "resources": [
+      [
+        "FCFF and FCFE Valuation Approaches",
+        "https://analystprep.com/study-notes/cfa-level-2/fcff-and-fcfe-valuation-approaches/"
+      ],
+      [
+        "Computing FCFF and FCFE",
+        "https://analystprep.com/study-notes/cfa-level-2/computing-fcff-and-fcfe/"
+      ]
+    ],
+    "cards": [
+      [
+        "FCFF from earnings",
+        "FCFF = net income + noncash charges + after-tax interest − fixed investment − working capital investment. Assume no preferred stock."
+      ]
+    ],
+    "sets": [
+      {
+        "name": "Tallis Harbour Services",
+        "url": "https://analystdojo.com/level-2/equity/free-cash-flow-valuation/fcff-from-net-income-ebit-ebitda-and-cfo#l2-ei-03-fcff-case-h",
+        "key": "ABABCA"
+      }
+    ]
+  },
+  {
+    "date": "2027-01-21",
+    "title": "Light Thursday • Quant Finance begins",
+    "minutes": 60,
+    "goal": "Use one worked example to bridge FCFF to FCFE. Check the sign of net borrowing. Keep the evening free for class.",
+    "resources": [
+      [
+        "Calculating FCFF and FCFE",
+        "https://analystprep.com/study-notes/cfa-level-2/calculating-fcff-and-fcfe/"
+      ],
+      [
+        "Computing FCFF and FCFE",
+        "https://analystprep.com/study-notes/cfa-level-2/computing-fcff-and-fcfe/"
+      ]
+    ],
+    "cards": [
+      [
+        "FCFE bridge",
+        "FCFE = FCFF − after-tax interest + net borrowing, assuming no preferred stock. Net debt repayment reduces FCFE."
+      ]
+    ],
+    "sets": [
+      {
+        "name": "Ostrander Rail Leasing",
+        "url": "https://analystdojo.com/level-2/equity/free-cash-flow-valuation/fcfe-and-noncash-charges#l2-ei-03-fcfe-case-h",
+        "key": "ACBBAC"
+      }
+    ]
+  },
+  {
+    "date": "2027-01-22",
+    "title": "Forecasting free cash flow",
+    "minutes": 105,
+    "goal": "Forecast reinvestment and debt. Bridge enterprise value to equity value. Explain how leverage affects each cash flow.",
+    "resources": [
+      [
+        "Forecasting Free Cash Flow to the Firm (FCFF) and Free Cash Flow to Equity (FCFE)",
+        "https://analystprep.com/study-notes/cfa-level-2/forecasting-free-cash-flow/"
+      ],
+      [
+        "Effects of Financing Decisions on Future FCFF and FCFE",
+        "https://analystprep.com/study-notes/cfa-level-2/effects-of-financing-decisions-on-future-fcff-and-fcfe/"
+      ],
+      [
+        "Estimating a Company’s Value using the Free Cash Flow Model",
+        "https://analystprep.com/study-notes/cfa-level-2/estimating-a-companys-value/"
+      ]
+    ],
+    "cards": [
+      [
+        "Growth and reinvestment",
+        "Additional sales may require both working capital and fixed investment. Forecast those needs before discounting the cash flow."
+      ]
+    ],
+    "sets": [
+      {
+        "name": "Marrable Freight",
+        "url": "https://analystdojo.com/level-2/equity/free-cash-flow-valuation/forecasting-free-cash-flow#l2-ei-03-fore-case-h",
+        "key": "ACBBCA"
+      }
+    ]
+  },
+  {
+    "date": "2027-01-23",
+    "title": "Multiples and comparables",
+    "minutes": 180,
+    "goal": "Normalize EPS. Compute justified and observed multiples and explain why trailing and forward P/E differ.",
+    "resources": [
+      [
+        "Price and Enterprise Value Multiples in Valuation",
+        "https://analystprep.com/study-notes/cfa-level-2/price-and-enterprise-value-multiples-in-valuation/"
+      ],
+      [
+        "Calculating a Justified Price Multiple",
+        "https://analystprep.com/study-notes/cfa-level-2/calculating-a-justified-price-multiple/"
+      ],
+      [
+        "Calculating and Interpreting Alternative Price Multiples",
+        "https://analystprep.com/study-notes/cfa-level-2/calculating-and-interpreting-alternative-price-multiples/"
+      ],
+      [
+        "Issues in Calculating EPS",
+        "https://analystprep.com/study-notes/cfa-level-2/issues-in-calculating-eps/"
+      ]
+    ],
+    "cards": [
+      [
+        "Forward versus trailing P/E",
+        "Forward P/E uses next period’s earnings. Trailing P/E uses historical earnings. Use the same convention across peers."
+      ]
+    ],
+    "sets": [
+      {
+        "name": "Ravelston Steel",
+        "url": "https://analystdojo.com/level-2/equity/market-based-valuation/price-to-earnings#l2-ei-04-pe-case-h",
+        "key": "BABCAB"
+      }
+    ]
+  },
+  {
+    "date": "2027-01-24",
+    "title": "Enterprise value",
+    "minutes": 180,
+    "goal": "Match enterprise and equity numerators to consistent denominators. Choose a peer group and test the influence of an outlier.",
+    "resources": [
+      [
+        "Valuation with Comparables",
+        "https://analystprep.com/study-notes/cfa-level-2/valuation-with-comparables/"
+      ],
+      [
+        "EV Multiples",
+        "https://analystprep.com/study-notes/cfa-level-2/ev-multiples/"
+      ],
+      [
+        "Measuring Central Tendency in Multiples",
+        "https://analystprep.com/study-notes/cfa-level-2/measuring-central-tendency-in-multiples/"
+      ]
+    ],
+    "cards": [
+      [
+        "Enterprise value",
+        "Start with market equity, add debt, preferred equity and noncontrolling interests, then subtract excess cash. Match consolidated EBITDA to the same claims."
+      ]
+    ],
+    "sets": [
+      {
+        "name": "Tidewell Telecom",
+        "url": "https://analystdojo.com/level-2/equity/market-based-valuation/enterprise-value-multiples#l2-ei-04-evm-case-h",
+        "key": "ACBBAC"
+      }
+    ]
+  },
+  {
+    "date": "2027-01-25",
+    "title": "Residual income",
+    "minutes": 105,
+    "goal": "Calculate the equity charge and residual income. Reconcile price to book value plus the present value of future residual income.",
+    "resources": [
+      [
+        "Residual Income",
+        "https://analystprep.com/study-notes/cfa-level-2/residual-income/"
+      ],
+      [
+        "Use of Residual Income Models",
+        "https://analystprep.com/study-notes/cfa-level-2/use-of-residual-income-models/"
+      ],
+      [
+        "Residual Income Model",
+        "https://analystprep.com/study-notes/cfa-level-2/residual-income-model/"
+      ]
+    ],
+    "cards": [
+      [
+        "Residual income",
+        "Net income − cost of equity × beginning book equity. Positive accounting earnings alone do not establish value creation."
+      ]
+    ],
+    "sets": [
+      {
+        "name": "Corvane Instruments",
+        "url": "https://analystdojo.com/level-2/equity/residual-income-valuation/residual-income-eva-and-mva#l2-ei-05-eva-case-h",
+        "key": "CBBCAA"
+      }
+    ]
+  },
+  {
+    "date": "2027-01-26",
+    "title": "Residual income assumptions",
+    "minutes": 105,
+    "goal": "Compare residual income with DDM and FCF. Check clean surplus and how accounting adjustments affect the result.",
+    "resources": [
+      [
+        "Single-Stage Residual Income Valuation",
+        "https://analystprep.com/study-notes/cfa-level-2/single-stage-residual-income-valuation/"
+      ],
+      [
+        "Residual Income vs. DDM and FCF Models",
+        "https://analystprep.com/study-notes/cfa-level-2/residual-income-vs-ddm-and-fcf-models/"
+      ],
+      [
+        "Accounting and International Considerations",
+        "https://analystprep.com/study-notes/cfa-level-2/accounting-and-international-considerations/"
+      ]
+    ],
+    "cards": [
+      [
+        "Clean surplus",
+        "Ending book equity = opening equity + net income − dividends when no other equity changes occur. Identify items that bypass earnings."
+      ]
+    ],
+    "sets": [
+      {
+        "name": "Velmont Packaging and Sundry Cloud",
+        "url": "https://analystdojo.com/level-2/equity/residual-income-valuation/choosing-residual-income-and-accounting-issues#l2-ei-05-use-case-h",
+        "key": "ACBCAB"
+      }
+    ]
+  },
+  {
+    "date": "2027-01-27",
+    "title": "Private companies",
+    "minutes": 105,
+    "goal": "Normalize owner compensation. Estimate a discount rate and distinguish control from marketability adjustments.",
+    "resources": [
+      [
+        "The Scope of Private Company Valuation",
+        "https://analystprep.com/study-notes/cfa-level-2/the-scope-of-private-company-valuation/"
+      ],
+      [
+        "Earnings Normalization and Cash Flow Estimation Issues",
+        "https://analystprep.com/study-notes/cfa-level-2/earnings-normalization-and-cash-flow-estimation-issues/"
+      ],
+      [
+        "Discount Rate Estimation Elements",
+        "https://analystprep.com/study-notes/cfa-level-2/discount-rate-estimation-elements/"
+      ],
+      [
+        "Valuation Discounts and Premiums",
+        "https://analystprep.com/study-notes/cfa-level-2/equity-valuation/valuation-discounts-and-premiums/"
+      ]
+    ],
+    "cards": [
+      [
+        "Sequential valuation discounts",
+        "Apply each applicable discount to the remaining value. For two discounts the retained fraction is (1 − d₁)(1 − d₂)."
+      ]
+    ],
+    "sets": [
+      {
+        "name": "Inchmurren Distillery",
+        "url": "https://analystdojo.com/level-2/equity/private-company-valuation/control-and-marketability-discounts#l2-ei-06-disc-case-h",
+        "key": "BAABBC"
+      }
+    ]
+  },
+  {
+    "date": "2027-01-28",
+    "title": "Light Thursday • model selection",
+    "minutes": 60,
+    "goal": "Time four retries. Explain when each model fails. Review your weakest formula before Quant Finance.",
+    "resources": [
+      [
+        "Valuation Models",
+        "https://analystprep.com/study-notes/cfa-level-2/valuation-models/"
+      ],
+      [
+        "The Gordon Growth Model",
+        "https://analystprep.com/study-notes/cfa-level-2/the-gordon-growth-model/"
+      ],
+      [
+        "Computing FCFF and FCFE",
+        "https://analystprep.com/study-notes/cfa-level-2/computing-fcff-and-fcfe/"
+      ],
+      [
+        "EV Multiples",
+        "https://analystprep.com/study-notes/cfa-level-2/ev-multiples/"
+      ]
+    ],
+    "cards": [
+      [
+        "Dividend versus cash flow",
+        "Dividends can differ from the cash available to owners. Check payout policy and control before selecting the model."
+      ]
+    ],
+    "sets": [
+      {
+        "name": "Aldersund Ferry Group",
+        "url": "https://analystdojo.com/level-2/equity/dividend-discount-valuation/choosing-a-cash-flow-measure#l2-ei-02-cfm-case-h",
+        "key": "AABCBC"
+      }
+    ]
+  },
+  {
+    "date": "2027-01-29",
+    "title": "Equity checkpoint",
+    "minutes": 105,
+    "goal": "Time eight retries. Reconcile the value of a business using two methods, then correct timing and discount-rate errors.",
+    "resources": [
+      [
+        "The Dividend Discount Model",
+        "https://analystprep.com/study-notes/cfa-level-2/the-dividend-discount-model/"
+      ],
+      [
+        "The Present Value of Growth Opportunities (PVGO)",
+        "https://analystprep.com/study-notes/cfa-level-2/the-present-value-of-growth-opportunities/"
+      ],
+      [
+        "Multiperiod Models",
+        "https://analystprep.com/study-notes/cfa-level-2/multiperiod-models/"
+      ],
+      [
+        "Forecasting Free Cash Flow to the Firm (FCFF) and Free Cash Flow to Equity (FCFE)",
+        "https://analystprep.com/study-notes/cfa-level-2/forecasting-free-cash-flow/"
+      ],
+      [
+        "Estimating a Company’s Value using the Free Cash Flow Model",
+        "https://analystprep.com/study-notes/cfa-level-2/estimating-a-companys-value/"
+      ],
+      [
+        "Calculating and Interpreting Alternative Price Multiples",
+        "https://analystprep.com/study-notes/cfa-level-2/calculating-and-interpreting-alternative-price-multiples/"
+      ],
+      [
+        "Residual Income",
+        "https://analystprep.com/study-notes/cfa-level-2/residual-income/"
+      ],
+      [
+        "Valuation Discounts and Premiums",
+        "https://analystprep.com/study-notes/cfa-level-2/equity-valuation/valuation-discounts-and-premiums/"
+      ]
+    ],
+    "cards": [
+      [
+        "Comparable valuation",
+        "Match accounting policies, growth, risk and margins. Apply a representative multiple to the corresponding normalized metric."
+      ]
+    ],
+    "sets": [
+      {
+        "name": "Elmsworth Tools",
+        "url": "https://analystdojo.com/level-2/equity/market-based-valuation/valuing-by-comparables#l2-ei-04-vbc-case-h",
+        "key": "ACBCAC"
+      }
+    ]
+  },
+  {
+    "date": "2027-01-30",
+    "title": "Spot, par and forward curves",
+    "minutes": 180,
+    "goal": "Bootstrap a short spot curve, derive implied forwards and explain what each curve theory assumes.",
+    "resources": [
+      [
+        "Spot Rates and Forward Rates",
+        "https://analystprep.com/study-notes/cfa-level-2/describe-relationships-among-spot-rates-forward-rates-yield-to-maturity-expected-and-realized-returns-on-bonds-and-the-shape-of-the-yield-curve/"
+      ],
+      [
+        "Bootstrapping Spot Rates",
+        "https://analystprep.com/study-notes/cfa-level-2/describe-how-zero-coupon-rates-spot-rates-may-be-obtained-from-the-par-curve-by-bootstrapping/"
+      ],
+      [
+        "Traditional Theories of the Term Structure of Interest Rates",
+        "https://analystprep.com/study-notes/cfa-level-2/explain-traditional-theories-of-the-term-structure-of-interest-rates-and-describe-each-theorys-implications-for-forward-rates-and-the-shape-of-the-yield-curve/"
+      ]
+    ],
+    "cards": [
+      [
+        "One-year forward rate",
+        "With annual compounding, 1 + f₁,₁ = (1 + s₂)² ÷ (1 + s₁). Match the investment horizons."
+      ]
+    ],
+    "sets": [
+      {
+        "name": "Ostrova Endowment",
+        "url": "https://analystdojo.com/level-2/fixed-income/term-structure-dynamics/spot-forward-and-yield-relationships#l2-fi-01-sfy-case-h",
+        "key": "CABCBA"
+      }
+    ]
+  },
+  {
+    "date": "2027-01-31",
+    "title": "Swap curves and spreads",
+    "minutes": 180,
+    "goal": "Separate swap spreads and short-term spreads. Discount bond cash flows at spot rates and reconcile the price.",
+    "resources": [
+      [
+        "Swap Rate Curve",
+        "https://analystprep.com/study-notes/cfa-level-2/explain-the-swap-rate-curve-and-why-and-how-market-participants-use-it-in-valuation/"
+      ],
+      [
+        "Swap Spread",
+        "https://analystprep.com/study-notes/cfa-level-2/calculate-and-interpret-the-swap-spread-for-a-given-maturity/"
+      ],
+      [
+        "Short Term Interest Rate Spreads",
+        "https://analystprep.com/study-notes/cfa-level-2/describe-the-z-spread/"
+      ]
+    ],
+    "cards": [
+      [
+        "Swap spread",
+        "Fixed swap rate − government benchmark yield at the same maturity. A difference of 0.01 percentage point is one basis point."
+      ]
+    ],
+    "sets": [
+      {
+        "name": "Marchwood Commercial Bank",
+        "url": "https://analystdojo.com/level-2/fixed-income/term-structure-dynamics/swap-curve-and-swap-spreads#l2-fi-01-swap-case-h",
+        "key": "ACBBAC"
+      }
+    ]
+  },
+  {
+    "date": "2027-02-01",
+    "title": "Rate risk and volatility",
+    "minutes": 105,
+    "goal": "Explain a steepener, a parallel shock and a change in rate volatility. Identify the exposed maturities.",
+    "resources": [
+      [
+        "Measuring Bond Exposure",
+        "https://analystprep.com/study-notes/cfa-level-2/explain-how-a-bonds-exposure-to-each-of-the-factors-driving-the-yield-curve-can-be-measured-and-how-these-exposures-can-be-used-to-manage-yield-curve-risks/"
+      ],
+      [
+        "Maturity Structure of Yield Volatilities",
+        "https://analystprep.com/study-notes/cfa-level-2/explain-the-maturity-structure-of-yield-volatilities-and-their-effect-on-price-volatility/"
+      ]
+    ],
+    "cards": [
+      [
+        "Curve shocks",
+        "Level, slope and curvature shocks affect maturities differently. Key rate durations help isolate exposures."
+      ]
+    ],
+    "sets": [
+      {
+        "name": "Thackeray Mutual",
+        "url": "https://analystdojo.com/level-2/fixed-income/term-structure-dynamics/yield-curve-factors-and-key-rates#l2-fi-01-factors-case-h",
+        "key": "CACABB"
+      }
+    ]
+  },
+  {
+    "date": "2027-02-02",
+    "title": "Arbitrage-free pricing",
+    "minutes": 105,
+    "goal": "Price a plain bond using spot rates. Sketch a two-step binomial tree and label each short rate.",
+    "resources": [
+      [
+        "Arbitrage-Free Valuation of a Fixed Income Security",
+        "https://analystprep.com/study-notes/cfa-level-2/explain-what-is-meant-by-arbitrage-free-valuation-of-a-fixed-income-instrument/"
+      ],
+      [
+        "Arbitrage Free Value",
+        "https://analystprep.com/study-notes/cfa-level-2/calculate-the-arbitrage-free-value-of-an-option-free-fixed-rate-coupon-bond/"
+      ],
+      [
+        "Binomial Interest Rate Model",
+        "https://analystprep.com/study-notes/cfa-level-2/describe-a-binomial-interest-rate-tree-framework/"
+      ]
+    ],
+    "cards": [
+      [
+        "Short-rate tree",
+        "Use the current node’s one-period rate for discounting. Calibrate the tree to benchmark prices before valuing options."
+      ]
+    ],
+    "sets": [
+      {
+        "name": "Farrowmere Analytics",
+        "url": "https://analystdojo.com/level-2/fixed-income/arbitrage-free-valuation/binomial-interest-rate-trees#l2-fi-02-tree-case-h",
+        "key": "CABBAC"
+      }
+    ]
+  },
+  {
+    "date": "2027-02-03",
+    "title": "Backward induction",
+    "minutes": 105,
+    "goal": "Calibrate the tree using the example. Reprice the bond from maturity back to today and compare with pathwise valuation.",
+    "resources": [
+      [
+        "Calibrating a Binomial Interest Rate Tree",
+        "https://analystprep.com/study-notes/cfa-level-2/describe-the-process-of-calibrating-a-binomial-interest-rate-tree-to-match-a-specific-term-structure/"
+      ],
+      [
+        "Backward Induction",
+        "https://analystprep.com/study-notes/cfa-level-2/describe-the-backward-induction-valuation-methodology-and-calculate-the-value-of-a-fixed-income-instrument-given-its-cash-flow-at-each-node/"
+      ],
+      [
+        "Pathwise Valuation",
+        "https://analystprep.com/study-notes/cfa-level-2/describe-pathwise-valuation-in-a-binomial-interest-rate-framework-and-calculate-the-value-of-a-fixed-income-instrument-given-its-cash-flows-along-each-path/"
+      ]
+    ],
+    "cards": [
+      [
+        "Backward induction",
+        "Discount risk-neutral expected next-period values including applicable cash flows. Check coupon timing before adding a coupon."
+      ]
+    ],
+    "sets": [
+      {
+        "name": "Ashgrove Pension Trust",
+        "url": "https://analystdojo.com/level-2/fixed-income/arbitrage-free-valuation/backward-induction#l2-fi-02-bi-case-h",
+        "key": "BABBCC"
+      }
+    ]
+  },
+  {
+    "date": "2027-02-04",
+    "title": "Light Thursday • option signs",
+    "minutes": 60,
+    "goal": "Write the callable and putable bond identities from memory. Identify who owns each option before class.",
+    "resources": [
+      [
+        "Fixed Income Securities with Embedded Options",
+        "https://analystprep.com/study-notes/cfa-level-2/describe-fixed-income-securities-with-embedded-options/"
+      ],
+      [
+        "Valuing Embedded Options",
+        "https://analystprep.com/study-notes/cfa-level-2/explain-the-relationships-between-the-values-of-a-callable-or-putable-bond-the-underlying-option-free-straight-bond-and-the-embedded-option/"
+      ]
+    ],
+    "cards": [
+      [
+        "Embedded option signs",
+        "Callable bond = straight bond − issuer call. Putable bond = straight bond + investor put."
+      ]
+    ],
+    "sets": [
+      {
+        "name": "Kesgrave Transit Authority",
+        "url": "https://analystdojo.com/level-2/fixed-income/bonds-with-embedded-options/embedded-options-and-bond-value#l2-fi-03-emb-case-h",
+        "key": "ABBCAC"
+      }
+    ]
+  },
+  {
+    "date": "2027-02-05",
+    "title": "Embedded options",
+    "minutes": 105,
+    "goal": "Price a callable or putable bond at the exercise nodes. Explain how volatility changes the price, OAS and effective duration.",
+    "resources": [
+      [
+        "Interest Rate Volatility",
+        "https://analystprep.com/study-notes/cfa-level-2/explain-how-interest-rate-volatility-affects-the-value-of-a-callable-or-putable-bond/"
+      ],
+      [
+        "Valuing Bonds with Embedded Options",
+        "https://analystprep.com/study-notes/cfa-level-2/calculate-the-value-of-a-callable-or-putable-bond-from-an-interest-rate-tree/"
+      ],
+      [
+        "Option-adjusted Spreads",
+        "https://analystprep.com/study-notes/cfa-level-2/explain-the-calculation-and-use-of-option-adjusted-spreads/"
+      ],
+      [
+        "Effective Duration of Bonds with Embedded Options",
+        "https://analystprep.com/study-notes/cfa-level-2/calculate-and-interpret-the-effective-duration-of-a-callable-or-putable-bond/"
+      ]
+    ],
+    "cards": [
+      [
+        "Exercise at a node",
+        "At an exercise date use the lower of continuation and call price for a callable bond, or the higher of continuation and put price for a putable bond. Respect coupon timing."
+      ]
+    ],
+    "sets": [
+      {
+        "name": "Braithmoor Harbor Trust",
+        "url": "https://analystdojo.com/level-2/fixed-income/bonds-with-embedded-options/valuing-callable-and-putable-bonds#l2-fi-03-tree-case-h",
+        "key": "ACBBAA"
+      }
+    ]
+  },
+  {
+    "date": "2027-02-06",
+    "title": "Mixed rehearsal",
+    "minutes": 90,
+    "goal": "Time three fresh cases in 36 minutes. Keep all answers on paper until time expires. Use 36 minutes for corrections and 18 minutes for selected repeat problems below. Keep this score separate.",
+    "resources": [
+      [
+        "Effects of Post-Employment Benefits on Financial Statements",
+        "https://analystprep.com/study-notes/cfa-level-2/financial-reporting-and-analysis-fra/effects-of-post-employment-benefits-on-financial-statements/"
+      ],
+      [
+        "Translation Effects of a Subsidiary’s Balance Sheet and Income Statement",
+        "https://analystprep.com/study-notes/cfa-level-2/calculation-translation-effects-evaluation-translation-subsidiarys-balance-sheet-income-statement-parent-companys-presentation-currency/"
+      ],
+      [
+        "The CAMELS Approach",
+        "https://analystprep.com/study-notes/cfa-level-2/the-camels-approach/"
+      ],
+      [
+        "Indicators of Cash Flow Quality",
+        "https://analystprep.com/study-notes/cfa-level-2/indicators-cash-flow-quality/"
+      ],
+      [
+        "The Gordon Growth Model",
+        "https://analystprep.com/study-notes/cfa-level-2/the-gordon-growth-model/"
+      ],
+      [
+        "Computing FCFF and FCFE",
+        "https://analystprep.com/study-notes/cfa-level-2/computing-fcff-and-fcfe/"
+      ],
+      [
+        "EV Multiples",
+        "https://analystprep.com/study-notes/cfa-level-2/ev-multiples/"
+      ],
+      [
+        "Residual Income Model",
+        "https://analystprep.com/study-notes/cfa-level-2/residual-income-model/"
+      ],
+      [
+        "Spot Rates and Forward Rates",
+        "https://analystprep.com/study-notes/cfa-level-2/describe-relationships-among-spot-rates-forward-rates-yield-to-maturity-expected-and-realized-returns-on-bonds-and-the-shape-of-the-yield-curve/"
+      ],
+      [
+        "Arbitrage Free Value",
+        "https://analystprep.com/study-notes/cfa-level-2/calculate-the-arbitrage-free-value-of-an-option-free-fixed-rate-coupon-bond/"
+      ],
+      [
+        "Backward Induction",
+        "https://analystprep.com/study-notes/cfa-level-2/describe-the-backward-induction-valuation-methodology-and-calculate-the-value-of-a-fixed-income-instrument-given-its-cash-flow-at-each-node/"
+      ],
+      [
+        "Valuing Bonds with Embedded Options",
+        "https://analystprep.com/study-notes/cfa-level-2/calculate-the-value-of-a-callable-or-putable-bond-from-an-interest-rate-tree/"
+      ]
+    ],
+    "cards": [],
+    "sets": [
+      {
+        "name": "Juniper Textiles",
+        "url": "https://analystdojo.com/level-2/financial-statement-analysis/intercorporate-investments/joint-ventures-and-special-purpose-entities#l2-fsa-01-jv-case-h",
+        "key": "BBCA"
+      },
+      {
+        "name": "Aldwyn Paints",
+        "url": "https://analystdojo.com/level-2/equity/market-based-valuation/justified-multiples-and-their-drivers#l2-ei-04-jm-case-h",
+        "key": "BBAB"
+      },
+      {
+        "name": "Duquesne Shores Insurance",
+        "url": "https://analystdojo.com/level-2/fixed-income/term-structure-dynamics/theories-of-the-term-structure#l2-fi-01-theories-case-h",
+        "key": "CCAB"
+      }
+    ]
+  },
+  {
+    "date": "2027-02-07",
+    "title": "Timed assessment",
+    "minutes": 180,
+    "goal": "Allow 132 minutes for 11 unseen cases and 48 minutes for scoring and flagging uncertain answers. Use the assessment below. Save the short problems for later.",
+    "resources": [
+      [
+        "Classification, Measurement, and Disclosure under International Financial Reporting Standards (IFRS) for Intercorporate Investments",
+        "https://analystprep.com/study-notes/cfa-level-2/classification-measurement-and-disclosure-under-international-financial-reporting-standards-ifrs-for-intercorporate-investments/"
+      ],
+      [
+        "The Gordon Growth Model",
+        "https://analystprep.com/study-notes/cfa-level-2/the-gordon-growth-model/"
+      ],
+      [
+        "Spot Rates and Forward Rates",
+        "https://analystprep.com/study-notes/cfa-level-2/describe-relationships-among-spot-rates-forward-rates-yield-to-maturity-expected-and-realized-returns-on-bonds-and-the-shape-of-the-yield-curve/"
+      ]
+    ],
+    "cards": [],
+    "sets": [
+      {
+        "name": "Pemblewick Foods",
+        "url": "https://analystdojo.com/level-2/financial-statement-analysis/intercorporate-investments/equity-method-complications#l2-fsa-01-emc-case-h",
+        "key": "ABCA"
+      },
+      {
+        "name": "Skelwith Paper",
+        "url": "https://analystdojo.com/level-2/financial-statement-analysis/employee-compensation/pensions-in-models-and-valuation#l2-fsa-02-pimv-case-h",
+        "key": "BBCA"
+      },
+      {
+        "name": "Lundmark Crafts",
+        "url": "https://analystdojo.com/level-2/financial-statement-analysis/multinational-operations/translation-effects-on-ratios#l2-fsa-03-ratio-case-h",
+        "key": "AABC"
+      },
+      {
+        "name": "Ravensmoor Bank",
+        "url": "https://analystdojo.com/level-2/financial-statement-analysis/analysis-of-financial-institutions/analyzing-a-bank#l2-fsa-04-anbk-case-h",
+        "key": "AABC"
+      },
+      {
+        "name": "Rosmead Beverages",
+        "url": "https://analystdojo.com/level-2/equity/dividend-discount-valuation/two-stage-ddm-and-h-model#l2-ei-02-hm-case-h",
+        "key": "CBCA"
+      },
+      {
+        "name": "Hadley Quarries",
+        "url": "https://analystdojo.com/level-2/equity/free-cash-flow-valuation/free-cash-flow-models#l2-ei-03-fcfm-case-h",
+        "key": "BBCA"
+      },
+      {
+        "name": "Northmere Savings and Eastlake Trust",
+        "url": "https://analystdojo.com/level-2/equity/residual-income-valuation/single-stage-ri-and-justified-pb#l2-ei-05-gpb-case-h",
+        "key": "BACB"
+      },
+      {
+        "name": "Pallister Orchards",
+        "url": "https://analystdojo.com/level-2/equity/private-company-valuation/normalized-earnings-and-cash-flow#l2-ei-06-nec-case-h",
+        "key": "ABCC"
+      },
+      {
+        "name": "Tideswell Pension Trustees",
+        "url": "https://analystdojo.com/level-2/fixed-income/term-structure-dynamics/bootstrapping-spot-rates#l2-fi-01-boot-case-h",
+        "key": "BCCA"
+      },
+      {
+        "name": "Kettleby Rates Desk",
+        "url": "https://analystdojo.com/level-2/fixed-income/arbitrage-free-valuation/arbitrage-free-value-of-a-bond#l2-fi-02-afv-case-h",
+        "key": "BACB"
+      },
+      {
+        "name": "Ormsgate Capital",
+        "url": "https://analystdojo.com/level-2/fixed-income/bonds-with-embedded-options/option-adjusted-spread#l2-fi-03-oas-case-h",
+        "key": "BCAB"
+      }
+    ]
+  },
+  {
+    "date": "2027-02-08",
+    "title": "Review the misses",
+    "minutes": 90,
+    "goal": "Reopen each missed or guessed case. Select your original choices on the publisher page for explanations. Classify the first wrong step. Use the anchor problems below for repair.",
+    "resources": [
+      [
+        "Current Rate Method and Temporal Method of Translation",
+        "https://analystprep.com/study-notes/cfa-level-2/current-rate-temporal-methods-translation-applicable-scenarios-effect-parent-companys-balance-sheet-income-statement/"
+      ],
+      [
+        "Computing FCFF and FCFE",
+        "https://analystprep.com/study-notes/cfa-level-2/computing-fcff-and-fcfe/"
+      ],
+      [
+        "Backward Induction",
+        "https://analystprep.com/study-notes/cfa-level-2/describe-the-backward-induction-valuation-methodology-and-calculate-the-value-of-a-fixed-income-instrument-given-its-cash-flow-at-each-node/"
+      ]
+    ],
+    "cards": [],
+    "sets": []
+  },
+  {
+    "date": "2027-02-09",
+    "title": "February 9 decision",
+    "minutes": 120,
+    "goal": "Retest three weak points, including the short problems below. Keep the original assessment score. Compare your hours, case timing and MBA workload with the decision guide.",
+    "resources": [
+      [
+        "Effect of Different Accounting Methods for Intercorporate Investments on the Financial Statements",
+        "https://analystprep.com/study-notes/cfa-level-2/effect-of-different-accounting-methods-for-intercorporate-investments-on-the-financial-statements/"
+      ],
+      [
+        "Forecasting Free Cash Flow to the Firm (FCFF) and Free Cash Flow to Equity (FCFE)",
+        "https://analystprep.com/study-notes/cfa-level-2/forecasting-free-cash-flow/"
+      ],
+      [
+        "Valuing Bonds with Embedded Options",
+        "https://analystprep.com/study-notes/cfa-level-2/calculate-the-value-of-a-callable-or-putable-bond-from-an-interest-rate-tree/"
+      ]
+    ],
+    "cards": [],
+    "sets": []
+  }
+]

@@ -1,0 +1,230 @@
+.cfastudy {
+  max-width: 840px;
+  margin: 0 auto;
+  padding: 24px 20px 70px;
+  line-height: 1.55;
+  --ink: #143a45;
+  --green: #146558;
+  color: var(--ink);
+}
+.cfastudy a {
+  color: var(--green);
+  text-underline-offset: 3px;
+}
+.cfatop,
+.cfahead,
+.cfabar,
+.cfalink,
+.cfapicks {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+.cfatop {
+  padding-bottom: 18px;
+  border-bottom: 1px solid #ccd9de;
+  font-weight: 600;
+}
+.cfahead {
+  padding: 28px 0 16px;
+}
+.cfahead h1 {
+  font-size: 34px;
+}
+.cfastudy small {
+  letter-spacing: 1px;
+  color: #526b73;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+.cfastudy button,
+.cfabar select {
+  padding: 10px 14px;
+  border: 1px solid #cbd9d9;
+  background: white;
+  border-radius: 9px;
+  font-weight: 600;
+  min-height: 44px;
+}
+.cfastudy button:hover {
+  border-color: var(--green);
+}
+.cfastudy button[aria-pressed='true'],
+.cfastudy button.go {
+  background: var(--green);
+  color: white;
+  border-color: var(--green);
+}
+.cfastudy button:disabled:not([aria-pressed]) {
+  opacity: 0.5;
+  cursor: default;
+}
+.cfabar {
+  gap: 6px;
+  flex-wrap: wrap;
+}
+.cfabar select {
+  min-width: 0;
+  flex: 1;
+  max-width: 100%;
+  color: var(--ink);
+}
+.cfapanel {
+  background: white;
+  border: 1px solid #d6e2e2;
+  border-radius: 16px;
+  margin-top: 18px;
+  padding: 26px;
+  box-shadow: 0 5px 20px #243c4706;
+}
+.cfapanel h2 {
+  font-size: 23px;
+  margin: 6px 0;
+}
+.cfapanel h3 {
+  margin: 24px 0 8px;
+}
+.cfastudy p {
+  margin: 12px 0 18px;
+  font-size: 16px;
+}
+.cfapanel > button {
+  margin: 4px 6px 4px 0;
+}
+.cfalink,
+.cfaset {
+  padding: 16px 0;
+  border-top: 1px solid #dce5e4;
+}
+.cfalink a:last-child {
+  white-space: nowrap;
+  font-weight: bold;
+}
+.cfastudy .flip {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  min-height: 242px;
+  margin: 16px 0;
+  padding: 28px;
+  background: #f0f8f5;
+  gap: 16px;
+  border-radius: 16px;
+}
+.flip strong {
+  font-size: 24px;
+}
+.flip span {
+  font-size: 17px;
+  font-weight: 400;
+  max-width: 520px;
+}
+.cfaclock {
+  position: sticky;
+  top: 0;
+  background: #eef7f4;
+  padding: 12px;
+  border-radius: 8px;
+  margin-bottom: 16px;
+  font-variant-numeric: tabular-nums;
+}
+.cfapicks {
+  justify-content: flex-start;
+  margin: 10px 0;
+  gap: 7px;
+}
+.cfapicks strong {
+  width: 32px;
+}
+.cfapicks button {
+  min-width: 46px;
+}
+.cfastudy .cfanote {
+  font-size: 13px;
+  color: #50636a;
+}
+@media (max-width: 630px) {
+  .cfastudy {
+    padding: 14px 10px 44px;
+  }
+  .cfabar select {
+    flex-basis: 100%;
+  }
+  .cfabar button {
+    flex: 1;
+    padding: 8px 4px;
+  }
+  .cfapanel {
+    padding: 16px;
+  }
+  .cfahead {
+    flex-wrap: wrap;
+    gap: 2px;
+  }
+  .cfatop {
+    font-size: 12px;
+  }
+  .cfapicks button {
+    min-width: 40px;
+    padding: 8px;
+  }
+  .cfalink {
+    align-items: start;
+    flex-direction: column;
+  }
+  .cfapanel h2 {
+    font-size: 21px;
+  }
+}
+.cfastudy .cfalink button {
+  white-space: nowrap;
+}
+.cfastudy .reader iframe {
+  width: 100%;
+  height: 68vh;
+  border: 1px solid #ccd9de;
+  border-radius: 10px;
+  background: white;
+}
+.cfastudy .reader {
+  font-size: 13px;
+  padding-bottom: 14px;
+}
+.cfastudy .pack {
+  padding: 12px 0;
+  margin-top: 10px;
+  border-block: 1px solid #dce5e4;
+}
+.pack summary {
+  cursor: pointer;
+  font-weight: 600;
+}
+.pack input {
+  max-width: 100%;
+}
+.cfastudy .vignette {
+  background: #f0f8f5;
+  padding: 12px 16px;
+  border-radius: 8px;
+}
+.cfastudy .vignette pre {
+  overflow: auto;
+  line-height: 1.7;
+}
+.cfastudy .vignette p,
+.cfastudy .stem,
+.cfapicks.full button {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+.cfapicks.full {
+  align-items: stretch;
+  flex-direction: column;
+  margin-bottom: 24px;
+}
+.cfapicks.full button {
+  text-align: left;
+}
