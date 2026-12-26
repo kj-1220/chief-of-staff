@@ -30,7 +30,7 @@ export default function Room({cards}:{cards:string[][]}){
     <h1>LearnAstra</h1>
     <p>AI System Design · {days.length} of 75 days available</p>
     {problem && <p role="alert">{problem}</p>}
-    {!day?<p>Opens December 26 at midnight Chicago time.</p>:<>
+    {!day?<p>Opens December 27 at midnight Chicago time.</p>:<>
       <select aria-label="Study day" value={index} onChange={e=>select(Number(e.target.value))}>
         {days.map((d,i)=><option key={d.id} value={i}>{fmt(d.date)} · Day {d.day} · {d.lessons[0]?.title||d.quizzes[0]||'Review'}</option>)}
       </select>

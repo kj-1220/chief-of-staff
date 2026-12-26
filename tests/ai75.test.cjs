@@ -15,14 +15,14 @@ const {add} = require('../app/data.ts');
 test('each day has one agenda with the scheduled workload and lesson identity', () => {
   const days = plan.days;
   assert.equal(days.length, 75);
-  assert.deepEqual(days.map(d => d.date), days.map((_, i) => add('2026-12-26', i)));
+  assert.deepEqual(days.map(d => d.date), days.map((_, i) => add('2026-12-27', i)));
   assert.equal(new Set(days.flatMap(d=>d.lessons.map(l=>l.lesson))).size,149);
   assert.equal(days.flatMap(d=>d.quizzes).length,22);
   assert.equal(days.filter(d=>d.type==='build').length,60);
   assert.equal(days.filter(d=>d.type==='review').length,10);
   assert.equal(days.reduce((n,d)=>n+d.minutes.planned,0),14880);
-  assert.deepEqual(days.filter(d=>d.minutes.optional).map(d=>[d.date,d.minutes.optional]),[['2027-03-09',120]]);
-  assert.deepEqual(days.filter(d=>!d.project).map(d=>d.date),Array.from({length:5},(_,i)=>add('2027-02-22',i)));
+  assert.deepEqual(days.filter(d=>d.minutes.optional).map(d=>[d.date,d.minutes.optional]),[['2027-03-10',120]]);
+  assert.deepEqual(days.filter(d=>!d.project).map(d=>d.date),Array.from({length:5},(_,i)=>add('2027-02-23',i)));
   for(const [i,d] of days.entries()){
     assert.equal(d.checklistKeys.length,plan.course.groups[i].topics.length);
     assert.equal(d.minutes.planned,d.minutes.study+d.minutes.project);
@@ -52,4 +52,16 @@ test('overlapping entries keep their original history and unrelated entries surv
   assert.deepEqual(retainedSchedule(source),[{...a,end:'2026-12-25'},unrelated]);
   assert.equal(source[0].end,'2027-01-24');
   assert.equal(source[2].notes,'Saved note');
+});
+
+test('each day matches its course label, milestone and 75Hard checklist', () => {
+  const {loadFullChecklists} = require('../app/full-checklist.ts');
+  const {seed,fmt} = require('../app/data.ts');
+  const workouts = loadFullChecklists(seed).filter(a=>a.id.startsWith('75hard-full:'));
+  assert.deepEqual(plan.days.map(d=>d.date),workouts.map(a=>a.start));
+  for (const [i,d] of plan.days.entries()) {
+    assert.equal(plan.course.groups[i].date,fmt(d.date));
+    const bars = plan.calendar.activities.filter(b=>b.start<=d.date && d.date<=b.end);
+    assert.deepEqual(bars.map(b=>b.id),d.project?[d.activityId]:[]);
+  }
 });

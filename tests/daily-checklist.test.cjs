@@ -27,7 +27,7 @@ test('moving 75 daily checklists preserves individual task progress across overl
   for (let i = 0; i < moved.length; i++) {
     const day = moved[i];
     const names = sectionsFor(day).map(s => s.name);
-    assert.equal(day.start, add('2026-12-26', i));
+    assert.equal(day.start, add('2026-12-27', i));
     assert(!names.includes('Work AI') && !('Work AI' in day.checklist));
     assert.deepEqual(Object.keys(toggleDay(day).checklist).sort(), names.sort());
     assert.equal(names.length, 9);
@@ -36,8 +36,8 @@ test('moving 75 daily checklists preserves individual task progress across overl
     assert.equal(day.checklist['AI Learn']?.task, 'Lesson ' + i);
     assert.equal(day.checklist['3 Dog Walks']?.done, i === 0);
   }
-  assert.match(aiLearnTasks['2026-12-26'], /Tokenization Deep Dive/);
-  assert.match(aiLearnTasks['2027-03-10'], /Week 3 Days 3, 4, & 5/);
+  assert.match(aiLearnTasks['2026-12-27'], /Tokenization Deep Dive/);
+  assert.match(aiLearnTasks['2027-03-11'], /Week 3 Days 3, 4, & 5/);
   assert.equal(loadFullChecklists([]).filter(a => a.workout).length, 165);
 });
 
@@ -53,14 +53,14 @@ test('AI Project progress follows the revised tasks on a version 2 planner', () 
   const updated = loadFullChecklists(old);
   const row = date => updated.find(a => a.start === date && a.checklist).checklist;
   assert(!updated.some(a => a.checklist && a.start === '2026-12-25'));
-  assert.equal(row('2026-12-26')['AI Project'].task, '2026-12-13');
-  assert.equal(row('2026-12-26')['AI Learn'].task, 'Learn 2026-12-26');
-  assert.equal(row('2027-01-21')['AI Project'].task, '2027-01-08');
-  assert(!row('2027-01-29')['AI Project']);
-  assert.equal(row('2027-01-31')['AI Project'].task, '2027-01-09');
-  assert.equal(row('2027-03-10')['AI Project'].task, '2027-02-25');
+  assert.equal(row('2026-12-27')['AI Project'].task, '2026-12-13');
+  assert.equal(row('2026-12-27')['AI Learn'].task, 'Learn 2026-12-26');
+  assert.equal(row('2027-01-22')['AI Project'].task, '2027-01-08');
+  assert(!row('2027-01-30')['AI Project']);
+  assert.equal(row('2027-02-01')['AI Project'].task, '2027-01-09');
+  assert.equal(row('2027-03-11')['AI Project'].task, '2027-02-25');
   assert.deepEqual(loadFullChecklists(updated), updated);
-  assert.deepEqual(Object.keys(aiProjectTasks), Array.from({length: 37}, (_, i) => add('2026-12-26', i)));
+  assert.deepEqual(Object.keys(aiProjectTasks), Array.from({length: 37}, (_, i) => add('2026-12-27', i)));
   assert.deepEqual(Object.values(aiProjectTasks).slice(-3), ['RAG update', 'App Review', 'App Launch Day']);
 });
 
@@ -74,17 +74,17 @@ test('revised fitness phases use the A rotation, Florida titles and one workout 
   const byDate = new Map(workouts.map(a => [a.start, a]));
   assert.equal(workouts.length, 165);
   assert.equal(byDate.size, 165);
-  assert.equal(byDate.get('2026-12-26').checklist.Clean.done, true);
+  assert.equal(byDate.get('2026-12-27').checklist.Clean.done, true);
   assert(!byDate.has(old.start));
-  assert.equal(byDate.get('2026-12-26').workout.name, 'Push A');
-  assert.equal(byDate.get('2026-12-29').checklist['Strength Workout'].done, true);
-  assert.equal(byDate.get('2026-12-29').checklist['Cardio Workout'].done, true);
+  assert.equal(byDate.get('2026-12-27').workout.name, 'Push A');
+  assert.equal(byDate.get('2026-12-30').checklist['Strength Workout'].done, true);
+  assert.equal(byDate.get('2026-12-30').checklist['Cardio Workout'].done, true);
   for (let i = 0; i < 7; i++) {
-    const w = byDate.get(add('2027-02-21', i)).workout;
+    const w = byDate.get(add('2027-02-22', i)).workout;
     assert.equal(w.name, ['Florida Push','Florida Pull','Florida Legs'][i % 3]);
     assert.equal(w.cardio, 'Light Murph + Incline Walk');
   }
-  assert.equal(byDate.get('2027-02-28').workout.name, 'Pull B');
+  assert.equal(byDate.get('2027-03-01').workout.name, 'Pull B');
   assert.equal(byDate.get('2027-03-21').workout.name, 'Push A');
   assert.equal(byDate.get('2027-04-25').workout.name, 'Chest');
   assert.equal(byDate.get('2027-05-30').workout.name, 'Chest');
@@ -92,7 +92,7 @@ test('revised fitness phases use the A rotation, Florida titles and one workout 
   assert.deepEqual(loadFullChecklists(revised), revised);
 });
 
-test('the existing fitness planner moves only Clean by 13 days, including its last checkmark', () => {
+test('the existing planner preserves cleaning progress through both date changes', () => {
   const {cleanTasks} = require('../app/full-checklist-clean.ts');
   const old = Array.from({length: 88}, (_, i) => {
     const start = add('2026-12-13', i);
@@ -105,7 +105,7 @@ test('the existing fitness planner moves only Clean by 13 days, including its la
   assert.deepEqual(Object.keys(cleanTasks), moved.map(a => a.start));
   assert.equal(moved.length, 75);
   for (const [i, day] of moved.entries()) {
-    assert.equal(day.start, add('2026-12-26', i));
+    assert.equal(day.start, add('2026-12-27', i));
     assert.deepEqual(day.checklist.Clean, old[i].checklist.Clean);
     assert.deepEqual(day.checklist.Diet, old[i + 13].checklist.Diet);
   }
@@ -119,7 +119,7 @@ test('all 165 dates have two 45-minute sessions and correct Light Murph targets'
   const {seed} = require('../app/data.ts');
   const dates = new Map(loadFullChecklists(seed).filter(a => a.workout).map(a => [a.start,a]));
   const ranges = [
-    ['2026-12-26',25,10], ['2027-01-20',25,20], ['2027-02-14',25,30],
+    ['2026-12-27',25,10], ['2027-01-21',25,20], ['2027-02-15',25,30],
     ['2027-03-21',30,40], ['2027-04-25',30,50], ['2027-05-30',30,60]
   ];
   assert.equal(dates.size, 165);
@@ -190,4 +190,43 @@ test('old combined checks persist, new checks are independent, and personal note
     return partial;
   });
   assert.deepEqual(loadFullChecklists(JSON.parse(JSON.stringify(changed))),changed);
+});
+
+test('the saved Dec 26 plan shifts once and keeps the same progress and later phases', () => {
+  const {seed, fitnessPhases} = require('../app/data.ts');
+  const current = loadFullChecklists(seed);
+  const old = current.map(a => {
+    if (a.id === 'fitness-2') return {...a,start:'2026-12-26',end:'2027-03-10'};
+    if (!a.id.startsWith('75hard-full:')) return a;
+    const start = add(a.start, -1);
+    return {...a,id:'75hard-full:'+start,start,end:start,dailyScheduleVersion:5,
+      notes:'note '+start, checklist:{...a.checklist, Clean:{done:true}, 'Strength Workout':{done:true}}};
+  });
+  const moved = loadFullChecklists(old);
+  const full = moved.filter(a => a.id.startsWith('75hard-full:'));
+  assert.equal(full.length, 75);
+  assert.equal(new Set(moved.map(a=>a.id)).size,moved.length);
+  for(const [i,a] of full.entries()){
+    assert.equal(a.start,add('2026-12-27',i));
+    assert.equal(a.id,'75hard-full:'+a.start);
+    assert.equal(a.notes,'note '+add('2026-12-26',i));
+    assert.equal(a.checklist.Clean.done,true);
+    assert.equal(a.checklist['Strength Workout'].done,true);
+    assert.equal(a.checklist['Cardio Workout'].done,false);
+  }
+  const after = a => a.start > '2027-03-11';
+  assert.deepEqual(moved.filter(after),old.filter(after));
+  assert.deepEqual(loadFullChecklists(moved),moved);
+  assert.deepEqual(fitnessPhases.map(p=>[p.start,p.end]),[
+    ['2026-12-27','2027-03-11'],['2027-03-21','2027-04-19'],
+    ['2027-04-25','2027-05-24'],['2027-05-30','2027-06-28']]);
+});
+
+test('both calendar errands are added once without replacing edits or completions', () => {
+  const {withErrands} = require('../app/data.ts');
+  const rows = withErrands([]);
+  assert.deepEqual(rows.map(a=>[a.title,a.start,a.end,a.onCalendar]),[
+    ['Ship laptop','2026-12-28','2026-12-28',true],['Mail John Hancock','2027-01-04','2027-01-04',true]]);
+  const changed = [{...rows[0],completed:true,notes:'saved'}, {...rows[1],id:'my-own-id'}];
+  assert.deepEqual(withErrands(changed),changed);
 });

@@ -6,7 +6,7 @@ import {DayDetail, DayList, PlanCourse, LabWorkspace, PlanDialog, PlanHistory} f
 import {loadPublication} from './published-planner';
 import {plannerStorage} from './planner-storage';
 import {useEffect,useRef,useState,type FormEvent,type CSSProperties} from 'react';
-import {categories,colors,seed,planningStart,planningEnd,date,iso,add,days,weekStart,overlaps,fmt,type Activity,type Category} from './data';
+import {categories,colors,seed,withErrands,planningStart,planningEnd,date,iso,add,days,weekStart,overlaps,fmt,type Activity,type Category} from './data';
 import LocalPlanner from './local-planner';
 import Fitness from './fitness';
 import Diet from './diet';
@@ -28,6 +28,7 @@ type Page=typeof pages[number]; type View='Month'|'Week'|'Day';
 const completionFilterPages: Page[] = ['AI Projects','AI Learning','Calendar','Project Roadmap',...labs];
 const completionFilterKey = (page: Page) => 'chief-of-staff-hide-finished:' + page;
 const storageKey='chief-of-staff-activities-v1';
+const errandsKey='chief-of-staff-errands-2026-12-27';
 const fitnessMigrationKey='chief-of-staff-fitness-75hard-v1';
 const roadmapDays=days(planningStart,planningEnd)+1;
 const firstSundayOffset=(7-date(planningStart).getUTCDay())%7;
@@ -79,11 +80,12 @@ function Planner(){
  const [linkedId,setLinkedId]=useState('');
 
  const [bassProgress,setBassProgress]=useState<BassProgress>(emptyProgress);const [bassDate,setBassDate]=useState(()=>bassSeed.some(a=>a.start===localDate())?localDate():bassSeed[0].start);
- const [page,setPage]=useState<Page>('Calendar');const [activities,setActivities]=useState<Activity[]>(()=>loadActivities(seed));const [loaded,setLoaded]=useState(false);const [anchor,setAnchor]=useState(plan.calendar.start);const [view,setView]=useState<View>('Month');const [filter,setFilter]=useState<Category|Lab|'All'>('All');const [editing,setEditing]=useState<Activity|null>(null);const [error,setError]=useState('');
+ const [page,setPage]=useState<Page>('Calendar');const [activities,setActivities]=useState<Activity[]>(()=>loadActivities(withErrands(seed)));const [loaded,setLoaded]=useState(false);const [anchor,setAnchor]=useState(plan.calendar.start);const [view,setView]=useState<View>('Month');const [filter,setFilter]=useState<Category|Lab|'All'>('All');const [editing,setEditing]=useState<Activity|null>(null);const [error,setError]=useState('');
  useEffect(()=>{try{const stored=plannerStorage().getItem(storageKey);if(stored){const savedActivities=JSON.parse(stored);if(Array.isArray(savedActivities)){
- const parsed=plannerStorage().getItem(fitnessMigrationKey)?savedActivities:migrateFitnessDates(savedActivities);
+ const rows=plannerStorage().getItem(errandsKey)?savedActivities:withErrands(savedActivities);
+ const parsed=plannerStorage().getItem(fitnessMigrationKey)?rows:migrateFitnessDates(rows);
  const supplementMigration='chief-of-staff-learning-supplements-v08';if(!plannerStorage().getItem(supplementMigration)){const merged=mergeLearningActivities(parsed,learningSupplementSeed);parsed.splice(0,parsed.length,...merged);plannerStorage().setItem(storageKey,JSON.stringify(parsed));plannerStorage().setItem(supplementMigration,'1')}const projectMigration='chief-of-staff-ai-projects-v06';if(!plannerStorage().getItem(projectMigration)){for(const a of aiProjectSeed)if(!parsed.some((x:Activity)=>x.id===a.id))parsed.push(a);plannerStorage().setItem(storageKey,JSON.stringify(parsed));plannerStorage().setItem(projectMigration,'1')}const migration='chief-of-staff-learning-schedule-v05';if(!plannerStorage().getItem(migration)){const updated=parsed.map((a:Activity)=>a.id==='learn-1'&&a.start==='2026-12-07'&&a.end==='2026-12-31'?{...a,title:'AI Engineering',end:'2026-12-20',notes:'Chip Huyen'}:a);for(const a of seed.filter(a=>['learn-llm','learn-agentic','learn-fde','learn-production'].includes(a.id)))if(!updated.some((x:Activity)=>x.id===a.id))updated.push(a);plannerStorage().setItem(storageKey,JSON.stringify(updated));plannerStorage().setItem(migration,'1');setActivities(loadActivities(updated))}else setActivities(loadActivities(parsed))}}}catch{setError('Saved data could not be loaded.')}try{const saved=plannerStorage().getItem(progressKey);if(saved)setBassProgress(stopTimer({...emptyProgress(),...JSON.parse(saved)}));else {const prior=plannerStorage().getItem(previousProgressKey);if(prior)setBassProgress(rescheduleBassProgress(stopTimer({...emptyProgress(),...JSON.parse(prior)})))}}catch{setError('Bass progress could not be loaded.')}setLoaded(true)},[]);
- useEffect(()=>{if(loaded){try{plannerStorage().setItem(storageKey,JSON.stringify(activities));plannerStorage().setItem(fitnessMigrationKey,'1');plannerStorage().setItem('chief-of-staff-ai-projects-v06','1');plannerStorage().setItem('chief-of-staff-learning-supplements-v08','1')}catch{setError('Browser storage unavailable; changes may not persist.')}}},[activities,loaded]);
+ useEffect(()=>{if(loaded){try{plannerStorage().setItem(storageKey,JSON.stringify(activities));plannerStorage().setItem(errandsKey,'1');plannerStorage().setItem(fitnessMigrationKey,'1');plannerStorage().setItem('chief-of-staff-ai-projects-v06','1');plannerStorage().setItem('chief-of-staff-learning-supplements-v08','1')}catch{setError('Browser storage unavailable; changes may not persist.')}}},[activities,loaded]);
  useEffect(()=>{if(loaded){try{plannerStorage().setItem(progressKey,JSON.stringify(bassProgress))}catch{setError('Bass progress could not be saved.')}}},[loaded,bassProgress]);
  useEffect(()=>{if(loaded)setActivities(old=>old.map(a=>a.id.startsWith(bassKey)?{...a,completed:bassProgress.sessions[a.start]?.status==='completed'}:a))},[loaded,bassProgress]);
  useEffect(()=>{

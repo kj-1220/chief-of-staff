@@ -4,7 +4,7 @@ import {learnGenAI,legalModules} from './learning-supplements';
 export const categories = ['Work Projects','AI Projects','AI Learning','Fitness','Diet','Bass'] as const;
 export type Category = typeof categories[number];
 export const colors: Record<Category,string> = {'Work Projects':'#668ac5','AI Projects':'#439da8','AI Learning':'#9178bf',Fitness:'#4b9c79',Diet:'#c99b4e',Bass:'#bd7995'};
-export type Activity = {id:string; title:string; category:Category; start:string; end:string; notes:string; completed:boolean; onCalendar?:boolean; onRoadmap?:boolean; project?:string; dailyScheduleVersion?:2|3|4|5; checklist?:FullChecklist; workout?:{phaseId:string;name:string;cardio?:string}};
+export type Activity = {id:string; title:string; category:Category; start:string; end:string; notes:string; completed:boolean; onCalendar?:boolean; onRoadmap?:boolean; project?:string; dailyScheduleVersion?:2|3|4|5|6; checklist?:FullChecklist; workout?:{phaseId:string;name:string;cardio?:string}};
 export const planningStart='2026-12-07', planningEnd='2027-05-02';
 export const originalFitnessPhases = [
  {id:'fitness-2',title:'75Hard Full',start:'2026-12-13',end:'2027-02-25',notes:'6-day split'},
@@ -12,9 +12,12 @@ export const originalFitnessPhases = [
  {id:'fitness-5',title:'75 Hard Phase 2',start:'2027-04-12',end:'2027-05-11',notes:'5-day split'},
  {id:'fitness-6',title:'75 Hard Phase 3',start:'2027-05-17',end:'2027-06-15',notes:'5-day split'},
 ];
-export const fitnessPhases = originalFitnessPhases.map(phase => ({
+export const version5Phases = originalFitnessPhases.map(phase => ({
  ...phase, start: add(phase.start, 13), end: add(phase.end, 13),
 }));
+export const fitnessPhases = version5Phases.map(phase => phase.id === 'fitness-2'
+  ? {...phase, start: add(phase.start, 1), end: add(phase.end, 1)}
+  : phase);
 export const seed:Activity[] = [
  ...fitnessPhases.map(p=>[p.id,p.title,'Fitness',p.start,p.end,p.notes]),
  ['fitness-1','Cut and clean','Fitness','2026-12-07','2026-12-20','Training schedule not specified'],
@@ -23,6 +26,19 @@ export const seed:Activity[] = [
  ['learn-2','Codex optimization','AI Learning','2026-12-07','2026-12-31','Audit, clean up and optimize harness; proposed dates'],
  ['learn-3','Claude Code optimization','AI Learning','2026-12-07','2026-12-31','Audit, clean up and optimize harness; proposed dates'],
  ].map(([id,title,category,start,end,notes])=>({id,title,category:category as Category,start,end,notes,completed:false}));
+const errands: Activity[] = [
+  ['errand-ship-laptop', 'Ship laptop', '2026-12-28'],
+  ['errand-mail-john-hancock', 'Mail John Hancock', '2027-01-04'],
+].map(([id, title, start]) => ({
+  id, title, start, end: start, category: 'Work Projects', notes: '', completed: false,
+  onCalendar: true, onRoadmap: false,
+}));
+
+export function withErrands(rows: Activity[]): Activity[] {
+  const missing = errands.filter(task => !rows.some(row => row.id === task.id ||
+    (row.title === task.title && row.start === task.start && row.end === task.end)));
+  return [...rows, ...missing];
+}
 export const learningSupplementSeed:Activity[]=[{id:learnGenAI.id,title:learnGenAI.name,category:'AI Learning',start:learnGenAI.start,end:learnGenAI.end,notes:'15 curriculum components; parallel to LLM Track',completed:false},...legalModules.map((m):Activity=>({id:'legal-prep-'+m.id,title:'LegalQuants — '+m.title,category:'AI Learning',start:m.start,end:m.end,notes:`${m.hours} hours. ${m.method}`,completed:false}))];
 seed.push(...learningSupplementSeed);
 export const projectGroups=['NCAA Tournament','KJ Quant Lab','Legal AI'] as const;

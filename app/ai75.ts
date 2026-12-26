@@ -40,7 +40,9 @@ export function replaced(a: Activity) {
 export function retainedSchedule(rows: Activity[]): Activity[] {
   return rows.flatMap(a => {
     if (!replaced(a)) return [a];
-    const {start,finish} = plan.calendar;
+    // Dec 26 also belonged to the superseded plan. Keep its earlier projects hidden.
+    const start = '2026-12-26';
+    const {finish} = plan.calendar;
     if (a.end < start || a.start > finish) return [a];
     const outside: Activity[] = [];
     if (a.start < start) outside.push({...a,end:add(start,-1)});

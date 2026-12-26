@@ -2,7 +2,7 @@ const test = require('node:test');
 const assert = require('node:assert/strict');
 const days = require('../app/cfa/plan.json');
 
-test('CFA study dates and content match the 46-day plan', () => {
+test('CFA study dates and content match the 46-session plan', () => {
   assert.equal(days.length, 46);
   assert.equal(
     days.reduce((sum, d) => sum + d.minutes, 0),
@@ -10,9 +10,11 @@ test('CFA study dates and content match the 46-day plan', () => {
   );
   days.forEach((day, i) => {
     assert.equal(
-      day.date,
+      day.sessionId,
       new Date(Date.UTC(2026, 11, 26 + i)).toISOString().slice(0, 10),
     );
+    assert.equal(day.date, i === 45 ? '2027-02-09' :
+      new Date(Date.UTC(2026, 11, 27 + i)).toISOString().slice(0, 10));
     assert.equal(day.cards.length, i < 42 ? 1 : 0);
     assert.equal(
       day.sets.length,

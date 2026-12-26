@@ -8,7 +8,7 @@ import {plan, planDays, labName, timeLabel, workKey, decisionKey, noteKey, repla
 
 type Tracking = {progress:Progress; change:(values:Progress)=>void};
 const references: Record<string,string> = {
-  '75-Day-Work-Plan.pdf':'75-day work plan (PDF)', 'TOURNAMENT.md':'Tournament guide',
+  '75-Day-Work-Plan.pdf':'Original work plan (PDF, dates one day earlier)', 'TOURNAMENT.md':'Tournament guide',
   'Tournament-RAG-Playbook.pdf':'Tournament RAG playbook (PDF)', 'FUND.md':'Fund operations guide',
   'rag/BUILD.md':'Scouting card build guide','rag/RETRIEVAL.md':'Retrieval guide',
   'rag/pilot.json':'Pilot evidence','rag/development-cases.json':'Development cases',
@@ -90,8 +90,8 @@ export function PlanHistory({activities}:{activities:Activity[]}) {
     const row=a.checklist?.[name as 'AI Project'|'AI Learn'];
     return row?.done||row?.task?[{a,name,row}]:[];
   }));
-  return <div className="plan-detail"><p>Dec 26 – Mar 10 · 75 study days · 60 builds · 10 reviews · 248 planned hours</p>
-    <p>Feb 22–26 is reserved for study. Mar 9 includes two optional hours.</p>
+  return <div className="plan-detail"><p>{fmt(plan.calendar.start)} – {fmt(plan.calendar.finish)} · 75 study days · 60 builds · 10 reviews · 248 planned hours</p>
+    <p>Feb 23–27 is reserved for study. Mar 10 includes two optional hours.</p>
     <h3>Earlier calendar entries ({old.length})</h3>{old.map(a=><p key={a.id}><strong>{a.title}</strong> · {fmt(a.start)} – {fmt(a.end)}{a.completed?' · Completed':''}{a.notes&&<><br/>{a.notes}</>}</p>)}
     <h3>Earlier AI checklist records ({checks.length})</h3>{checks.map(({a,name,row})=><p key={a.id+name}>{fmt(a.start)} · {name} · {row.task || 'Earlier assignment'}{row.done?' · Completed':''}</p>)}
     <p>Earlier entries keep their saved notes and checks. Revised assignments track completion by task and lesson identity.</p><Reference file="75-Day-Work-Plan.pdf"/></div>;

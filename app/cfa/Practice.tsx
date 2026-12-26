@@ -2,6 +2,7 @@
 import { useState, useEffect } from 'react';
 import type plan from './plan.json';
 
+// Keep each original session ID for saved cards, case files and attempts. Two sessions now share Feb 9.
 type Day = (typeof plan)[number];
 type Attempt = { picks: string; start?: number; submitted?: number };
 type RecordBook = {
@@ -60,7 +61,7 @@ export default function Practice({
   }, [ready, warning, book]);
   const day = days[index];
   const cards = days.filter((d) => d.cards.length);
-  const first = book.first['2027-02-07'];
+  const first = days[43] && book.first[days[43].sessionId];
   return (
     <div className="cfastudy">
       <div className="cfatop">
@@ -69,10 +70,10 @@ export default function Practice({
       </div>
       <div className="cfahead">
         <div>
-          <small>DEC 26 – FEB 9 · CHICAGO</small>
+          <small>DEC 27 – FEB 9 · CHICAGO</small>
           <h1>Study room</h1>
         </div>
-        <strong>{days.length} / 46 days available</strong>
+        <strong>{days.length} / 46 sessions available</strong>
       </div>
       {warning && (
         <p role="alert">
@@ -83,7 +84,7 @@ export default function Practice({
       {!day ? (
         <div className="cfapanel">
           <small>FIRST SESSION</small>
-          <h2>Opens December 26, 2026</h2>
+          <h2>Opens December 27, 2026</h2>
           <p>
             Return at midnight Chicago time for the first flashcard, practice
             problems and case.
@@ -103,11 +104,19 @@ export default function Practice({
               }}
             >
               {days.map((d, i) => (
-                <option key={d.date} value={i}>
+                <option key={d.sessionId} value={i}>
                   {dateLabel(d.date)} · {d.title}
                 </option>
               ))}
             </select>
+            {days[45] && index >= 44 && (
+              <button onClick={() => {
+                select(index === 45 ? 44 : 45);
+                switchTab('Session');
+              }}>
+                {index === 45 ? 'Feb 9 · Review the misses' : 'Feb 9 · Check-in'}
+              </button>
+            )}
             {['Session', 'Flashcards', 'Questions'].map((t) => (
               <button
                 key={t}
@@ -121,7 +130,7 @@ export default function Practice({
           {tab === 'Session' && (
             <div className="cfapanel">
               <small>
-                DAY {index + 1} · {day.minutes} MINUTES
+                SESSION {index + 1} · {day.minutes} MINUTES
               </small>
               <h2>{day.title}</h2>
               <p>{day.goal}</p>
@@ -159,7 +168,7 @@ export default function Practice({
                   {index === 43 ? 'Open assessment' : 'Practice questions'} →
                 </button>
               )}
-              {index !== 43 && <Problems key={day.date} day={day} />}
+              {index !== 43 && <Problems key={day.sessionId} day={day} />}
             </div>
           )}
           {tab === 'Flashcards' && (
@@ -173,7 +182,7 @@ export default function Practice({
           )}
           {tab === 'Questions' && (
             <Sheet
-              key={day.date}
+              key={day.sessionId}
               day={day}
               book={book}
               save={save}
@@ -206,7 +215,7 @@ function Deck({
   useEffect(() => {
     if (new URLSearchParams(location.search).get('tab') === 'flagged') setMode('Again');
   }, []);
-  const flagged = cards.filter(c => book.ratings[c.date] === 'Again');
+  const flagged = cards.filter(c => book.ratings[c.sessionId] === 'Again');
   const [pos, move] = useState(0);
   const [flip, show] = useState(false);
   const review = [index, index - 1, index - 7, index - 21]
@@ -225,7 +234,7 @@ function Deck({
     show(false);
   }
   function rate(value: string) {
-    save({ ...book, ratings: { ...book.ratings, [card.date]: value } });
+    save({ ...book, ratings: { ...book.ratings, [card.sessionId]: value } });
     step(current + (mode === 'Again' && value !== 'Again' ? 0 : 1));
   }
   return (
@@ -440,8 +449,8 @@ function Sheet({
   save,
   review,
 }: Controls & { day: Day; review: () => void }) {
-  const { date, sets } = day;
-  const storeKey = storageKey + '-materials-' + date;
+  const { sessionId, sets } = day;
+  const storeKey = storageKey + '-materials-' + sessionId;
   const [readings, setReadings] = useState<Reading[]>(() => {
     try {
       const data = JSON.parse(localStorage.getItem(storeKey) || '[]');
@@ -454,7 +463,7 @@ function Sheet({
   });
   const key = sets.map((s) => s.key).join('');
   const daily = key.length === 6;
-  const attempt = book.attempts[date] || { picks: '-'.repeat(key.length) };
+  const attempt = book.attempts[sessionId] || { picks: '-'.repeat(key.length) };
   const { picks, start, submitted } = attempt;
   const [now, setNow] = useState(Date.now);
   useEffect(() => {
@@ -465,17 +474,17 @@ function Sheet({
   function record(a: Attempt) {
     save({
       ...book,
-      attempts: { ...book.attempts, [date]: a },
+      attempts: { ...book.attempts, [sessionId]: a },
       first:
-        a.submitted && !book.first[date]
-          ? { ...book.first, [date]: a }
+        a.submitted && !book.first[sessionId]
+          ? { ...book.first, [sessionId]: a }
           : book.first,
     });
   }
   if (!sets.length)
     return (
       <div className="cfapanel">
-        <button onClick={review}>Review February 7 answers</button>
+        <button onClick={review}>Review February 8 answers</button>
       </div>
     );
   const seconds =
@@ -501,10 +510,10 @@ function Sheet({
           here before revealing the publisher’s solutions.
         </p>
       )}
-      {book.first[date] && (
+      {book.first[sessionId] && (
         <>
           <small>FIRST SUBMISSION</small>
-          <Result day={day} attempt={book.first[date]} />
+          <Result day={day} attempt={book.first[sessionId]} />
         </>
       )}
       {!submitted && (

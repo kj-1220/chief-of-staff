@@ -1,4 +1,4 @@
-import {add, days, fitnessPhases, originalFitnessPhases, type Activity} from './data';
+import {add, days, version5Phases as fitnessPhases, originalFitnessPhases, type Activity} from './data';
 import {cardioFor} from './workout-plan';
 
 const prefixes = ['75hard-full:', '75hard-phase-1:', '75hard-phase-2:', '75hard-phase-3:'];

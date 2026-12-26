@@ -1,6 +1,7 @@
 [
   {
-    "date": "2026-12-26",
+    "sessionId": "2026-12-26",
+    "date": "2026-12-27",
     "title": "Intercorporate investments",
     "minutes": 180,
     "goal": "Start cold with the question. Then draw a decision tree linking influence, control and financial asset classification to the accounting treatment.",
@@ -25,7 +26,8 @@
     ]
   },
   {
-    "date": "2026-12-27",
+    "sessionId": "2026-12-27",
+    "date": "2026-12-28",
     "title": "Equity method vs. consolidation",
     "minutes": 180,
     "goal": "Use the worked examples. Build the same investment under both methods and reconcile revenue, net income and equity. Rework the numbers without notes.",
@@ -50,7 +52,8 @@
     ]
   },
   {
-    "date": "2026-12-28",
+    "sessionId": "2026-12-28",
+    "date": "2026-12-29",
     "title": "Employee compensation",
     "minutes": 120,
     "goal": "Separate salary, pension and equity awards. Trace an award from grant through vesting. Explain which date sets the expense.",
@@ -79,7 +82,8 @@
     ]
   },
   {
-    "date": "2026-12-29",
+    "sessionId": "2026-12-29",
+    "date": "2026-12-30",
     "title": "Pensions",
     "minutes": 120,
     "goal": "Build a funded-status bridge. Separate service cost, interest and remeasurement. Redo yesterday’s compensation check from memory.",
@@ -108,7 +112,8 @@
     ]
   },
   {
-    "date": "2026-12-30",
+    "sessionId": "2026-12-30",
+    "date": "2026-12-31",
     "title": "Compensation in valuation",
     "minutes": 120,
     "goal": "Reconcile diluted shares and the expense in a forecast. Explain where a model could count the cost twice.",
@@ -137,7 +142,8 @@
     ]
   },
   {
-    "date": "2026-12-31",
+    "sessionId": "2026-12-31",
+    "date": "2027-01-01",
     "title": "Accounting comparisons",
     "minutes": 120,
     "goal": "Rebuild one acquisition and one pension example with the solutions hidden. Show what changes in operating margin and leverage.",
@@ -166,7 +172,8 @@
     ]
   },
   {
-    "date": "2027-01-01",
+    "sessionId": "2027-01-01",
+    "date": "2027-01-02",
     "title": "First weekly check",
     "minutes": 120,
     "goal": "Give yourself 18 minutes for six retries. Explain each rejected choice. Spend the remaining time rebuilding the two weakest calculations.",
@@ -211,7 +218,8 @@
     ]
   },
   {
-    "date": "2027-01-02",
+    "sessionId": "2027-01-02",
+    "date": "2027-01-03",
     "title": "Foreign currency basics",
     "minutes": 180,
     "goal": "Map local, functional and reporting currencies. Construct a rate table for assets, liabilities, revenue and inventory.",
@@ -240,7 +248,8 @@
     ]
   },
   {
-    "date": "2027-01-03",
+    "sessionId": "2027-01-03",
+    "date": "2027-01-04",
     "title": "Translation mechanics",
     "minutes": 180,
     "goal": "Translate the worked balance sheet by hand. Explain the treatment of highly inflationary operations and where gains and losses go.",
@@ -269,7 +278,8 @@
     ]
   },
   {
-    "date": "2027-01-04",
+    "sessionId": "2027-01-04",
+    "date": "2027-01-05",
     "title": "Tax rates and revenue",
     "minutes": 120,
     "goal": "Reconcile sales growth to volume, price and currency. Show how the geographic mix changes the effective tax rate.",
@@ -298,7 +308,8 @@
     ]
   },
   {
-    "date": "2027-01-05",
+    "sessionId": "2027-01-05",
+    "date": "2027-01-06",
     "title": "Banks and regulation",
     "minutes": 120,
     "goal": "Explain why ordinary industrial ratios can mislead for a bank. Distinguish regulatory capital, liquidity and asset quality.",
@@ -327,7 +338,8 @@
     ]
   },
   {
-    "date": "2027-01-06",
+    "sessionId": "2027-01-06",
+    "date": "2027-01-07",
     "title": "CAMELS analysis",
     "minutes": 120,
     "goal": "Make a six-row CAMELS table with one indicator and one warning sign per row. Revisit the bank comparison.",
@@ -356,7 +368,8 @@
     ]
   },
   {
-    "date": "2027-01-07",
+    "sessionId": "2027-01-07",
+    "date": "2027-01-08",
     "title": "Insurance companies",
     "minutes": 120,
     "goal": "Contrast life and property insurers. Work through underwriting, combined ratios and investment returns.",
@@ -385,7 +398,8 @@
     ]
   },
   {
-    "date": "2027-01-08",
+    "sessionId": "2027-01-08",
+    "date": "2027-01-09",
     "title": "Second weekly check",
     "minutes": 120,
     "goal": "Time six retries in 18 minutes. Rebuild the translation table and explain the bank and insurance ratios you missed.",
@@ -430,7 +444,8 @@
     ]
   },
   {
-    "date": "2027-01-09",
+    "sessionId": "2027-01-09",
+    "date": "2027-01-10",
     "title": "Reporting quality",
     "minutes": 180,
     "goal": "Distinguish reporting quality from economic performance. Trace one aggressive revenue decision through all three statements.",
@@ -459,7 +474,8 @@
     ]
   },
   {
-    "date": "2027-01-10",
+    "sessionId": "2027-01-10",
+    "date": "2027-01-11",
     "title": "Recurring earnings",
     "minutes": 180,
     "goal": "Strip out nonrecurring gains and estimate sustainable earnings. Explain what should revert toward the mean.",
@@ -488,7 +504,8 @@
     ]
   },
   {
-    "date": "2027-01-11",
+    "sessionId": "2027-01-11",
+    "date": "2027-01-12",
     "title": "Cash flow quality",
     "minutes": 120,
     "goal": "Reconcile earnings to operating cash flow. Test whether a receivables change explains the gap.",
@@ -517,7 +534,8 @@
     ]
   },
   {
-    "date": "2027-01-12",
+    "sessionId": "2027-01-12",
+    "date": "2027-01-13",
     "title": "Balance sheet quality",
     "minutes": 120,
     "goal": "Identify one overstated asset, one understated obligation and one risk disclosure. Trace the impact on leverage.",
@@ -546,7 +564,8 @@
     ]
   },
   {
-    "date": "2027-01-13",
+    "sessionId": "2027-01-13",
+    "date": "2027-01-14",
     "title": "Integrated analysis",
     "minutes": 120,
     "goal": "Use a financial statement framework to normalize earnings and adjust the balance sheet. Record assumptions before doing arithmetic.",
@@ -575,7 +594,8 @@
     ]
   },
   {
-    "date": "2027-01-14",
+    "sessionId": "2027-01-14",
+    "date": "2027-01-15",
     "title": "Cross-topic repair",
     "minutes": 120,
     "goal": "Redo four items in 12 minutes. Use remaining time to explain each answer and reproduce one translation and one cash flow example.",
@@ -612,7 +632,8 @@
     ]
   },
   {
-    "date": "2027-01-15",
+    "sessionId": "2027-01-15",
+    "date": "2027-01-16",
     "title": "Financial statements checkpoint",
     "minutes": 120,
     "goal": "Time eight questions in 24 minutes. Revisit every guessed answer and write a one-page reference from memory.",
@@ -665,7 +686,8 @@
     ]
   },
   {
-    "date": "2027-01-16",
+    "sessionId": "2027-01-16",
+    "date": "2027-01-17",
     "title": "Equity valuation framework",
     "minutes": 180,
     "goal": "Match the purpose of each valuation to the model. Explain when market price and estimated intrinsic value diverge.",
@@ -702,7 +724,8 @@
     ]
   },
   {
-    "date": "2027-01-17",
+    "sessionId": "2027-01-17",
+    "date": "2027-01-18",
     "title": "Dividend discount models",
     "minutes": 180,
     "goal": "Draw a dividend timeline. Separate the last dividend from the next one. Solve for implied growth using the quoted price.",
@@ -739,7 +762,8 @@
     ]
   },
   {
-    "date": "2027-01-18",
+    "sessionId": "2027-01-18",
+    "date": "2027-01-19",
     "title": "Growth and value",
     "minutes": 105,
     "goal": "Connect reinvestment, return on equity, justified P/E and the value of growth opportunities.",
@@ -772,7 +796,8 @@
     ]
   },
   {
-    "date": "2027-01-19",
+    "sessionId": "2027-01-19",
+    "date": "2027-01-20",
     "title": "Multistage dividends",
     "minutes": 105,
     "goal": "Build the high-growth and stable periods. Discount terminal value from the correct date and test sensitivity to growth.",
@@ -805,7 +830,8 @@
     ]
   },
   {
-    "date": "2027-01-20",
+    "sessionId": "2027-01-20",
+    "date": "2027-01-21",
     "title": "Free cash flow foundations",
     "minutes": 105,
     "goal": "Derive FCFF and FCFE from net income and cash flow from operations. Match each cash flow with its discount rate.",
@@ -834,7 +860,8 @@
     ]
   },
   {
-    "date": "2027-01-21",
+    "sessionId": "2027-01-21",
+    "date": "2027-01-22",
     "title": "Light Thursday • Quant Finance begins",
     "minutes": 60,
     "goal": "Use one worked example to bridge FCFF to FCFE. Check the sign of net borrowing. Keep the evening free for class.",
@@ -863,7 +890,8 @@
     ]
   },
   {
-    "date": "2027-01-22",
+    "sessionId": "2027-01-22",
+    "date": "2027-01-23",
     "title": "Forecasting free cash flow",
     "minutes": 105,
     "goal": "Forecast reinvestment and debt. Bridge enterprise value to equity value. Explain how leverage affects each cash flow.",
@@ -896,7 +924,8 @@
     ]
   },
   {
-    "date": "2027-01-23",
+    "sessionId": "2027-01-23",
+    "date": "2027-01-24",
     "title": "Multiples and comparables",
     "minutes": 180,
     "goal": "Normalize EPS. Compute justified and observed multiples and explain why trailing and forward P/E differ.",
@@ -933,7 +962,8 @@
     ]
   },
   {
-    "date": "2027-01-24",
+    "sessionId": "2027-01-24",
+    "date": "2027-01-25",
     "title": "Enterprise value",
     "minutes": 180,
     "goal": "Match enterprise and equity numerators to consistent denominators. Choose a peer group and test the influence of an outlier.",
@@ -966,7 +996,8 @@
     ]
   },
   {
-    "date": "2027-01-25",
+    "sessionId": "2027-01-25",
+    "date": "2027-01-26",
     "title": "Residual income",
     "minutes": 105,
     "goal": "Calculate the equity charge and residual income. Reconcile price to book value plus the present value of future residual income.",
@@ -999,7 +1030,8 @@
     ]
   },
   {
-    "date": "2027-01-26",
+    "sessionId": "2027-01-26",
+    "date": "2027-01-27",
     "title": "Residual income assumptions",
     "minutes": 105,
     "goal": "Compare residual income with DDM and FCF. Check clean surplus and how accounting adjustments affect the result.",
@@ -1032,7 +1064,8 @@
     ]
   },
   {
-    "date": "2027-01-27",
+    "sessionId": "2027-01-27",
+    "date": "2027-01-28",
     "title": "Private companies",
     "minutes": 105,
     "goal": "Normalize owner compensation. Estimate a discount rate and distinguish control from marketability adjustments.",
@@ -1069,7 +1102,8 @@
     ]
   },
   {
-    "date": "2027-01-28",
+    "sessionId": "2027-01-28",
+    "date": "2027-01-29",
     "title": "Light Thursday • model selection",
     "minutes": 60,
     "goal": "Time four retries. Explain when each model fails. Review your weakest formula before Quant Finance.",
@@ -1106,7 +1140,8 @@
     ]
   },
   {
-    "date": "2027-01-29",
+    "sessionId": "2027-01-29",
+    "date": "2027-01-30",
     "title": "Equity checkpoint",
     "minutes": 105,
     "goal": "Time eight retries. Reconcile the value of a business using two methods, then correct timing and discount-rate errors.",
@@ -1159,7 +1194,8 @@
     ]
   },
   {
-    "date": "2027-01-30",
+    "sessionId": "2027-01-30",
+    "date": "2027-01-31",
     "title": "Spot, par and forward curves",
     "minutes": 180,
     "goal": "Bootstrap a short spot curve, derive implied forwards and explain what each curve theory assumes.",
@@ -1192,7 +1228,8 @@
     ]
   },
   {
-    "date": "2027-01-31",
+    "sessionId": "2027-01-31",
+    "date": "2027-02-01",
     "title": "Swap curves and spreads",
     "minutes": 180,
     "goal": "Separate swap spreads and short-term spreads. Discount bond cash flows at spot rates and reconcile the price.",
@@ -1225,7 +1262,8 @@
     ]
   },
   {
-    "date": "2027-02-01",
+    "sessionId": "2027-02-01",
+    "date": "2027-02-02",
     "title": "Rate risk and volatility",
     "minutes": 105,
     "goal": "Explain a steepener, a parallel shock and a change in rate volatility. Identify the exposed maturities.",
@@ -1254,7 +1292,8 @@
     ]
   },
   {
-    "date": "2027-02-02",
+    "sessionId": "2027-02-02",
+    "date": "2027-02-03",
     "title": "Arbitrage-free pricing",
     "minutes": 105,
     "goal": "Price a plain bond using spot rates. Sketch a two-step binomial tree and label each short rate.",
@@ -1287,7 +1326,8 @@
     ]
   },
   {
-    "date": "2027-02-03",
+    "sessionId": "2027-02-03",
+    "date": "2027-02-04",
     "title": "Backward induction",
     "minutes": 105,
     "goal": "Calibrate the tree using the example. Reprice the bond from maturity back to today and compare with pathwise valuation.",
@@ -1320,7 +1360,8 @@
     ]
   },
   {
-    "date": "2027-02-04",
+    "sessionId": "2027-02-04",
+    "date": "2027-02-05",
     "title": "Light Thursday • option signs",
     "minutes": 60,
     "goal": "Write the callable and putable bond identities from memory. Identify who owns each option before class.",
@@ -1349,7 +1390,8 @@
     ]
   },
   {
-    "date": "2027-02-05",
+    "sessionId": "2027-02-05",
+    "date": "2027-02-06",
     "title": "Embedded options",
     "minutes": 105,
     "goal": "Price a callable or putable bond at the exercise nodes. Explain how volatility changes the price, OAS and effective duration.",
@@ -1386,7 +1428,8 @@
     ]
   },
   {
-    "date": "2027-02-06",
+    "sessionId": "2027-02-06",
+    "date": "2027-02-07",
     "title": "Mixed rehearsal",
     "minutes": 90,
     "goal": "Time three fresh cases in 36 minutes. Keep all answers on paper until time expires. Use 36 minutes for corrections and 18 minutes for selected repeat problems below. Keep this score separate.",
@@ -1460,7 +1503,8 @@
     ]
   },
   {
-    "date": "2027-02-07",
+    "sessionId": "2027-02-07",
+    "date": "2027-02-08",
     "title": "Timed assessment",
     "minutes": 180,
     "goal": "Allow 132 minutes for 11 unseen cases and 48 minutes for scoring and flagging uncertain answers. Use the assessment below. Save the short problems for later.",
@@ -1538,7 +1582,8 @@
     ]
   },
   {
-    "date": "2027-02-08",
+    "sessionId": "2027-02-08",
+    "date": "2027-02-09",
     "title": "Review the misses",
     "minutes": 90,
     "goal": "Reopen each missed or guessed case. Select your original choices on the publisher page for explanations. Classify the first wrong step. Use the anchor problems below for repair.",
@@ -1560,6 +1605,7 @@
     "sets": []
   },
   {
+    "sessionId": "2027-02-09",
     "date": "2027-02-09",
     "title": "February 9 decision",
     "minutes": 120,

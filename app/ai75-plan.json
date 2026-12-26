@@ -5,8 +5,8 @@
   "timezone": "America/Chicago",
   "calendar": {
     "mode": "preview",
-    "start": "2026-12-26",
-    "finish": "2027-03-10",
+    "start": "2026-12-27",
+    "finish": "2027-03-11",
     "skip": [],
     "activities": [
       {
@@ -14,8 +14,8 @@
         "title": "Data Science Team Skill and SportsDataverse",
         "category": "AI Projects",
         "project": "NCAA Tournament",
-        "start": "2026-12-26",
-        "end": "2026-12-27",
+        "start": "2026-12-27",
+        "end": "2026-12-28",
         "notes": "Days 1–2 • 4h project. Reproduce the picks and check two seasons per division.",
         "completed": false
       },
@@ -24,8 +24,8 @@
         "title": "Women’s models, evaluation and app",
         "category": "AI Projects",
         "project": "NCAA Tournament",
-        "start": "2026-12-28",
-        "end": "2027-01-02",
+        "start": "2026-12-29",
+        "end": "2027-01-03",
         "notes": "Days 3–8 • 10h project. R64, later rounds and host effects feed the women’s comparison.",
         "completed": false
       },
@@ -34,8 +34,8 @@
         "title": "Men’s tiers and round models",
         "category": "AI Projects",
         "project": "NCAA Tournament",
-        "start": "2027-01-03",
-        "end": "2027-01-08",
+        "start": "2027-01-04",
+        "end": "2027-01-09",
         "notes": "Days 9–14 • 10h project. Select primary and simulator candidates using season-forward scores.",
         "completed": false
       },
@@ -44,8 +44,8 @@
         "title": "Summary Page and Matchups Page",
         "category": "AI Projects",
         "project": "NCAA Tournament",
-        "start": "2027-01-09",
-        "end": "2027-01-10",
+        "start": "2027-01-10",
+        "end": "2027-01-11",
         "notes": "Days 15–16 • 4h project. Connect the field and the arcade faceoff to the same primary model.",
         "completed": false
       },
@@ -54,8 +54,8 @@
         "title": "Tournament Simulator",
         "category": "AI Projects",
         "project": "NCAA Tournament",
-        "start": "2027-01-11",
-        "end": "2027-01-12",
+        "start": "2027-01-12",
+        "end": "2027-01-13",
         "notes": "Days 17–18 • 4h project. Validate 76 entrants, expected points, legal picks and locks.",
         "completed": false
       },
@@ -64,8 +64,8 @@
         "title": "Tournament RAG • first scouting card",
         "category": "AI Projects",
         "project": "NCAA Tournament",
-        "start": "2027-01-13",
-        "end": "2027-01-15",
+        "start": "2027-01-14",
+        "end": "2027-01-16",
         "notes": "Days 19–21 • 4h project. Check Drake–Bradley, Missouri and Iowa–Murray State evidence. Open rag/BUILD.md.",
         "completed": false
       },
@@ -74,8 +74,8 @@
         "title": "Tournament RAG • search and evidence tests",
         "category": "AI Projects",
         "project": "NCAA Tournament",
-        "start": "2027-01-16",
-        "end": "2027-01-19",
+        "start": "2027-01-17",
+        "end": "2027-01-20",
         "notes": "Days 22–25 • 8h project. Route questions, run the lexical exercise, compare embeddings and reject misleading sources.",
         "completed": false
       },
@@ -84,8 +84,8 @@
         "title": "Tournament RAG • men’s and women’s briefs",
         "category": "AI Projects",
         "project": "NCAA Tournament",
-        "start": "2027-01-20",
-        "end": "2027-01-22",
+        "start": "2027-01-21",
+        "end": "2027-01-23",
         "notes": "Days 26–28 • 4h project. Compare a cited writer with a template on both matchups.",
         "completed": false
       },
@@ -94,8 +94,8 @@
         "title": "Tournament RAG • app and simulator",
         "category": "AI Projects",
         "project": "NCAA Tournament",
-        "start": "2027-01-23",
-        "end": "2027-01-25",
+        "start": "2027-01-24",
+        "end": "2027-01-26",
         "notes": "Days 29–31 • 6h project. Show evidence in the faceoff and explain an alternate pick. Seal unseen test cases.",
         "completed": false
       },
@@ -104,8 +104,8 @@
         "title": "Tournament RAG • weekly update and release",
         "category": "AI Projects",
         "project": "NCAA Tournament",
-        "start": "2027-01-26",
-        "end": "2027-01-29",
+        "start": "2027-01-27",
+        "end": "2027-01-30",
         "notes": "Days 32–35 • 6h project. Retest changed sources, grade unseen cases and rehearse both fields.",
         "completed": false
       },
@@ -114,8 +114,8 @@
         "title": "Fund • morning P&L and trade reconciliation",
         "category": "AI Projects",
         "project": "Fund Operations",
-        "start": "2027-01-30",
-        "end": "2027-02-05",
+        "start": "2027-01-31",
+        "end": "2027-02-06",
         "notes": "Days 36–42 • 12h project. Trace the $20k difference through two file versions.",
         "completed": false
       },
@@ -124,8 +124,8 @@
         "title": "Fund • financing terms and recovery",
         "category": "AI Projects",
         "project": "Fund Operations",
-        "start": "2027-02-06",
-        "end": "2027-02-12",
+        "start": "2027-02-07",
+        "end": "2027-02-13",
         "notes": "Days 43–49 • 12h project. Verify the $15k excess. Reconcile credits separately.",
         "completed": false
       },
@@ -134,8 +134,8 @@
         "title": "Fund • cash timing and 90% buffer model",
         "category": "AI Projects",
         "project": "Fund Operations",
-        "start": "2027-02-13",
-        "end": "2027-02-19",
+        "start": "2027-02-14",
+        "end": "2027-02-20",
         "notes": "Days 50–56 • 12h project. Separate the intraday funding need from the next-day forecast.",
         "completed": false
       },
@@ -144,8 +144,8 @@
         "title": "Fund • COO briefing and saved replay",
         "category": "AI Projects",
         "project": "Fund Operations",
-        "start": "2027-02-20",
-        "end": "2027-02-21",
+        "start": "2027-02-21",
+        "end": "2027-02-22",
         "notes": "Days 57–58 • 4h project. Freeze the three cases before the study-only dates.",
         "completed": false
       },
@@ -154,8 +154,8 @@
         "title": "Fund RAG • agreements, exceptions and controls",
         "category": "AI Projects",
         "project": "Fund Operations",
-        "start": "2027-02-27",
-        "end": "2027-03-05",
+        "start": "2027-02-28",
+        "end": "2027-03-06",
         "notes": "Days 64–70 • 12h project. Check entitlement, exact terms, numerical support and refusals.",
         "completed": false
       },
@@ -164,17 +164,17 @@
         "title": "Fund • replay and COO demonstration",
         "category": "AI Projects",
         "project": "Fund Operations",
-        "start": "2027-03-06",
-        "end": "2027-03-10",
+        "start": "2027-03-07",
+        "end": "2027-03-11",
         "notes": "Days 71–75 • 8h project. Rebuild and defend the three decisions, forecast and limitations.",
         "completed": false
       }
     ],
-    "note": "75 consecutive learning dates. Schedule project work only on days with a project. No project reminders, reviews or catch-up tasks February 22–26.",
+    "note": "75 consecutive learning dates. Schedule project work only on days with a project. No project reminders, reviews or catch-up tasks February 23–27.",
     "studyOnly": [
       {
-        "start": "2027-02-22",
-        "end": "2027-02-26",
+        "start": "2027-02-23",
+        "end": "2027-02-27",
         "reason": "Florida • course only"
       }
     ]
@@ -298,12 +298,12 @@
     "id": "learn-ai75",
     "name": "AI System Design",
     "author": "75-day applied plan",
-    "start": "2026-12-26",
-    "end": "2027-03-10",
+    "start": "2026-12-27",
+    "end": "2027-03-11",
     "url": "",
     "groups": [
       {
-        "date": "Dec 26",
+        "date": "Dec 27",
         "title": "Day 1 · LLM internals and practice · 1h 55m study",
         "topics": [
           "LLM internals 1/7 (90m)",
@@ -312,7 +312,7 @@
         ]
       },
       {
-        "date": "Dec 27",
+        "date": "Dec 28",
         "title": "Day 2 · Tokenization deep dive and practice · 1h 50m study",
         "topics": [
           "Tokenization deep dive (85m)",
@@ -321,7 +321,7 @@
         ]
       },
       {
-        "date": "Dec 28",
+        "date": "Dec 29",
         "title": "Day 3 · LLM internals · 1h 45m study",
         "topics": [
           "LLM internals 2/7 (90m)",
@@ -329,7 +329,7 @@
         ]
       },
       {
-        "date": "Dec 29",
+        "date": "Dec 30",
         "title": "Day 4 · Attention mechanisms and practice · 1h 55m study",
         "topics": [
           "Attention mechanisms (90m)",
@@ -338,7 +338,7 @@
         ]
       },
       {
-        "date": "Dec 30",
+        "date": "Dec 31",
         "title": "Day 5 · LLM internals · 1h 45m study",
         "topics": [
           "LLM internals 3/7 (90m)",
@@ -346,7 +346,7 @@
         ]
       },
       {
-        "date": "Dec 31",
+        "date": "Jan 1",
         "title": "Day 6 · Transformer architecture · 1h 50m study",
         "topics": [
           "Transformer architecture (95m)",
@@ -354,14 +354,14 @@
         ]
       },
       {
-        "date": "Jan 1",
+        "date": "Jan 2",
         "title": "Day 7 · Foundations review · 45m study",
         "topics": [
           "Review • From memory reconstruct the women's scoring path, then check it against the fold sheet."
         ]
       },
       {
-        "date": "Jan 2",
+        "date": "Jan 3",
         "title": "Day 8 · LLM internals · 1h 45m study",
         "topics": [
           "LLM internals 4/7 (90m)",
@@ -369,7 +369,7 @@
         ]
       },
       {
-        "date": "Jan 3",
+        "date": "Jan 4",
         "title": "Day 9 · Embeddings and vector spaces · 1h 50m study",
         "topics": [
           "Embeddings and vector spaces 1/2 (95m)",
@@ -377,7 +377,7 @@
         ]
       },
       {
-        "date": "Jan 4",
+        "date": "Jan 5",
         "title": "Day 10 · Embeddings and vector spaces and practice · 1h 45m study",
         "topics": [
           "Embeddings and vector spaces 2/2 (20m)",
@@ -386,7 +386,7 @@
         ]
       },
       {
-        "date": "Jan 5",
+        "date": "Jan 6",
         "title": "Day 11 · LLM internals · 1h 50m study",
         "topics": [
           "LLM internals 6/7 (95m)",
@@ -394,7 +394,7 @@
         ]
       },
       {
-        "date": "Jan 6",
+        "date": "Jan 7",
         "title": "Day 12 · Inference pipeline and practice · 1h 50m study",
         "topics": [
           "Inference pipeline (85m)",
@@ -403,7 +403,7 @@
         ]
       },
       {
-        "date": "Jan 7",
+        "date": "Jan 8",
         "title": "Day 13 · LLM internals · 1h 55m study",
         "topics": [
           "LLM internals 7/7 (100m)",
@@ -411,7 +411,7 @@
         ]
       },
       {
-        "date": "Jan 8",
+        "date": "Jan 9",
         "title": "Day 14 · Section review · 45m study",
         "topics": [
           "Quiz • Foundations",
@@ -419,7 +419,7 @@
         ]
       },
       {
-        "date": "Jan 9",
+        "date": "Jan 10",
         "title": "Day 15 · Model taxonomy and practice · 1h 50m study",
         "topics": [
           "Model taxonomy (85m)",
@@ -428,7 +428,7 @@
         ]
       },
       {
-        "date": "Jan 10",
+        "date": "Jan 11",
         "title": "Day 16 · Capability assessment and practice · 2h study",
         "topics": [
           "Capability assessment (65m)",
@@ -437,7 +437,7 @@
         ]
       },
       {
-        "date": "Jan 11",
+        "date": "Jan 12",
         "title": "Day 17 · Pricing and costs · 2h study",
         "topics": [
           "Pricing and costs (105m)",
@@ -445,7 +445,7 @@
         ]
       },
       {
-        "date": "Jan 12",
+        "date": "Jan 13",
         "title": "Day 18 · RAG fundamentals and practice · 1h 50m study",
         "topics": [
           "RAG fundamentals (30m)",
@@ -456,7 +456,7 @@
         ]
       },
       {
-        "date": "Jan 13",
+        "date": "Jan 14",
         "title": "Day 19 · Model selection guide and practice · 1h 55m study",
         "topics": [
           "Model selection guide (90m)",
@@ -465,7 +465,7 @@
         ]
       },
       {
-        "date": "Jan 14",
+        "date": "Jan 15",
         "title": "Day 20 · Prompt engineering fundamentals and practice · 1h 50m study",
         "topics": [
           "Prompt engineering fundamentals (20m)",
@@ -477,7 +477,7 @@
         ]
       },
       {
-        "date": "Jan 15",
+        "date": "Jan 16",
         "title": "Day 21 · Section review · 45m study",
         "topics": [
           "Quiz • Model Landscape",
@@ -485,7 +485,7 @@
         ]
       },
       {
-        "date": "Jan 16",
+        "date": "Jan 17",
         "title": "Day 22 · Chain-of-thought prompting and reasoning and practice · 1h 45m study",
         "topics": [
           "Chain-of-thought prompting and reasoning (15m)",
@@ -496,7 +496,7 @@
         ]
       },
       {
-        "date": "Jan 17",
+        "date": "Jan 18",
         "title": "Day 23 · Chunking strategies and practice · 1h 50m study",
         "topics": [
           "Chunking strategies (20m)",
@@ -507,7 +507,7 @@
         ]
       },
       {
-        "date": "Jan 18",
+        "date": "Jan 19",
         "title": "Day 24 · Reranking strategies and practice · 1h 50m study",
         "topics": [
           "Reranking strategies (25m)",
@@ -517,7 +517,7 @@
         ]
       },
       {
-        "date": "Jan 19",
+        "date": "Jan 20",
         "title": "Day 25 · AI evaluation lab and practice · 1h 55m study",
         "topics": [
           "AI evaluation lab 1/2 (45m)",
@@ -528,7 +528,7 @@
         ]
       },
       {
-        "date": "Jan 20",
+        "date": "Jan 21",
         "title": "Day 26 · Benchmarks and leaderboards and practice · 1h 55m study",
         "topics": [
           "Benchmarks and leaderboards (45m)",
@@ -537,7 +537,7 @@
         ]
       },
       {
-        "date": "Jan 21",
+        "date": "Jan 22",
         "title": "Day 27 · AI evaluation evidence, metrics and releases and practice · 1h 55m study",
         "topics": [
           "AI evaluation evidence, metrics and releases 2/2 (55m)",
@@ -546,7 +546,7 @@
         ]
       },
       {
-        "date": "Jan 22",
+        "date": "Jan 23",
         "title": "Day 28 · Section review · 45m study",
         "topics": [
           "Quiz • Prompting and Context",
@@ -554,7 +554,7 @@
         ]
       },
       {
-        "date": "Jan 23",
+        "date": "Jan 24",
         "title": "Day 29 · Pretraining and practice · 2h study",
         "topics": [
           "Pretraining (20m)",
@@ -566,7 +566,7 @@
         ]
       },
       {
-        "date": "Jan 24",
+        "date": "Jan 25",
         "title": "Day 30 · RLVR and GRPO and practice · 1h 45m study",
         "topics": [
           "RLVR and GRPO (25m)",
@@ -576,7 +576,7 @@
         ]
       },
       {
-        "date": "Jan 25",
+        "date": "Jan 26",
         "title": "Day 31 · Customer-specific distillation pipeline and practice · 1h 50m study",
         "topics": [
           "Customer-specific distillation pipeline (55m)",
@@ -585,7 +585,7 @@
         ]
       },
       {
-        "date": "Jan 26",
+        "date": "Jan 27",
         "title": "Day 32 · Advanced retrieval patterns and practice · 1h 45m study",
         "topics": [
           "Advanced retrieval patterns (20m)",
@@ -596,7 +596,7 @@
         ]
       },
       {
-        "date": "Jan 27",
+        "date": "Jan 28",
         "title": "Day 33 · Multimodal RAG and practice · 1h 55m study",
         "topics": [
           "Multimodal RAG (30m)",
@@ -606,7 +606,7 @@
         ]
       },
       {
-        "date": "Jan 28",
+        "date": "Jan 29",
         "title": "Day 34 · Access control for AI applications and practice · 1h 50m study",
         "topics": [
           "Access control for AI applications (25m)",
@@ -616,7 +616,7 @@
         ]
       },
       {
-        "date": "Jan 29",
+        "date": "Jan 30",
         "title": "Day 35 · Section review · 45m study",
         "topics": [
           "Quiz • Training and Adaptation",
@@ -626,7 +626,7 @@
         ]
       },
       {
-        "date": "Jan 30",
+        "date": "Jan 31",
         "title": "Day 36 · Source-verified financial research assistant and practice · 1h 50m study",
         "topics": [
           "Source-verified financial research assistant (40m)",
@@ -636,7 +636,7 @@
         ]
       },
       {
-        "date": "Jan 31",
+        "date": "Feb 1",
         "title": "Day 37 · Enterprise knowledge assistant case study and practice · 2h study",
         "topics": [
           "Enterprise knowledge assistant case study (40m)",
@@ -646,7 +646,7 @@
         ]
       },
       {
-        "date": "Feb 1",
+        "date": "Feb 2",
         "title": "Day 38 · Agent design, control and verification and practice · 1h 40m study",
         "topics": [
           "Agent design, control and verification (15m)",
@@ -657,7 +657,7 @@
         ]
       },
       {
-        "date": "Feb 2",
+        "date": "Feb 3",
         "title": "Day 39 · Tool use and MCP and practice · 2h study",
         "topics": [
           "Tool use and MCP (35m)",
@@ -668,7 +668,7 @@
         ]
       },
       {
-        "date": "Feb 3",
+        "date": "Feb 4",
         "title": "Day 40 · Agent memory and state and practice · 1h 40m study",
         "topics": [
           "Agent memory and state (35m)",
@@ -678,7 +678,7 @@
         ]
       },
       {
-        "date": "Feb 4",
+        "date": "Feb 5",
         "title": "Day 41 · Long-term memory and practice · 1h 45m study",
         "topics": [
           "Long-term memory (25m)",
@@ -689,7 +689,7 @@
         ]
       },
       {
-        "date": "Feb 5",
+        "date": "Feb 6",
         "title": "Day 42 · Section review · 45m study",
         "topics": [
           "Quiz • Retrieval Systems",
@@ -698,7 +698,7 @@
         ]
       },
       {
-        "date": "Feb 6",
+        "date": "Feb 7",
         "title": "Day 43 · Loop engineering and practice · 1h 50m study",
         "topics": [
           "Loop engineering (35m)",
@@ -708,7 +708,7 @@
         ]
       },
       {
-        "date": "Feb 7",
+        "date": "Feb 8",
         "title": "Day 44 · Multi-agent orchestration and practice · 1h 55m study",
         "topics": [
           "Multi-agent orchestration (30m)",
@@ -719,7 +719,7 @@
         ]
       },
       {
-        "date": "Feb 8",
+        "date": "Feb 9",
         "title": "Day 45 · LangChain deep dive and practice · 1h 45m study",
         "topics": [
           "LangChain deep dive (20m)",
@@ -730,7 +730,7 @@
         ]
       },
       {
-        "date": "Feb 9",
+        "date": "Feb 10",
         "title": "Day 46 · Choosing an AI framework and practice · 1h 55m study",
         "topics": [
           "Choosing an AI framework (30m)",
@@ -740,7 +740,7 @@
         ]
       },
       {
-        "date": "Feb 10",
+        "date": "Feb 11",
         "title": "Day 47 · Tool-use execution models and practice · 1h 45m study",
         "topics": [
           "Tool-use execution models (40m)",
@@ -749,7 +749,7 @@
         ]
       },
       {
-        "date": "Feb 11",
+        "date": "Feb 12",
         "title": "Day 48 · Building tool-use agents and practice · 2h study",
         "topics": [
           "Building tool-use agents (50m)",
@@ -758,7 +758,7 @@
         ]
       },
       {
-        "date": "Feb 12",
+        "date": "Feb 13",
         "title": "Day 49 · Section review · 45m study",
         "topics": [
           "Quiz • Agentic Systems",
@@ -766,7 +766,7 @@
         ]
       },
       {
-        "date": "Feb 13",
+        "date": "Feb 14",
         "title": "Day 50 · Safety and governance for tool use and practice · 1h 55m study",
         "topics": [
           "Safety and governance for tool use (70m)",
@@ -775,7 +775,7 @@
         ]
       },
       {
-        "date": "Feb 14",
+        "date": "Feb 15",
         "title": "Day 51 · OpenClaw and persistent assistants and practice · 2h study",
         "topics": [
           "OpenClaw and persistent assistants (55m)",
@@ -784,7 +784,7 @@
         ]
       },
       {
-        "date": "Feb 15",
+        "date": "Feb 16",
         "title": "Day 52 · Computer-use agents and practice · 1h 40m study",
         "topics": [
           "Computer-use agents (45m)",
@@ -793,7 +793,7 @@
         ]
       },
       {
-        "date": "Feb 16",
+        "date": "Feb 17",
         "title": "Day 53 · Design a conversational support agent and practice · 1h 45m study",
         "topics": [
           "Design a conversational support agent (35m)",
@@ -803,7 +803,7 @@
         ]
       },
       {
-        "date": "Feb 17",
+        "date": "Feb 18",
         "title": "Day 54 · Claude Code workflows and practice · 1h 45m study",
         "topics": [
           "Claude Code workflows (25m)",
@@ -813,7 +813,7 @@
         ]
       },
       {
-        "date": "Feb 18",
+        "date": "Feb 19",
         "title": "Day 55 · Agent for reviewable code changes and practice · 1h 55m study",
         "topics": [
           "Agent for reviewable code changes (35m)",
@@ -823,7 +823,7 @@
         ]
       },
       {
-        "date": "Feb 19",
+        "date": "Feb 20",
         "title": "Day 56 · Section review · 45m study",
         "topics": [
           "Quiz • Frameworks and Tools",
@@ -832,7 +832,7 @@
         ]
       },
       {
-        "date": "Feb 20",
+        "date": "Feb 21",
         "title": "Day 57 · Following an inference request and practice · 1h 55m study",
         "topics": [
           "Following an inference request (20m)",
@@ -844,7 +844,7 @@
         ]
       },
       {
-        "date": "Feb 21",
+        "date": "Feb 22",
         "title": "Day 58 · Serving infrastructure and practice · 1h 50m study",
         "topics": [
           "Serving infrastructure (30m)",
@@ -855,7 +855,7 @@
         ]
       },
       {
-        "date": "Feb 22",
+        "date": "Feb 23",
         "title": "Day 59 · AI cost optimization and practice · 1h 50m study",
         "topics": [
           "AI cost optimization (25m)",
@@ -865,7 +865,7 @@
         ]
       },
       {
-        "date": "Feb 23",
+        "date": "Feb 24",
         "title": "Day 60 · LLM infrastructure and practice · 1h 50m study",
         "topics": [
           "LLM infrastructure (30m)",
@@ -875,7 +875,7 @@
         ]
       },
       {
-        "date": "Feb 24",
+        "date": "Feb 25",
         "title": "Day 61 · AI gateways and model routing and practice · 1h 45m study",
         "topics": [
           "AI gateways and model routing (30m)",
@@ -885,7 +885,7 @@
         ]
       },
       {
-        "date": "Feb 25",
+        "date": "Feb 26",
         "title": "Day 62 · CI/CD for LLM applications and practice · 2h study",
         "topics": [
           "CI/CD for LLM applications (25m)",
@@ -895,7 +895,7 @@
         ]
       },
       {
-        "date": "Feb 26",
+        "date": "Feb 27",
         "title": "Day 63 · Section review · 45m study",
         "topics": [
           "Quiz • Inference Optimization",
@@ -905,7 +905,7 @@
         ]
       },
       {
-        "date": "Feb 27",
+        "date": "Feb 28",
         "title": "Day 64 · Guardrails and practice · 1h 50m study",
         "topics": [
           "Guardrails (35m)",
@@ -915,7 +915,7 @@
         ]
       },
       {
-        "date": "Feb 28",
+        "date": "Mar 1",
         "title": "Day 65 · Content moderation platform and practice · 2h study",
         "topics": [
           "Content moderation platform (40m)",
@@ -927,7 +927,7 @@
         ]
       },
       {
-        "date": "Mar 1",
+        "date": "Mar 2",
         "title": "Day 66 · Real-time voice agents and practice · 1h 55m study",
         "topics": [
           "Real-time voice agents (55m)",
@@ -937,7 +937,7 @@
         ]
       },
       {
-        "date": "Mar 2",
+        "date": "Mar 3",
         "title": "Day 67 · Multimodal generation and practice · 1h 55m study",
         "topics": [
           "Multimodal generation (75m)",
@@ -947,7 +947,7 @@
         ]
       },
       {
-        "date": "Mar 3",
+        "date": "Mar 4",
         "title": "Day 68 · AI design patterns and practice · 2h study",
         "topics": [
           "AI design patterns (35m)",
@@ -958,7 +958,7 @@
         ]
       },
       {
-        "date": "Mar 4",
+        "date": "Mar 5",
         "title": "Day 69 · AI architecture pattern reference and practice · 1h 45m study",
         "topics": [
           "AI architecture pattern reference (50m)",
@@ -967,7 +967,7 @@
         ]
       },
       {
-        "date": "Mar 5",
+        "date": "Mar 6",
         "title": "Day 70 · Section review · 45m study",
         "topics": [
           "Quiz • Case Studies",
@@ -976,7 +976,7 @@
         ]
       },
       {
-        "date": "Mar 6",
+        "date": "Mar 7",
         "title": "Day 71 · AI roles and hiring evidence (November 2026) and practice · 1h 50m study",
         "topics": [
           "AI roles and hiring evidence (November 2026) (45m)",
@@ -985,7 +985,7 @@
         ]
       },
       {
-        "date": "Mar 7",
+        "date": "Mar 8",
         "title": "Day 72 · Interview answer frameworks and practice · 1h 55m study",
         "topics": [
           "Interview answer frameworks (50m)",
@@ -995,7 +995,7 @@
         ]
       },
       {
-        "date": "Mar 8",
+        "date": "Mar 9",
         "title": "Day 73 · Research reading for AI system design and practice · 1h 55m study",
         "topics": [
           "Research reading for AI system design (65m)",
@@ -1004,7 +1004,7 @@
         ]
       },
       {
-        "date": "Mar 9",
+        "date": "Mar 10",
         "title": "Day 74 · Behavioral interviews for engineers and leaders and practice · 1h 50m study",
         "topics": [
           "Behavioral interviews for engineers and leaders (50m)",
@@ -1015,7 +1015,7 @@
         ]
       },
       {
-        "date": "Mar 10",
+        "date": "Mar 11",
         "title": "Day 75 · AI engineering and system design question bank and practice · 1h 45m study",
         "topics": [
           "AI engineering and system design question bank 7/7 (40m)",
@@ -1286,8 +1286,8 @@
         "planned": 955,
         "maximum": 955
       },
-      "review": "Finish the replay by February 21. Learning alone continues through February 26.",
-      "ifBehind": "Resume with the existing cases on February 27.",
+      "review": "Finish the replay by February 22. Learning alone continues through February 27.",
+      "ifBehind": "Resume with the existing cases on February 28.",
       "id": "ai75-w09",
       "name": "Morning briefing and Florida study",
       "activityIds": [
@@ -1361,7 +1361,7 @@
     {
       "id": "ai75-d01",
       "day": 1,
-      "date": "2026-12-26",
+      "date": "2026-12-27",
       "week": 1,
       "project": "NCAA Tournament",
       "type": "build",
@@ -1410,7 +1410,7 @@
     {
       "id": "ai75-d02",
       "day": 2,
-      "date": "2026-12-27",
+      "date": "2026-12-28",
       "week": 1,
       "project": "NCAA Tournament",
       "type": "build",
@@ -1459,7 +1459,7 @@
     {
       "id": "ai75-d03",
       "day": 3,
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "week": 1,
       "project": "NCAA Tournament",
       "type": "build",
@@ -1499,7 +1499,7 @@
     {
       "id": "ai75-d04",
       "day": 4,
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "week": 1,
       "project": "NCAA Tournament",
       "type": "build",
@@ -1548,7 +1548,7 @@
     {
       "id": "ai75-d05",
       "day": 5,
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "week": 1,
       "project": "NCAA Tournament",
       "type": "build",
@@ -1588,7 +1588,7 @@
     {
       "id": "ai75-d06",
       "day": 6,
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "week": 1,
       "project": "NCAA Tournament",
       "type": "build",
@@ -1628,7 +1628,7 @@
     {
       "id": "ai75-d07",
       "day": 7,
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "week": 1,
       "project": "NCAA Tournament",
       "type": "review",
@@ -1658,7 +1658,7 @@
     {
       "id": "ai75-d08",
       "day": 8,
-      "date": "2027-01-02",
+      "date": "2027-01-03",
       "week": 2,
       "project": "NCAA Tournament",
       "type": "build",
@@ -1698,7 +1698,7 @@
     {
       "id": "ai75-d09",
       "day": 9,
-      "date": "2027-01-03",
+      "date": "2027-01-04",
       "week": 2,
       "project": "NCAA Tournament",
       "type": "build",
@@ -1738,7 +1738,7 @@
     {
       "id": "ai75-d10",
       "day": 10,
-      "date": "2027-01-04",
+      "date": "2027-01-05",
       "week": 2,
       "project": "NCAA Tournament",
       "type": "build",
@@ -1787,7 +1787,7 @@
     {
       "id": "ai75-d11",
       "day": 11,
-      "date": "2027-01-05",
+      "date": "2027-01-06",
       "week": 2,
       "project": "NCAA Tournament",
       "type": "build",
@@ -1827,7 +1827,7 @@
     {
       "id": "ai75-d12",
       "day": 12,
-      "date": "2027-01-06",
+      "date": "2027-01-07",
       "week": 2,
       "project": "NCAA Tournament",
       "type": "build",
@@ -1876,7 +1876,7 @@
     {
       "id": "ai75-d13",
       "day": 13,
-      "date": "2027-01-07",
+      "date": "2027-01-08",
       "week": 2,
       "project": "NCAA Tournament",
       "type": "build",
@@ -1916,7 +1916,7 @@
     {
       "id": "ai75-d14",
       "day": 14,
-      "date": "2027-01-08",
+      "date": "2027-01-09",
       "week": 2,
       "project": "NCAA Tournament",
       "type": "review",
@@ -1949,7 +1949,7 @@
     {
       "id": "ai75-d15",
       "day": 15,
-      "date": "2027-01-09",
+      "date": "2027-01-10",
       "week": 3,
       "project": "NCAA Tournament",
       "type": "build",
@@ -1998,7 +1998,7 @@
     {
       "id": "ai75-d16",
       "day": 16,
-      "date": "2027-01-10",
+      "date": "2027-01-11",
       "week": 3,
       "project": "NCAA Tournament",
       "type": "build",
@@ -2047,7 +2047,7 @@
     {
       "id": "ai75-d17",
       "day": 17,
-      "date": "2027-01-11",
+      "date": "2027-01-12",
       "week": 3,
       "project": "NCAA Tournament",
       "type": "build",
@@ -2087,7 +2087,7 @@
     {
       "id": "ai75-d18",
       "day": 18,
-      "date": "2027-01-12",
+      "date": "2027-01-13",
       "week": 3,
       "project": "NCAA Tournament",
       "type": "build",
@@ -2154,7 +2154,7 @@
     {
       "id": "ai75-d19",
       "day": 19,
-      "date": "2027-01-13",
+      "date": "2027-01-14",
       "week": 3,
       "project": "NCAA Tournament",
       "type": "build",
@@ -2204,7 +2204,7 @@
     {
       "id": "ai75-d20",
       "day": 20,
-      "date": "2027-01-14",
+      "date": "2027-01-15",
       "week": 3,
       "project": "NCAA Tournament",
       "type": "build",
@@ -2281,7 +2281,7 @@
     {
       "id": "ai75-d21",
       "day": 21,
-      "date": "2027-01-15",
+      "date": "2027-01-16",
       "week": 3,
       "project": "NCAA Tournament",
       "type": "review",
@@ -2315,7 +2315,7 @@
     {
       "id": "ai75-d22",
       "day": 22,
-      "date": "2027-01-16",
+      "date": "2027-01-17",
       "week": 4,
       "project": "NCAA Tournament",
       "type": "build",
@@ -2383,7 +2383,7 @@
     {
       "id": "ai75-d23",
       "day": 23,
-      "date": "2027-01-17",
+      "date": "2027-01-18",
       "week": 4,
       "project": "NCAA Tournament",
       "type": "build",
@@ -2451,7 +2451,7 @@
     {
       "id": "ai75-d24",
       "day": 24,
-      "date": "2027-01-18",
+      "date": "2027-01-19",
       "week": 4,
       "project": "NCAA Tournament",
       "type": "build",
@@ -2510,7 +2510,7 @@
     {
       "id": "ai75-d25",
       "day": 25,
-      "date": "2027-01-19",
+      "date": "2027-01-20",
       "week": 4,
       "project": "NCAA Tournament",
       "type": "build",
@@ -2578,7 +2578,7 @@
     {
       "id": "ai75-d26",
       "day": 26,
-      "date": "2027-01-20",
+      "date": "2027-01-21",
       "week": 4,
       "project": "NCAA Tournament",
       "type": "build",
@@ -2628,7 +2628,7 @@
     {
       "id": "ai75-d27",
       "day": 27,
-      "date": "2027-01-21",
+      "date": "2027-01-22",
       "week": 4,
       "project": "NCAA Tournament",
       "type": "build",
@@ -2678,7 +2678,7 @@
     {
       "id": "ai75-d28",
       "day": 28,
-      "date": "2027-01-22",
+      "date": "2027-01-23",
       "week": 4,
       "project": "NCAA Tournament",
       "type": "review",
@@ -2712,7 +2712,7 @@
     {
       "id": "ai75-d29",
       "day": 29,
-      "date": "2027-01-23",
+      "date": "2027-01-24",
       "week": 5,
       "project": "NCAA Tournament",
       "type": "build",
@@ -2789,7 +2789,7 @@
     {
       "id": "ai75-d30",
       "day": 30,
-      "date": "2027-01-24",
+      "date": "2027-01-25",
       "week": 5,
       "project": "NCAA Tournament",
       "type": "build",
@@ -2848,7 +2848,7 @@
     {
       "id": "ai75-d31",
       "day": 31,
-      "date": "2027-01-25",
+      "date": "2027-01-26",
       "week": 5,
       "project": "NCAA Tournament",
       "type": "build",
@@ -2898,7 +2898,7 @@
     {
       "id": "ai75-d32",
       "day": 32,
-      "date": "2027-01-26",
+      "date": "2027-01-27",
       "week": 5,
       "project": "NCAA Tournament",
       "type": "build",
@@ -2966,7 +2966,7 @@
     {
       "id": "ai75-d33",
       "day": 33,
-      "date": "2027-01-27",
+      "date": "2027-01-28",
       "week": 5,
       "project": "NCAA Tournament",
       "type": "build",
@@ -3025,7 +3025,7 @@
     {
       "id": "ai75-d34",
       "day": 34,
-      "date": "2027-01-28",
+      "date": "2027-01-29",
       "week": 5,
       "project": "NCAA Tournament",
       "type": "build",
@@ -3084,7 +3084,7 @@
     {
       "id": "ai75-d35",
       "day": 35,
-      "date": "2027-01-29",
+      "date": "2027-01-30",
       "week": 5,
       "project": "NCAA Tournament",
       "type": "review",
@@ -3122,7 +3122,7 @@
     {
       "id": "ai75-d36",
       "day": 36,
-      "date": "2027-01-30",
+      "date": "2027-01-31",
       "week": 6,
       "project": "Fund Operations",
       "type": "build",
@@ -3180,7 +3180,7 @@
     {
       "id": "ai75-d37",
       "day": 37,
-      "date": "2027-01-31",
+      "date": "2027-02-01",
       "week": 6,
       "project": "Fund Operations",
       "type": "build",
@@ -3238,7 +3238,7 @@
     {
       "id": "ai75-d38",
       "day": 38,
-      "date": "2027-02-01",
+      "date": "2027-02-02",
       "week": 6,
       "project": "Fund Operations",
       "type": "build",
@@ -3305,7 +3305,7 @@
     {
       "id": "ai75-d39",
       "day": 39,
-      "date": "2027-02-02",
+      "date": "2027-02-03",
       "week": 6,
       "project": "Fund Operations",
       "type": "build",
@@ -3372,7 +3372,7 @@
     {
       "id": "ai75-d40",
       "day": 40,
-      "date": "2027-02-03",
+      "date": "2027-02-04",
       "week": 6,
       "project": "Fund Operations",
       "type": "build",
@@ -3430,7 +3430,7 @@
     {
       "id": "ai75-d41",
       "day": 41,
-      "date": "2027-02-04",
+      "date": "2027-02-05",
       "week": 6,
       "project": "Fund Operations",
       "type": "build",
@@ -3497,7 +3497,7 @@
     {
       "id": "ai75-d42",
       "day": 42,
-      "date": "2027-02-05",
+      "date": "2027-02-06",
       "week": 6,
       "project": "Fund Operations",
       "type": "review",
@@ -3532,7 +3532,7 @@
     {
       "id": "ai75-d43",
       "day": 43,
-      "date": "2027-02-06",
+      "date": "2027-02-07",
       "week": 7,
       "project": "Fund Operations",
       "type": "build",
@@ -3590,7 +3590,7 @@
     {
       "id": "ai75-d44",
       "day": 44,
-      "date": "2027-02-07",
+      "date": "2027-02-08",
       "week": 7,
       "project": "Fund Operations",
       "type": "build",
@@ -3657,7 +3657,7 @@
     {
       "id": "ai75-d45",
       "day": 45,
-      "date": "2027-02-08",
+      "date": "2027-02-09",
       "week": 7,
       "project": "Fund Operations",
       "type": "build",
@@ -3724,7 +3724,7 @@
     {
       "id": "ai75-d46",
       "day": 46,
-      "date": "2027-02-09",
+      "date": "2027-02-10",
       "week": 7,
       "project": "Fund Operations",
       "type": "build",
@@ -3782,7 +3782,7 @@
     {
       "id": "ai75-d47",
       "day": 47,
-      "date": "2027-02-10",
+      "date": "2027-02-11",
       "week": 7,
       "project": "Fund Operations",
       "type": "build",
@@ -3831,7 +3831,7 @@
     {
       "id": "ai75-d48",
       "day": 48,
-      "date": "2027-02-11",
+      "date": "2027-02-12",
       "week": 7,
       "project": "Fund Operations",
       "type": "build",
@@ -3880,7 +3880,7 @@
     {
       "id": "ai75-d49",
       "day": 49,
-      "date": "2027-02-12",
+      "date": "2027-02-13",
       "week": 7,
       "project": "Fund Operations",
       "type": "review",
@@ -3913,7 +3913,7 @@
     {
       "id": "ai75-d50",
       "day": 50,
-      "date": "2027-02-13",
+      "date": "2027-02-14",
       "week": 8,
       "project": "Fund Operations",
       "type": "build",
@@ -3962,7 +3962,7 @@
     {
       "id": "ai75-d51",
       "day": 51,
-      "date": "2027-02-14",
+      "date": "2027-02-15",
       "week": 8,
       "project": "Fund Operations",
       "type": "build",
@@ -4011,7 +4011,7 @@
     {
       "id": "ai75-d52",
       "day": 52,
-      "date": "2027-02-15",
+      "date": "2027-02-16",
       "week": 8,
       "project": "Fund Operations",
       "type": "build",
@@ -4060,7 +4060,7 @@
     {
       "id": "ai75-d53",
       "day": 53,
-      "date": "2027-02-16",
+      "date": "2027-02-17",
       "week": 8,
       "project": "Fund Operations",
       "type": "build",
@@ -4118,7 +4118,7 @@
     {
       "id": "ai75-d54",
       "day": 54,
-      "date": "2027-02-17",
+      "date": "2027-02-18",
       "week": 8,
       "project": "Fund Operations",
       "type": "build",
@@ -4176,7 +4176,7 @@
     {
       "id": "ai75-d55",
       "day": 55,
-      "date": "2027-02-18",
+      "date": "2027-02-19",
       "week": 8,
       "project": "Fund Operations",
       "type": "build",
@@ -4234,7 +4234,7 @@
     {
       "id": "ai75-d56",
       "day": 56,
-      "date": "2027-02-19",
+      "date": "2027-02-20",
       "week": 8,
       "project": "Fund Operations",
       "type": "review",
@@ -4269,7 +4269,7 @@
     {
       "id": "ai75-d57",
       "day": 57,
-      "date": "2027-02-20",
+      "date": "2027-02-21",
       "week": 9,
       "project": "Fund Operations",
       "type": "build",
@@ -4345,7 +4345,7 @@
     {
       "id": "ai75-d58",
       "day": 58,
-      "date": "2027-02-21",
+      "date": "2027-02-22",
       "week": 9,
       "project": "Fund Operations",
       "type": "build",
@@ -4386,7 +4386,7 @@
       ],
       "quizzes": [],
       "practice": "Explain how to rerun a batch without duplicating results.",
-      "work": "Run the morning view from a clean directory, record checksums, timings and known gaps. Write a short resumption note pointing to one stale mark, one fee case, one cash path and the frozen forecast. Freeze until February 27.",
+      "work": "Run the morning view from a clean directory, record checksums, timings and known gaps. Write a short resumption note pointing to one stale mark, one fee case, one cash path and the frozen forecast. Freeze until February 28.",
       "doneWhen": "The three drilldowns resolve and the note contains the first post-trip step. No work is assigned during the five study-only days.",
       "minutes": {
         "lessons": 95,
@@ -4412,7 +4412,7 @@
     {
       "id": "ai75-d59",
       "day": 59,
-      "date": "2027-02-22",
+      "date": "2027-02-23",
       "week": 9,
       "project": null,
       "type": "study-only",
@@ -4468,7 +4468,7 @@
     {
       "id": "ai75-d60",
       "day": 60,
-      "date": "2027-02-23",
+      "date": "2027-02-24",
       "week": 9,
       "project": null,
       "type": "study-only",
@@ -4524,7 +4524,7 @@
     {
       "id": "ai75-d61",
       "day": 61,
-      "date": "2027-02-24",
+      "date": "2027-02-25",
       "week": 9,
       "project": null,
       "type": "study-only",
@@ -4580,7 +4580,7 @@
     {
       "id": "ai75-d62",
       "day": 62,
-      "date": "2027-02-25",
+      "date": "2027-02-26",
       "week": 9,
       "project": null,
       "type": "study-only",
@@ -4636,7 +4636,7 @@
     {
       "id": "ai75-d63",
       "day": 63,
-      "date": "2027-02-26",
+      "date": "2027-02-27",
       "week": 9,
       "project": null,
       "type": "study-only",
@@ -4671,7 +4671,7 @@
     {
       "id": "ai75-d64",
       "day": 64,
-      "date": "2027-02-27",
+      "date": "2027-02-28",
       "week": 10,
       "project": "Fund Operations",
       "type": "build",
@@ -4729,7 +4729,7 @@
     {
       "id": "ai75-d65",
       "day": 65,
-      "date": "2027-02-28",
+      "date": "2027-03-01",
       "week": 10,
       "project": "Fund Operations",
       "type": "build",
@@ -4799,7 +4799,7 @@
     {
       "id": "ai75-d66",
       "day": 66,
-      "date": "2027-03-01",
+      "date": "2027-03-02",
       "week": 10,
       "project": "Fund Operations",
       "type": "build",
@@ -4851,7 +4851,7 @@
     {
       "id": "ai75-d67",
       "day": 67,
-      "date": "2027-03-02",
+      "date": "2027-03-03",
       "week": 10,
       "project": "Fund Operations",
       "type": "build",
@@ -4903,7 +4903,7 @@
     {
       "id": "ai75-d68",
       "day": 68,
-      "date": "2027-03-03",
+      "date": "2027-03-04",
       "week": 10,
       "project": "Fund Operations",
       "type": "build",
@@ -4964,7 +4964,7 @@
     {
       "id": "ai75-d69",
       "day": 69,
-      "date": "2027-03-04",
+      "date": "2027-03-05",
       "week": 10,
       "project": "Fund Operations",
       "type": "build",
@@ -5013,7 +5013,7 @@
     {
       "id": "ai75-d70",
       "day": 70,
-      "date": "2027-03-05",
+      "date": "2027-03-06",
       "week": 10,
       "project": "Fund Operations",
       "type": "review",
@@ -5048,7 +5048,7 @@
     {
       "id": "ai75-d71",
       "day": 71,
-      "date": "2027-03-06",
+      "date": "2027-03-07",
       "week": 11,
       "project": "Fund Operations",
       "type": "build",
@@ -5097,7 +5097,7 @@
     {
       "id": "ai75-d72",
       "day": 72,
-      "date": "2027-03-07",
+      "date": "2027-03-08",
       "week": 11,
       "project": "Fund Operations",
       "type": "build",
@@ -5155,7 +5155,7 @@
     {
       "id": "ai75-d73",
       "day": 73,
-      "date": "2027-03-08",
+      "date": "2027-03-09",
       "week": 11,
       "project": "Fund Operations",
       "type": "build",
@@ -5204,7 +5204,7 @@
     {
       "id": "ai75-d74",
       "day": 74,
-      "date": "2027-03-09",
+      "date": "2027-03-10",
       "week": 11,
       "project": "Fund Operations",
       "type": "review",
@@ -5265,7 +5265,7 @@
     {
       "id": "ai75-d75",
       "day": 75,
-      "date": "2027-03-10",
+      "date": "2027-03-11",
       "week": 11,
       "project": "Fund Operations",
       "type": "build",
