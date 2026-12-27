@@ -2,7 +2,7 @@
 import { useState, useEffect } from 'react';
 import type plan from './plan.json';
 
-// Keep each original session ID for saved cards, case files and attempts. Two sessions now share Feb 9.
+// Keep each original session ID for saved cards, case files and attempts. Session dates may coincide on Feb 7 and Feb 9.
 type Day = (typeof plan)[number];
 type Attempt = { picks: string; start?: number; submitted?: number };
 type RecordBook = {
@@ -26,7 +26,8 @@ export default function Practice({
   days: Day[];
   nextDate?: string;
 }) {
-  const [index, select] = useState(days.length - 1);
+  // On a shared date, start with the first session in study order.
+  const [index, select] = useState(() => days.findIndex(d => d.date === days[days.length - 1].date));
   const [book, save] = useState<RecordBook>({
     ratings: {},
     attempts: {},
@@ -70,7 +71,7 @@ export default function Practice({
       </div>
       <div className="cfahead">
         <div>
-          <small>DEC 27 – FEB 9 · CHICAGO</small>
+          <small>DEC 28 – FEB 9 · CHICAGO</small>
           <h1>Study room</h1>
         </div>
         <strong>{days.length} / 46 sessions available</strong>
@@ -84,7 +85,7 @@ export default function Practice({
       {!day ? (
         <div className="cfapanel">
           <small>FIRST SESSION</small>
-          <h2>Opens December 27, 2026</h2>
+          <h2>Opens December 28, 2026</h2>
           <p>
             Return at midnight Chicago time for the first flashcard, practice
             problems and case.
@@ -109,6 +110,14 @@ export default function Practice({
                 </option>
               ))}
             </select>
+            {days[42] && (index === 41 || index === 42) && (
+              <button onClick={() => {
+                select(index === 41 ? 42 : 41);
+                switchTab('Session');
+              }}>
+                Feb 7 · {days[index === 41 ? 42 : 41].title}
+              </button>
+            )}
             {days[45] && index >= 44 && (
               <button onClick={() => {
                 select(index === 45 ? 44 : 45);

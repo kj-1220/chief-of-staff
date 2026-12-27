@@ -1,7 +1,7 @@
 'use client';
 
 import {useEffect, useRef} from 'react';
-import {cardio, strength, trainingDay} from './workout-plan';
+import {cardio, strength, combined, longClean, trainingDay} from './workout-plan';
 import {fmt, type Activity} from './data';
 import {duration, sectionsFor, type Section} from './full-checklist';
 import {cleanTasks} from './full-checklist-clean';
@@ -75,7 +75,8 @@ export default function FullChecklistDialog({activity, onCheck, onClose, agenda}
           const row = rows[name];
           let task = row?.task;
           if (name === strength) task = activity.workout?.name ?? task;
-          if (name === cardio) task = training?.plan.title ?? task;
+          if (name === cardio) task = training?.plan?.title ?? task;
+          if (name === combined) task = longClean;
           if (name === 'Clean') task = cleanTasks[activity.start] ?? task;
           if (name === 'AI Project') task = aiProjectTasks[activity.start] ?? 'No task assigned';
           if (name === 'AI Learn') task = aiLearnTasks[activity.start] ?? task;
@@ -84,7 +85,7 @@ export default function FullChecklistDialog({activity, onCheck, onClose, agenda}
               aria-label={'Complete ' + name} onChange={event => onCheck(name, event.target.checked)} /></label></td>
             <th scope="row">{name}</th>
             <td className="checklist-task">
-              {name === cardio && training ? (
+              {name === cardio && training?.plan ? (
                 <details>
                   <summary style={{cursor:'pointer'}}>{task}</summary>
                   <ol style={{paddingLeft:'1.3em',margin:'6px 0'}}>

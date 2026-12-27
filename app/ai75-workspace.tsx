@@ -91,7 +91,7 @@ export function PlanHistory({activities}:{activities:Activity[]}) {
     return row?.done||row?.task?[{a,name,row}]:[];
   }));
   return <div className="plan-detail"><p>{fmt(plan.calendar.start)} – {fmt(plan.calendar.finish)} · 75 study days · 60 builds · 10 reviews · 248 planned hours</p>
-    <p>Feb 23–27 is reserved for study. Mar 10 includes two optional hours.</p>
+    <p>Feb 24–28 is reserved for study. Mar 11 includes two optional hours.</p>
     <h3>Earlier calendar entries ({old.length})</h3>{old.map(a=><p key={a.id}><strong>{a.title}</strong> · {fmt(a.start)} – {fmt(a.end)}{a.completed?' · Completed':''}{a.notes&&<><br/>{a.notes}</>}</p>)}
     <h3>Earlier AI checklist records ({checks.length})</h3>{checks.map(({a,name,row})=><p key={a.id+name}>{fmt(a.start)} · {name} · {row.task || 'Earlier assignment'}{row.done?' · Completed':''}</p>)}
     <p>Earlier entries keep their saved notes and checks. Revised assignments track completion by task and lesson identity.</p><Reference file="75-Day-Work-Plan.pdf"/></div>;

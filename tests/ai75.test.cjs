@@ -15,14 +15,14 @@ const {add} = require('../app/data.ts');
 test('each day has one agenda with the scheduled workload and lesson identity', () => {
   const days = plan.days;
   assert.equal(days.length, 75);
-  assert.deepEqual(days.map(d => d.date), days.map((_, i) => add('2026-12-27', i)));
+  assert.deepEqual(days.map(d => d.date), days.map((_, i) => add('2026-12-28', i)));
   assert.equal(new Set(days.flatMap(d=>d.lessons.map(l=>l.lesson))).size,149);
   assert.equal(days.flatMap(d=>d.quizzes).length,22);
   assert.equal(scheduledItems.filter(d=>d.type==='build').length,60);
   assert.equal(days.filter(d=>d.type==='review').length,10);
   assert.equal(scheduledItems.reduce((n,d)=>n+d.minutes.planned,0),14880);
-  assert.deepEqual(days.filter(d=>d.minutes.optional).map(d=>[d.date,d.minutes.optional]),[['2027-03-10',120]]);
-  assert.deepEqual(days.filter(d=>!d.project).map(d=>d.date),['2026-12-27',...Array.from({length:5},(_,i)=>add('2027-02-23',i))]);
+  assert.deepEqual(days.filter(d=>d.minutes.optional).map(d=>[d.date,d.minutes.optional]),[['2027-03-11',120]]);
+  assert.deepEqual(days.filter(d=>!d.project).map(d=>d.date),['2026-12-28',...Array.from({length:5},(_,i)=>add('2027-02-24',i))]);
   for(const [i,d] of days.entries()){
     assert.equal(d.checklistKeys.length,plan.course.groups[i].topics.length);
     assert.equal(d.minutes.planned,d.minutes.study+d.minutes.project);
@@ -66,12 +66,12 @@ test('each day matches its course label, milestone and 75Hard checklist', () => 
   }
 });
 
-test('the Feb 13 skill is separate from Day 1 lessons and the Feb 13 quiz and review', () => {
+test('the Feb 14 skill is separate from Day 1 lessons and the Feb 14 quiz and review', () => {
   const {dayById,dayByDate} = require('../app/ai75.ts');
   const first = dayById.get('ai75-d01');
   const skill = dayById.get('ai75-ds-team');
-  const review = dayByDate.get('2027-02-13');
-  assert.equal(first.date,'2026-12-27');
+  const review = dayByDate.get('2027-02-14');
+  assert.equal(first.date,'2026-12-28');
   assert.deepEqual(first.lessons.map(l=>l.lesson),[1,143]);
   assert.equal(first.minutes.planned,115);
   assert.deepEqual(dayKeys(first),first.checklistKeys);
@@ -84,7 +84,7 @@ test('the Feb 13 skill is separate from Day 1 lessons and the Feb 13 quiz and re
   assert.deepEqual(dayKeys(review),[...keysFor(review),workKey(skill)]);
   const rows = calendarDays({[workKey(skill)]:true});
   assert.deepEqual(rows.filter(a=>a.title.includes('Data Science Team Skill')).map(a=>[a.start,a.end,a.completed]),
-    [['2027-02-13','2027-02-13',true]]);
+    [['2027-02-14','2027-02-14',true]]);
   assert.deepEqual(rows.filter(a=>a.start===review.date).map(a=>a.id),[review.id,skill.id]);
   assert.equal(rows.find(a=>a.id===review.id).completed,false);
   assert.equal(rows.find(a=>a.id===first.id).completed,false);

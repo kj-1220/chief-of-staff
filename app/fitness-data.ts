@@ -12,7 +12,7 @@ export const programs:Record<string,Workout[]>={
  workout('Push B',[['Incline Press',4,'8-10',90],['Shoulder Press',4,'8-10',90],['Cable Fly',4,'10-15',70],['Lateral Raise',4,'12-15',70],['Overhead Rope Extension',4,'10-15',70],['Reverse Crunch',4,'12-15',70]]),
  workout('Pull B',[['Chest Supported Row',4,'8-10',90],['Close Grip Lat Pulldown',4,'8-10',90],['Face Pull',4,'12-15',70],['Preacher Curl',4,'10-12',70],['Shrug',4,'10-15',70],['Hammer Curl',4,'10-12',70]]),
  workout('Legs B',[['High Squat',4,'8-12',90],['Glute Bridge',4,'8-12',90],['Glute Ham',4,'10-15',70],['Leg Extension',4,'12-15',70],['Calf Raise',4,'12-15',70],['Cable Side Leg Raise',4,'12-15',70]]),
- ...['Florida Push','Florida Pull','Florida Legs'].map(name => ({name, exercises: []}))],
+ {name:'Long Clean',exercises:[]}],
  'fitness-3':[
  workout('Push A',[['Incline Press',3,'8-12',90],['Leg Press',3,'10-12',90],['Shoulder Press',3,'8-12',90],['Cable Fly',2,'12-15',60],['Cable Lateral Raise',3,'12-15',60],['Rope Tricep Pushdown',2,'10-15',60],['Calf Raise',2,'10-15',60],['Bosu Ball Crunch',2,'10-15',60]]),
  workout('Pull A',[['Deadlift',3,'8-12',90],['Lat Pulldown',3,'8-12',90],['Chest Supported Row',3,'8-12',90],['Glute Bridge',2,'10-15',90],['Delt Fly',3,'12-15',60],['Incline Curl',2,'10-15',60],['Cable Crunch',2,'10-15',60],['Single-Arm Lat Pulldown',2,'10-12',90,'single-arm-lat']]),

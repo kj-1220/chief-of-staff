@@ -13,8 +13,8 @@ test('CFA study dates and content match the 46-session plan', () => {
       day.sessionId,
       new Date(Date.UTC(2026, 11, 26 + i)).toISOString().slice(0, 10),
     );
-    assert.equal(day.date, i === 45 ? '2027-02-09' :
-      new Date(Date.UTC(2026, 11, 27 + i)).toISOString().slice(0, 10));
+    assert.equal(day.date, i >= 42 ? ['2027-02-07','2027-02-08','2027-02-09','2027-02-09'][i-42] :
+      new Date(Date.UTC(2026, 11, 28 + i)).toISOString().slice(0, 10));
     assert.equal(day.cards.length, i < 42 ? 1 : 0);
     assert.equal(
       day.sets.length,

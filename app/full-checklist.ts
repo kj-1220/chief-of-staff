@@ -1,5 +1,6 @@
-import {strength, cardio, sessionMinutes, trainingDay} from './workout-plan';
-import {add, days, originalFitnessPhases, fitnessPhases, version5Phases, type Activity} from './data';
+import {strength, cardio, combined, combinedMinutes, longClean, fullWorkoutName,
+  sessionMinutes, trainingDay, cardioFor, splitNotes} from './workout-plan';
+import {add, days, originalFitnessPhases, fitnessPhases, type Activity} from './data';
 import {cleanTasks} from './full-checklist-clean';
 import {applyFitnessSchedule} from './fitness-schedule';
 import {aiProjectTasks} from './full-checklist-ai-project';
@@ -21,8 +22,9 @@ const sessions = [
   {name: strength, minutes: sessionMinutes, fixed: false, moved: false},
   {name: cardio, minutes: sessionMinutes, fixed: false, moved: false},
 ] as const;
+const sunday = {name: combined, minutes: combinedMinutes, fixed: false, moved: false} as const;
 const legacySections = [...agendaRows, {name:'Fitness', moved:false}, ...routineRows] as const;
-const sections = [...agendaRows, ...sessions, ...routineRows] as const;
+const sections = [...agendaRows, ...sessions, sunday, ...routineRows] as const;
 export type Section = typeof sections[number]['name'];
 type Row = {task?: string; done?: boolean};
 export type FullChecklist = Partial<Record<Section | 'Fitness', Row>>;
@@ -33,8 +35,10 @@ export function duration(minutes: number) {
 
 function included(activity: Activity, separateAgenda: boolean) {
   // The older migrations below still use the previous calendar for their lookups.
-  const date = activity.dailyScheduleVersion === 6 ? activity.start : add(activity.start, 1);
-  return (section: typeof legacySections[number] | typeof sessions[number]) => {
+  const date = add(activity.start, shiftDays(activity.dailyScheduleVersion));
+  return (section: typeof legacySections[number] | typeof sections[number]) => {
+    if (section.name === combined) return activity.workout?.name === longClean;
+    if ((section.name === strength || section.name === cardio) && activity.workout?.name === longClean) return false;
     if (separateAgenda && (section.name === 'AI Project' || section.name === 'AI Learn')) return false;
     if (section.moved) return !!aiLearnTasks[date];
     if (section.name === 'Clean' && (activity.dailyScheduleVersion ?? 0) >= 5) return !!cleanTasks[date];
@@ -54,30 +58,56 @@ export function isComplete(activity: Activity, checklist: FullChecklist, separat
     checklist[name]?.done ?? ((name === strength || name === cardio) && checklist.Fitness?.done));
 }
 
-// Move each existing full-challenge row once. Retain the entire record, including
-// independent strength/cardio checks and any notes saved in this browser.
+// The legacy checklist hosts were created on Dec 26 (v5) or Dec 27 (v6).
+// Rebase them by challenge day, including all the overlapping calendar dates.
+function shiftDays(version: Activity['dailyScheduleVersion']) {
+  return version === 7 ? 0 : version === 6 ? 1 : 2;
+}
+
 function moveFullChallenge(a: Activity): Activity {
   const phase = fitnessPhases[0];
   if (a.id === phase.id) return {...a, start: phase.start, end: phase.end};
-  if (a.dailyScheduleVersion !== 5 || !a.id.startsWith('75hard-full:') ||
-      a.start < version5Phases[0].start || a.start > version5Phases[0].end) return a;
-  const start = add(a.start, 1);
-  return {...a, id: '75hard-full:' + start, start, end: start, dailyScheduleVersion: 6};
+  if (!a.id.startsWith('75hard-full:') ||
+      (a.dailyScheduleVersion !== 5 && a.dailyScheduleVersion !== 6)) return a;
+  const start = add(a.start, shiftDays(a.dailyScheduleVersion));
+  if (start < phase.start || start > phase.end) return a;
+  const moved: Activity = {...a, id: '75hard-full:' + start, start, end: start, dailyScheduleVersion: 7};
+  const day = days(phase.start, start) + 1;
+  const name = fullWorkoutName(day);
+  if (a.workout) {
+    const original = 'Day ' + day + ' of 75 · ' + a.workout.name;
+    // Regenerate only the app's own previous descriptions. Keep personal notes.
+    if (a.notes === original || a.notes === original + '\nCardio · ' + a.workout.cardio ||
+        a.notes === splitNotes(original, cardioFor(phase.id, day), a.workout.name)) {
+      moved.notes = '';
+    }
+  }
+  moved.workout = {phaseId: phase.id, name};
+  return moved;
 }
 
 export function loadFullChecklists(activities: Activity[]): Activity[] {
   return loadLegacyChecklists(activities).map(moveFullChallenge).map(a => {
     const training = trainingDay(a);
     if (!training || !a.workout) return a;
-    // A single check used to cover both workouts. Never overwrite a split check.
     const {Fitness: old, ...checklist} = a.checklist ?? {};
     const done = old?.done ?? a.completed;
-    checklist[strength] ??= {done};
-    checklist[cardio] ??= {done};
+    if (training.name === longClean) {
+      // A partial pair should never check off an entire 90-minute session.
+      const complete = (checklist[strength]?.done ?? done) && (checklist[cardio]?.done ?? done);
+      checklist[combined] ??= {done: complete};
+      delete checklist[strength];
+      delete checklist[cardio];
+    } else {
+      checklist[strength] ??= {done};
+      checklist[cardio] ??= {done};
+    }
     const notes = (!a.notes || a.notes === training.previous ||
       a.notes === training.previous + '\nCardio · ' + a.workout.cardio) ? training.notes : a.notes;
-    const updated = {...a, notes, checklist, dailyScheduleVersion: a.dailyScheduleVersion === 6 ? 6 as const : 5 as const,
-      workout: {...a.workout, cardio: training.plan.title}};
+    const workout = training.plan ? {...a.workout, cardio: training.plan.title}
+      : {phaseId: a.workout.phaseId, name: longClean};
+    const updated: Activity = {...a, notes, checklist, workout,
+      dailyScheduleVersion: a.dailyScheduleVersion === 7 ? 7 : 5};
     return {...updated, completed: isComplete(updated, checklist)};
   });
 }
@@ -96,7 +126,7 @@ function loadLegacyChecklists(activities: Activity[]): Activity[] {
     const checklist = {...a.checklist};
     delete checklist.Clean;
     const clean = previous.get(add(a.start, -13))?.Clean;
-    if (cleanTasks[add(a.start, 1)] && clean) checklist.Clean = clean;
+    if (cleanTasks[add(a.start, 2)] && clean) checklist.Clean = clean;
     const updated: Activity = {...a, checklist, dailyScheduleVersion: 5};
     // The first thirteen generated checklists contained only cleaning.
     if (a.id === 'daily-checklist:' + a.start && !sectionsFor(updated).length &&
@@ -120,7 +150,7 @@ function loadPreviousChecklists(activities: Activity[]): Activity[] {
         // should never mark one of the newly assigned tasks complete.
         const launch = activity.start === '2027-01-09';
         const target = launch ? '2027-01-31' : add(activity.start, 13);
-        if (activity.start <= '2027-01-09' || !aiProjectTasks[add(target, 1)]) projectRows.set(target, project);
+        if (activity.start <= '2027-01-09' || !aiProjectTasks[add(target, 2)]) projectRows.set(target, project);
       }
       if (!activity.dailyScheduleVersion && activity.checklist) {
         previous.set(add(activity.start, 13), activity.checklist);
@@ -131,7 +161,7 @@ function loadPreviousChecklists(activities: Activity[]): Activity[] {
   }
 
   const result = [...activities];
-  for (const date of Object.keys(aiLearnTasks).map(d => add(d, -1))) {
+  for (const date of Object.keys(aiLearnTasks).map(d => add(d, -2))) {
     if (hosts.has(date)) continue;
     const activity: Activity = {id: 'daily-checklist:' + date, title: 'Daily checklist',
       category: 'AI Learning', start: date, end: date, notes: '', completed: false, onRoadmap: false};
