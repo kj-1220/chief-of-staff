@@ -34,13 +34,9 @@ Use a trade-date position and separate settlement payable/receivable. Daily trad
 
 A $2m floor means a $5m baseline gap at 14:00. In the late case the floor is first breached at noon and the peak gap is $9m at 14:00. Both close $5m short of the floor. If the receipt slips to tomorrow, today's closing gap is $9m. Display first breach time, peak need, closing need and next available liquidity separately. Treat negative projected cash as an unmet funding need. Never assume an overdraft facility.
 
-## The quantitative experiment
+## Treasury risk review
 
-At simulated close t, reconstruct known next-day net outflow K from files available by t. Outflows are positive. Define y as realized next-day net outflow minus K. Keep the signed residual for estimation. If K=$8m and actual=$10m, y=$2m. If the buffer estimate is $1m the 0.90 pinball loss is $0.9m. An estimate of $3m incurs $0.1m. Compute loss on raw quantiles using 0.90 × positive shortfall + 0.10 × excess. Display max(0, forecast) as the incremental buffer. Do not add known redemptions twice.
-
-- Use the last 60 observable outcomes for the benchmark. Define the empirical percentile convention and warm-up. Fit a regularized 0.90 quantile regression, testing calendar, lagged residual variability, settlement volume and known flows one family at a time. Look at missingness, zero inflation and month-end before fitting. Document how the generator might favor a method.
-- Months 1–24 support development. On each expanding validation month in 25–30 fit only on available labels. Use the same dates, carry reporting lags and freeze features and the rule. A proposed rule is lower mean validation loss, improvement in at least four of six months and no worse worst shortfall. If it fails keep the benchmark. Open months 31–36 once and publish the comparison even if the result reverses. Do not tune on those six months.
-- Report counts, pinball loss, empirical coverage, average surplus, mean and maximum uncovered amount, month-end results and sensitivity to a different simulation seed. The next-day closing model does not cover intraday timing. Keep the five-day event schedule and missing-receipt stress separate. A synthetic backtest supports a method demonstration only.
+Check the first breach, peak shortfall and close in the three receipt scenarios. Record the transfer cutoff, owner, source timestamp and escalation deadline. Confirm that a restricted balance or a transfer that misses its cutoff cannot cover the shortfall.
 
 ## A finance-specific RAG test
 
@@ -59,14 +55,13 @@ Require clause, invoice, calculation and credit status as distinct evidence. Ret
 - **0–4 minutes.** Start with the cash timeline. Change receipt time and show the first breach and peak. State who needs to act and by when.
 - **4–8 minutes.** Reproduce the original P&L difference, show why approval is blocked and replay the correction.
 - **8–12 minutes.** Walk from invoice to clause to accrual. Submit a duplicate in the test harness and show why no second case appears.
-- **12–16 minutes.** Show the forecast versus baseline, the worst miss and where the model should stay silent.
+- **12–16 minutes.** Trace a late receipt, the transfer cutoff and the owner of the first breach.
 - **16–20 minutes.** Remove a required clause, show a refusal and read the reviewer log. Close with demo timings and what real parallel testing would be needed. Three observations are descriptive. A dispute is never booked as savings.
 
-**If time is tight.** Preserve these three decisions, source drilldowns, forecast comparison, access tests and one signed replay. Reduce universe size and visual polish. Use a simple local table before building additional services. Real prime broker connectivity, external deployment and automated financial execution are outside the plan.
+**If time is tight.** Preserve these three decisions, source drilldowns, liquidity scenarios, access tests and one signed replay. Reduce universe size and visual polish. Use a simple local table before building additional services. Real prime broker connectivity, external deployment and automated financial execution are outside the plan.
 
 ## Research anchors and limits
 
 - A [public financing amendment filed with the SEC](https://www.sec.gov/Archives/edgar/data/806628/000119312523059802/d418762dex99k19.htm) illustrates an explicit replacement of a debit rate in Appendix B. That document replaces 1M LIBOR + 85 bp with SOFR + 95 bp. Its terms are separate from the invented same-benchmark 115 versus 95 bp exercise.
 - The [New York Fed’s reference-rate methodology](https://www.newyorkfed.org/markets/reference-rates/additional-information-about-reference-rates) motivates recording publication and revision times. The example fixes are synthetic. Use the actual agreement to determine any future contractual convention.
 - The [Financial Stability Board’s margin and collateral report](https://www.fsb.org/uploads/P101224-1.pdf#page=34) motivates the cash timing and stress scenarios. The dollar floor and deadlines here are illustrative.
-- [Scikit-learn’s time-series example](https://scikit-learn.org/stable/auto_examples/applications/plot_time_series_lagged_features.html) illustrates temporal evaluation and quantiles. It supplies no evidence of real fund performance.

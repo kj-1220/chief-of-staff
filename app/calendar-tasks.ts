@@ -52,8 +52,11 @@ function studyAndProjects(progress: Progress): CalendarTask[] {
         completed:progress[key]===true, action:{kind:'project',day,keys:[key]}});
     }
   }
+  const opened = new Set<string>();
   for (const slot of cfaSchedule) {
-    const id = 'cfa:'+slot.sessionId;
+    // Preserve every original session key and track continuations independently.
+    const id = 'cfa:'+slot.sessionId+(opened.has(slot.sessionId)?':'+slot.date:'');
+    opened.add(slot.sessionId);
     result.push({id, category:'AI Learning', project:cfaLabel, title:slot.title,
       compact:'CFA · '+slot.title, start:slot.date, end:slot.date, minutes:slot.minutes,
       notes:'', onRoadmap:false, completed:progress[id]===true,

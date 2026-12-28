@@ -2,7 +2,7 @@
 import { useState, useEffect } from 'react';
 import type plan from './plan.json';
 
-// Keep each original session ID for saved cards, case files and attempts. Session dates may coincide on Feb 7 and Feb 9.
+// Keep each original session ID for saved cards, case files and attempts. January sessions may span two study dates.
 type Day = (typeof plan)[number];
 type Attempt = { picks: string; start?: number; submitted?: number };
 type RecordBook = {
@@ -74,7 +74,7 @@ export default function Practice({
       </div>
       <div className="cfahead">
         <div>
-          <small>DEC 28 – FEB 9 · CHICAGO</small>
+          <small>JAN 1 – FEB 9 · CHICAGO</small>
           <h1>Study room</h1>
         </div>
         <strong>{days.length} / 46 sessions available</strong>
@@ -88,7 +88,7 @@ export default function Practice({
       {!day ? (
         <div className="cfapanel">
           <small>FIRST SESSION</small>
-          <h2>Opens December 28, 2026</h2>
+          <h2>Opens January 1, 2027</h2>
           <p>
             Return at midnight Chicago time for the first flashcard, practice
             problems and case.
@@ -145,6 +145,7 @@ export default function Practice({
                 SESSION {index + 1} · {day.minutes} MINUTES
               </small>
               <h2>{day.title}</h2>
+              {day.parts.length > 1 && <p>{day.parts.map(p=>dateLabel(p.date)+' · '+p.minutes+' min').join(' / ')}</p>}
               <p>{day.goal}</p>
               {index >= 44 && (
                 <>

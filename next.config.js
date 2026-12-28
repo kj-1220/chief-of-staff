@@ -4,8 +4,11 @@ const publication = packed && process.env.NEXT_PUBLIC_LOCAL_PLANNER !== '1'
   : '';
 
 // Never send upcoming CFA cases, cards, answer keys or problem links to the calendar.
-const slots = require('./app/cfa/plan.json').map(({sessionId, date, title, minutes}) =>
-  ({sessionId, date, title, minutes}));
+const slots = require('./app/cfa/plan.json').flatMap(({sessionId, title, parts}) =>
+  parts.map(({date, minutes}, i) => ({
+    sessionId, date, minutes,
+    title: parts.length === 1 ? title : title + ' · ' + (i+1) + '/' + parts.length,
+  })));
 
 /** @type {import('next').NextConfig} */
 module.exports = {

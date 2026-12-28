@@ -1,4 +1,4 @@
-import {days, fitnessPhases, type Activity} from './data';
+import {date, days, fitnessPhases, type Activity} from './data';
 import {programs} from './fitness-data';
 
 export const sessionMinutes = 45;
@@ -21,7 +21,8 @@ export function workoutWeek(phaseId: string) {
 }
 
 export function fullWorkoutName(day: number) {
-  return workoutWeek('fitness-2')[(day - 1) % weekdays.length].name;
+  const first = (date(fitnessPhases[0].start).getUTCDay() + 6) % 7;
+  return workoutWeek('fitness-2')[(first + day - 1) % weekdays.length].name;
 }
 
 function murph(first: number, last: number, pullUps: number, finish: 'Incline Walk' | 'Yoga') {

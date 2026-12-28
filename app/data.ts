@@ -4,7 +4,7 @@ import {learnGenAI,legalModules} from './learning-supplements';
 export const categories = ['Work Projects','AI Projects','AI Learning','Fitness','Diet','Bass'] as const;
 export type Category = typeof categories[number];
 export const colors: Record<Category,string> = {'Work Projects':'#668ac5','AI Projects':'#439da8','AI Learning':'#9178bf',Fitness:'#4b9c79',Diet:'#c99b4e',Bass:'#bd7995'};
-export type Activity = {id:string; title:string; category:Category; start:string; end:string; notes:string; completed:boolean; onCalendar?:boolean; onRoadmap?:boolean; project?:string; dailyScheduleVersion?:2|3|4|5|6|7|8; retiredWorkouts?:Activity[]; checklist?:FullChecklist; workout?:{phaseId:string;name:string;cardio?:string}};
+export type Activity = {id:string; title:string; category:Category; start:string; end:string; notes:string; completed:boolean; onCalendar?:boolean; onRoadmap?:boolean; project?:string; dailyScheduleVersion?:2|3|4|5|6|7|8|9; retiredWorkouts?:Activity[]; checklist?:FullChecklist; workout?:{phaseId:string;name:string;cardio?:string}};
 export const planningStart='2026-12-07', planningEnd='2027-05-02';
 export const originalFitnessPhases = [
  {id:'fitness-2',title:'75Hard Full',start:'2026-12-13',end:'2027-02-25',notes:'6-day split'},
@@ -16,7 +16,7 @@ export const version5Phases = originalFitnessPhases.map(phase => ({
  ...phase, start: add(phase.start, 13), end: add(phase.end, 13),
 }));
 export const fitnessPhases = [
-  {...originalFitnessPhases[0], start: '2026-12-28', end: '2027-03-12'},
+  {...originalFitnessPhases[0], start: '2027-01-01', end: '2027-03-16'},
   {...originalFitnessPhases[1], start: '2027-03-22', end: '2027-04-18'},
   {...originalFitnessPhases[2], start: '2027-04-19', end: '2027-05-16'},
   {...originalFitnessPhases[3], start: '2027-05-17', end: '2027-06-20'},
@@ -24,7 +24,7 @@ export const fitnessPhases = [
 export const seed:Activity[] = [
  ...fitnessPhases.map(p=>[p.id,p.title,'Fitness',p.start,p.end,p.notes]),
  ['fitness-1','Cut and clean','Fitness','2026-12-07','2026-12-20','Training schedule not specified'],
- ['fitness-4','Florida','Fitness','2027-02-22','2027-02-28','Travel; training schedule not specified'],
+ ['fitness-4','Florida','Fitness','2027-02-21','2027-02-26','Florida trip'],
  ...courses.map(c=>[c.id,c.name,'AI Learning',c.start,c.end,c.author]),
  ['learn-2','Codex optimization','AI Learning','2026-12-07','2026-12-31','Audit, clean up and optimize harness; proposed dates'],
  ['learn-3','Claude Code optimization','AI Learning','2026-12-07','2026-12-31','Audit, clean up and optimize harness; proposed dates'],
@@ -37,6 +37,17 @@ const errands: Activity[] = [
   onCalendar: true, onRoadmap: false,
 }));
 
+// Retired work items can still exist in saved activity lists. Match exact labels
+// without shipping private task text in the public calendar.
+const retiredWorkLabels = new Set([1302646217, 3998315975, 3186063963]);
+function labelId(s: string) {
+  return Array.from(s.toLowerCase().trim()).reduce((n,c)=>Math.imul(n ^ c.charCodeAt(0),16777619) >>> 0,2166136261);
+}
+export function currentActivities(rows: Activity[]) {
+  return rows.filter(a=>!(retiredWorkLabels.has(labelId(a.project || '')) ||
+    (a.category === 'Work Projects' && retiredWorkLabels.has(labelId(a.title)))));
+}
+
 export function withErrands(rows: Activity[]): Activity[] {
   const missing = errands.filter(task => !rows.some(row => row.id === task.id ||
     (row.title === task.title && row.start === task.start && row.end === task.end)));
@@ -44,7 +55,7 @@ export function withErrands(rows: Activity[]): Activity[] {
 }
 export const learningSupplementSeed:Activity[]=[{id:learnGenAI.id,title:learnGenAI.name,category:'AI Learning',start:learnGenAI.start,end:learnGenAI.end,notes:'15 curriculum components; parallel to LLM Track',completed:false},...legalModules.map((m):Activity=>({id:'legal-prep-'+m.id,title:'LegalQuants — '+m.title,category:'AI Learning',start:m.start,end:m.end,notes:`${m.hours} hours. ${m.method}`,completed:false}))];
 seed.push(...learningSupplementSeed);
-export const projectGroups=['NCAA Tournament','KJ Quant Lab','Legal AI'] as const;
+export const projectGroups=['NCAA Tournament','KJ Quant Lab','Data Science Team Skill','Legal AI'] as const;
 export const aiProjectSeed:Activity[] = [
  ['ai-model-updates','Model updates','NCAA Tournament','2026-12-07','2026-12-20'],
  ['ai-app-build','App build','NCAA Tournament','2026-12-07','2026-12-20'],

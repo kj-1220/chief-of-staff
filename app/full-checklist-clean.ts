@@ -75,3 +75,10 @@ export const cleanTasks: Partial<Record<string, string>> = {
   '2027-03-11': 'Florida',
   '2027-03-12': 'Bills',
 };
+
+// Keep the legacy keys above for restoring checklists saved under previous plans.
+export function cleanTaskFor(date: string) {
+  if (date >= '2027-02-21' && date <= '2027-02-26') return 'Florida';
+  const task = cleanTasks[date];
+  return task === 'Florida' ? undefined : task;
+}

@@ -13,8 +13,10 @@ test('CFA study dates and content match the 46-session plan', () => {
       day.sessionId,
       new Date(Date.UTC(2026, 11, 26 + i)).toISOString().slice(0, 10),
     );
-    assert.equal(day.date, i >= 42 ? ['2027-02-07','2027-02-08','2027-02-09','2027-02-09'][i-42] :
-      new Date(Date.UTC(2026, 11, 28 + i)).toISOString().slice(0, 10));
+    assert.equal(day.date,day.parts[0].date);
+    assert.equal(day.minutes,day.parts.reduce((s,x)=>s+x.minutes,0));
+    if (i>=24) assert.equal(day.date, i>=42?['2027-02-07','2027-02-08','2027-02-09','2027-02-09'][i-42]:
+      new Date(Date.UTC(2026,11,28+i)).toISOString().slice(0,10));
     assert.equal(day.cards.length, i < 42 ? 1 : 0);
     assert.equal(
       day.sets.length,
@@ -25,6 +27,16 @@ test('CFA study dates and content match the 46-session plan', () => {
       assert.match(set.key, i < 42 ? /^[ABC]{6}$/ : /^[ABC]{4}$/);
     }
   });
+});
+test('CFA: recover the ten hours in the first 20 days and keep the assessment date',()=>{
+  assert.equal(days[0].date,'2027-01-01');
+  const slots=days.flatMap(d=>d.parts);
+  for(let i=0;i<20;i++) {
+    const date=new Date(Date.UTC(2027,0,i+1)).toISOString().slice(0,10);
+    assert.equal(slots.filter(p=>p.date===date).reduce((n,p)=>n+p.minutes,0),days[4+i].minutes+30);
+  }
+  assert.equal(days[43].date,'2027-02-08');
+  assert.equal(days[45].date,'2027-02-09');
 });
 test('No case reuse and the assessment covers 4/4/3 cases', () => {
   const cases = days.flatMap((d) => d.sets);

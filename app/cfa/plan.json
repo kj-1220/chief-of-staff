@@ -1,7 +1,7 @@
 [
   {
     "sessionId": "2026-12-26",
-    "date": "2026-12-28",
+    "date": "2027-01-01",
     "title": "Intercorporate investments",
     "minutes": 180,
     "goal": "Start cold with the question. Then draw a decision tree linking influence, control and financial asset classification to the accounting treatment.",
@@ -23,11 +23,21 @@
         "url": "https://analystdojo.com/level-2/financial-statement-analysis/intercorporate-investments/investment-categories-and-influence#l2-fsa-01-cat-case-h",
         "key": "ABBABC"
       }
+    ],
+    "parts": [
+      {
+        "date": "2027-01-01",
+        "minutes": 150
+      },
+      {
+        "date": "2027-01-02",
+        "minutes": 30
+      }
     ]
   },
   {
     "sessionId": "2026-12-27",
-    "date": "2026-12-29",
+    "date": "2027-01-02",
     "title": "Equity method vs. consolidation",
     "minutes": 180,
     "goal": "Use the worked examples. Build the same investment under both methods and reconcile revenue, net income and equity. Rework the numbers without notes.",
@@ -49,11 +59,21 @@
         "url": "https://analystdojo.com/level-2/financial-statement-analysis/intercorporate-investments/equity-method#l2-fsa-01-em-case-h",
         "key": "BCBACA"
       }
+    ],
+    "parts": [
+      {
+        "date": "2027-01-02",
+        "minutes": 120
+      },
+      {
+        "date": "2027-01-03",
+        "minutes": 60
+      }
     ]
   },
   {
     "sessionId": "2026-12-28",
-    "date": "2026-12-30",
+    "date": "2027-01-03",
     "title": "Employee compensation",
     "minutes": 120,
     "goal": "Separate salary, pension and equity awards. Trace an award from grant through vesting. Explain which date sets the expense.",
@@ -79,11 +99,21 @@
         "url": "https://analystdojo.com/level-2/financial-statement-analysis/employee-compensation/types-of-employee-compensation#l2-fsa-02-toec-case-h",
         "key": "ACBBAC"
       }
+    ],
+    "parts": [
+      {
+        "date": "2027-01-03",
+        "minutes": 90
+      },
+      {
+        "date": "2027-01-04",
+        "minutes": 30
+      }
     ]
   },
   {
     "sessionId": "2026-12-29",
-    "date": "2026-12-31",
+    "date": "2027-01-04",
     "title": "Pensions",
     "minutes": 120,
     "goal": "Build a funded-status bridge. Separate service cost, interest and remeasurement. Redo yesterday’s compensation check from memory.",
@@ -109,11 +139,17 @@
         "url": "https://analystdojo.com/level-2/financial-statement-analysis/employee-compensation/defined-benefit-plans-on-the-statements#l2-fsa-02-dbps-case-h",
         "key": "CABBAC"
       }
+    ],
+    "parts": [
+      {
+        "date": "2027-01-04",
+        "minutes": 120
+      }
     ]
   },
   {
     "sessionId": "2026-12-30",
-    "date": "2027-01-01",
+    "date": "2027-01-04",
     "title": "Compensation in valuation",
     "minutes": 120,
     "goal": "Reconcile diluted shares and the expense in a forecast. Explain where a model could count the cost twice.",
@@ -139,11 +175,21 @@
         "url": "https://analystdojo.com/level-2/financial-statement-analysis/employee-compensation/modeling-share-based-compensation#l2-fsa-02-msbc-case-h",
         "key": "ABBACC"
       }
+    ],
+    "parts": [
+      {
+        "date": "2027-01-04",
+        "minutes": 60
+      },
+      {
+        "date": "2027-01-05",
+        "minutes": 60
+      }
     ]
   },
   {
     "sessionId": "2026-12-31",
-    "date": "2027-01-02",
+    "date": "2027-01-05",
     "title": "Accounting comparisons",
     "minutes": 120,
     "goal": "Rebuild one acquisition and one pension example with the solutions hidden. Show what changes in operating margin and leverage.",
@@ -169,11 +215,17 @@
         "url": "https://analystdojo.com/level-2/financial-statement-analysis/intercorporate-investments/acquisition-method-and-consolidation#l2-fsa-01-acq-case-h",
         "key": "ACBACB"
       }
+    ],
+    "parts": [
+      {
+        "date": "2027-01-05",
+        "minutes": 120
+      }
     ]
   },
   {
     "sessionId": "2027-01-01",
-    "date": "2027-01-03",
+    "date": "2027-01-05",
     "title": "First weekly check",
     "minutes": 120,
     "goal": "Give yourself 18 minutes for six retries. Explain each rejected choice. Spend the remaining time rebuilding the two weakest calculations.",
@@ -215,11 +267,21 @@
         "url": "https://analystdojo.com/level-2/financial-statement-analysis/intercorporate-investments/effects-of-method-on-ratios#l2-fsa-01-ratio-case-h",
         "key": "ACABCA"
       }
+    ],
+    "parts": [
+      {
+        "date": "2027-01-05",
+        "minutes": 30
+      },
+      {
+        "date": "2027-01-06",
+        "minutes": 90
+      }
     ]
   },
   {
     "sessionId": "2027-01-02",
-    "date": "2027-01-04",
+    "date": "2027-01-06",
     "title": "Foreign currency basics",
     "minutes": 180,
     "goal": "Map local, functional and reporting currencies. Construct a rate table for assets, liabilities, revenue and inventory.",
@@ -245,11 +307,21 @@
         "url": "https://analystdojo.com/level-2/financial-statement-analysis/multinational-operations/local-functional-and-presentation-currency#l2-fsa-03-lfp-case-h",
         "key": "BCABCA"
       }
+    ],
+    "parts": [
+      {
+        "date": "2027-01-06",
+        "minutes": 60
+      },
+      {
+        "date": "2027-01-07",
+        "minutes": 120
+      }
     ]
   },
   {
     "sessionId": "2027-01-03",
-    "date": "2027-01-05",
+    "date": "2027-01-07",
     "title": "Translation mechanics",
     "minutes": 180,
     "goal": "Translate the worked balance sheet by hand. Explain the treatment of highly inflationary operations and where gains and losses go.",
@@ -275,11 +347,21 @@
         "url": "https://analystdojo.com/level-2/financial-statement-analysis/multinational-operations/current-rate-method#l2-fsa-03-crm-case-h",
         "key": "BBABCC"
       }
+    ],
+    "parts": [
+      {
+        "date": "2027-01-07",
+        "minutes": 30
+      },
+      {
+        "date": "2027-01-08",
+        "minutes": 150
+      }
     ]
   },
   {
     "sessionId": "2027-01-04",
-    "date": "2027-01-06",
+    "date": "2027-01-09",
     "title": "Tax rates and revenue",
     "minutes": 120,
     "goal": "Reconcile sales growth to volume, price and currency. Show how the geographic mix changes the effective tax rate.",
@@ -305,11 +387,17 @@
         "url": "https://analystdojo.com/level-2/financial-statement-analysis/multinational-operations/multinational-taxes-and-organic-growth#l2-fsa-03-tax-case-h",
         "key": "BABAAC"
       }
+    ],
+    "parts": [
+      {
+        "date": "2027-01-09",
+        "minutes": 120
+      }
     ]
   },
   {
     "sessionId": "2027-01-05",
-    "date": "2027-01-07",
+    "date": "2027-01-09",
     "title": "Banks and regulation",
     "minutes": 120,
     "goal": "Explain why ordinary industrial ratios can mislead for a bank. Distinguish regulatory capital, liquidity and asset quality.",
@@ -335,11 +423,21 @@
         "url": "https://analystdojo.com/level-2/financial-statement-analysis/analysis-of-financial-institutions/why-banks-and-insurers-are-different#l2-fsa-04-bank-case-h",
         "key": "BACCAB"
       }
+    ],
+    "parts": [
+      {
+        "date": "2027-01-09",
+        "minutes": 30
+      },
+      {
+        "date": "2027-01-10",
+        "minutes": 90
+      }
     ]
   },
   {
     "sessionId": "2027-01-06",
-    "date": "2027-01-08",
+    "date": "2027-01-10",
     "title": "CAMELS analysis",
     "minutes": 120,
     "goal": "Make a six-row CAMELS table with one indicator and one warning sign per row. Revisit the bank comparison.",
@@ -365,11 +463,21 @@
         "url": "https://analystdojo.com/level-2/financial-statement-analysis/analysis-of-financial-institutions/camels-capital-and-asset-quality#l2-fsa-04-capq-case-h",
         "key": "CBBBAC"
       }
+    ],
+    "parts": [
+      {
+        "date": "2027-01-10",
+        "minutes": 60
+      },
+      {
+        "date": "2027-01-11",
+        "minutes": 60
+      }
     ]
   },
   {
     "sessionId": "2027-01-07",
-    "date": "2027-01-09",
+    "date": "2027-01-11",
     "title": "Insurance companies",
     "minutes": 120,
     "goal": "Contrast life and property insurers. Work through underwriting, combined ratios and investment returns.",
@@ -395,11 +503,17 @@
         "url": "https://analystdojo.com/level-2/financial-statement-analysis/analysis-of-financial-institutions/analyzing-insurance-companies#l2-fsa-04-ins-case-h",
         "key": "CABACB"
       }
+    ],
+    "parts": [
+      {
+        "date": "2027-01-11",
+        "minutes": 120
+      }
     ]
   },
   {
     "sessionId": "2027-01-08",
-    "date": "2027-01-10",
+    "date": "2027-01-11",
     "title": "Second weekly check",
     "minutes": 120,
     "goal": "Time six retries in 18 minutes. Rebuild the translation table and explain the bank and insurance ratios you missed.",
@@ -441,11 +555,21 @@
         "url": "https://analystdojo.com/level-2/financial-statement-analysis/analysis-of-financial-institutions/camels-liquidity-and-sensitivity#l2-fsa-04-liq-case-h",
         "key": "BABBBC"
       }
+    ],
+    "parts": [
+      {
+        "date": "2027-01-11",
+        "minutes": 30
+      },
+      {
+        "date": "2027-01-12",
+        "minutes": 90
+      }
     ]
   },
   {
     "sessionId": "2027-01-09",
-    "date": "2027-01-11",
+    "date": "2027-01-12",
     "title": "Reporting quality",
     "minutes": 180,
     "goal": "Distinguish reporting quality from economic performance. Trace one aggressive revenue decision through all three statements.",
@@ -471,11 +595,21 @@
         "url": "https://analystdojo.com/level-2/financial-statement-analysis/financial-report-quality/quality-spectrum-and-warning-signs#l2-fsa-05-qsw-case-h",
         "key": "BCCABA"
       }
+    ],
+    "parts": [
+      {
+        "date": "2027-01-12",
+        "minutes": 120
+      },
+      {
+        "date": "2027-01-13",
+        "minutes": 60
+      }
     ]
   },
   {
     "sessionId": "2027-01-10",
-    "date": "2027-01-12",
+    "date": "2027-01-13",
     "title": "Recurring earnings",
     "minutes": 180,
     "goal": "Strip out nonrecurring gains and estimate sustainable earnings. Explain what should revert toward the mean.",
@@ -501,11 +635,21 @@
         "url": "https://analystdojo.com/level-2/financial-statement-analysis/financial-report-quality/accruals-and-earnings-persistence#l2-fsa-05-accr-case-h",
         "key": "ACBBCA"
       }
+    ],
+    "parts": [
+      {
+        "date": "2027-01-13",
+        "minutes": 90
+      },
+      {
+        "date": "2027-01-14",
+        "minutes": 90
+      }
     ]
   },
   {
     "sessionId": "2027-01-11",
-    "date": "2027-01-13",
+    "date": "2027-01-14",
     "title": "Cash flow quality",
     "minutes": 120,
     "goal": "Reconcile earnings to operating cash flow. Test whether a receivables change explains the gap.",
@@ -531,11 +675,21 @@
         "url": "https://analystdojo.com/level-2/financial-statement-analysis/financial-report-quality/cash-flow-quality#l2-fsa-05-cash-case-h",
         "key": "CAABBC"
       }
+    ],
+    "parts": [
+      {
+        "date": "2027-01-14",
+        "minutes": 60
+      },
+      {
+        "date": "2027-01-15",
+        "minutes": 60
+      }
     ]
   },
   {
     "sessionId": "2027-01-12",
-    "date": "2027-01-14",
+    "date": "2027-01-15",
     "title": "Balance sheet quality",
     "minutes": 120,
     "goal": "Identify one overstated asset, one understated obligation and one risk disclosure. Trace the impact on leverage.",
@@ -561,11 +715,21 @@
         "url": "https://analystdojo.com/level-2/financial-statement-analysis/financial-report-quality/balance-sheet-quality-and-risk-disclosures#l2-fsa-05-bs-case-h",
         "key": "CABABC"
       }
+    ],
+    "parts": [
+      {
+        "date": "2027-01-15",
+        "minutes": 90
+      },
+      {
+        "date": "2027-01-16",
+        "minutes": 30
+      }
     ]
   },
   {
     "sessionId": "2027-01-13",
-    "date": "2027-01-15",
+    "date": "2027-01-16",
     "title": "Integrated analysis",
     "minutes": 120,
     "goal": "Use a financial statement framework to normalize earnings and adjust the balance sheet. Record assumptions before doing arithmetic.",
@@ -591,11 +755,17 @@
         "url": "https://analystdojo.com/level-2/financial-statement-analysis/integrated-statement-analysis/analysis-framework#l2-fsa-06-af-case-h",
         "key": "BBACAC"
       }
+    ],
+    "parts": [
+      {
+        "date": "2027-01-16",
+        "minutes": 120
+      }
     ]
   },
   {
     "sessionId": "2027-01-14",
-    "date": "2027-01-16",
+    "date": "2027-01-17",
     "title": "Cross-topic repair",
     "minutes": 120,
     "goal": "Redo four items in 12 minutes. Use remaining time to explain each answer and reproduce one translation and one cash flow example.",
@@ -628,6 +798,12 @@
         "name": "Straven Elevators",
         "url": "https://analystdojo.com/level-2/financial-statement-analysis/financial-report-quality/testing-earnings-quality#l2-fsa-05-test-case-h",
         "key": "ABBBCA"
+      }
+    ],
+    "parts": [
+      {
+        "date": "2027-01-17",
+        "minutes": 120
       }
     ]
   },
@@ -683,6 +859,16 @@
         "url": "https://analystdojo.com/level-2/financial-statement-analysis/integrated-statement-analysis/earnings-sources-and-dupont#l2-fsa-06-dupont-case-h",
         "key": "ACCCAB"
       }
+    ],
+    "parts": [
+      {
+        "date": "2027-01-17",
+        "minutes": 30
+      },
+      {
+        "date": "2027-01-18",
+        "minutes": 90
+      }
     ]
   },
   {
@@ -720,6 +906,16 @@
         "name": "Fennimore Holdings",
         "url": "https://analystdojo.com/level-2/equity/equity-valuation-applications/choosing-a-valuation-model#l2-ei-01-cvm-case-h",
         "key": "ACACBB"
+      }
+    ],
+    "parts": [
+      {
+        "date": "2027-01-18",
+        "minutes": 120
+      },
+      {
+        "date": "2027-01-19",
+        "minutes": 60
       }
     ]
   },
@@ -759,6 +955,16 @@
         "url": "https://analystdojo.com/level-2/equity/dividend-discount-valuation/gordon-growth-model#l2-ei-02-ggm-case-h",
         "key": "BACACB"
       }
+    ],
+    "parts": [
+      {
+        "date": "2027-01-19",
+        "minutes": 150
+      },
+      {
+        "date": "2027-01-20",
+        "minutes": 30
+      }
     ]
   },
   {
@@ -792,6 +998,12 @@
         "name": "Astley Robotics and Dunlin Power",
         "url": "https://analystdojo.com/level-2/equity/dividend-discount-valuation/pvgo-and-justified-pe#l2-ei-02-pvgo-case-h",
         "key": "ACBCBA"
+      }
+    ],
+    "parts": [
+      {
+        "date": "2027-01-20",
+        "minutes": 105
       }
     ]
   },
@@ -827,6 +1039,12 @@
         "url": "https://analystdojo.com/level-2/equity/dividend-discount-valuation/growth-phases-and-terminal-value#l2-ei-02-phase-case-h",
         "key": "BCACBA"
       }
+    ],
+    "parts": [
+      {
+        "date": "2027-01-21",
+        "minutes": 105
+      }
     ]
   },
   {
@@ -857,6 +1075,12 @@
         "url": "https://analystdojo.com/level-2/equity/free-cash-flow-valuation/fcff-from-net-income-ebit-ebitda-and-cfo#l2-ei-03-fcff-case-h",
         "key": "ABABCA"
       }
+    ],
+    "parts": [
+      {
+        "date": "2027-01-22",
+        "minutes": 105
+      }
     ]
   },
   {
@@ -886,6 +1110,12 @@
         "name": "Ostrander Rail Leasing",
         "url": "https://analystdojo.com/level-2/equity/free-cash-flow-valuation/fcfe-and-noncash-charges#l2-ei-03-fcfe-case-h",
         "key": "ACBBAC"
+      }
+    ],
+    "parts": [
+      {
+        "date": "2027-01-23",
+        "minutes": 60
       }
     ]
   },
@@ -920,6 +1150,12 @@
         "name": "Marrable Freight",
         "url": "https://analystdojo.com/level-2/equity/free-cash-flow-valuation/forecasting-free-cash-flow#l2-ei-03-fore-case-h",
         "key": "ACBBCA"
+      }
+    ],
+    "parts": [
+      {
+        "date": "2027-01-24",
+        "minutes": 105
       }
     ]
   },
@@ -959,6 +1195,12 @@
         "url": "https://analystdojo.com/level-2/equity/market-based-valuation/price-to-earnings#l2-ei-04-pe-case-h",
         "key": "BABCAB"
       }
+    ],
+    "parts": [
+      {
+        "date": "2027-01-25",
+        "minutes": 180
+      }
     ]
   },
   {
@@ -992,6 +1234,12 @@
         "name": "Tidewell Telecom",
         "url": "https://analystdojo.com/level-2/equity/market-based-valuation/enterprise-value-multiples#l2-ei-04-evm-case-h",
         "key": "ACBBAC"
+      }
+    ],
+    "parts": [
+      {
+        "date": "2027-01-26",
+        "minutes": 180
       }
     ]
   },
@@ -1027,6 +1275,12 @@
         "url": "https://analystdojo.com/level-2/equity/residual-income-valuation/residual-income-eva-and-mva#l2-ei-05-eva-case-h",
         "key": "CBBCAA"
       }
+    ],
+    "parts": [
+      {
+        "date": "2027-01-27",
+        "minutes": 105
+      }
     ]
   },
   {
@@ -1060,6 +1314,12 @@
         "name": "Velmont Packaging and Sundry Cloud",
         "url": "https://analystdojo.com/level-2/equity/residual-income-valuation/choosing-residual-income-and-accounting-issues#l2-ei-05-use-case-h",
         "key": "ACBCAB"
+      }
+    ],
+    "parts": [
+      {
+        "date": "2027-01-28",
+        "minutes": 105
       }
     ]
   },
@@ -1099,6 +1359,12 @@
         "url": "https://analystdojo.com/level-2/equity/private-company-valuation/control-and-marketability-discounts#l2-ei-06-disc-case-h",
         "key": "BAABBC"
       }
+    ],
+    "parts": [
+      {
+        "date": "2027-01-29",
+        "minutes": 105
+      }
     ]
   },
   {
@@ -1136,6 +1402,12 @@
         "name": "Aldersund Ferry Group",
         "url": "https://analystdojo.com/level-2/equity/dividend-discount-valuation/choosing-a-cash-flow-measure#l2-ei-02-cfm-case-h",
         "key": "AABCBC"
+      }
+    ],
+    "parts": [
+      {
+        "date": "2027-01-30",
+        "minutes": 60
       }
     ]
   },
@@ -1191,6 +1463,12 @@
         "url": "https://analystdojo.com/level-2/equity/market-based-valuation/valuing-by-comparables#l2-ei-04-vbc-case-h",
         "key": "ACBCAC"
       }
+    ],
+    "parts": [
+      {
+        "date": "2027-01-31",
+        "minutes": 105
+      }
     ]
   },
   {
@@ -1224,6 +1502,12 @@
         "name": "Ostrova Endowment",
         "url": "https://analystdojo.com/level-2/fixed-income/term-structure-dynamics/spot-forward-and-yield-relationships#l2-fi-01-sfy-case-h",
         "key": "CABCBA"
+      }
+    ],
+    "parts": [
+      {
+        "date": "2027-02-01",
+        "minutes": 180
       }
     ]
   },
@@ -1259,6 +1543,12 @@
         "url": "https://analystdojo.com/level-2/fixed-income/term-structure-dynamics/swap-curve-and-swap-spreads#l2-fi-01-swap-case-h",
         "key": "ACBBAC"
       }
+    ],
+    "parts": [
+      {
+        "date": "2027-02-02",
+        "minutes": 180
+      }
     ]
   },
   {
@@ -1288,6 +1578,12 @@
         "name": "Thackeray Mutual",
         "url": "https://analystdojo.com/level-2/fixed-income/term-structure-dynamics/yield-curve-factors-and-key-rates#l2-fi-01-factors-case-h",
         "key": "CACABB"
+      }
+    ],
+    "parts": [
+      {
+        "date": "2027-02-03",
+        "minutes": 105
       }
     ]
   },
@@ -1323,6 +1619,12 @@
         "url": "https://analystdojo.com/level-2/fixed-income/arbitrage-free-valuation/binomial-interest-rate-trees#l2-fi-02-tree-case-h",
         "key": "CABBAC"
       }
+    ],
+    "parts": [
+      {
+        "date": "2027-02-04",
+        "minutes": 105
+      }
     ]
   },
   {
@@ -1357,6 +1659,12 @@
         "url": "https://analystdojo.com/level-2/fixed-income/arbitrage-free-valuation/backward-induction#l2-fi-02-bi-case-h",
         "key": "BABBCC"
       }
+    ],
+    "parts": [
+      {
+        "date": "2027-02-05",
+        "minutes": 105
+      }
     ]
   },
   {
@@ -1386,6 +1694,12 @@
         "name": "Kesgrave Transit Authority",
         "url": "https://analystdojo.com/level-2/fixed-income/bonds-with-embedded-options/embedded-options-and-bond-value#l2-fi-03-emb-case-h",
         "key": "ABBCAC"
+      }
+    ],
+    "parts": [
+      {
+        "date": "2027-02-06",
+        "minutes": 60
       }
     ]
   },
@@ -1424,6 +1738,12 @@
         "name": "Braithmoor Harbor Trust",
         "url": "https://analystdojo.com/level-2/fixed-income/bonds-with-embedded-options/valuing-callable-and-putable-bonds#l2-fi-03-tree-case-h",
         "key": "ACBBAA"
+      }
+    ],
+    "parts": [
+      {
+        "date": "2027-02-07",
+        "minutes": 105
       }
     ]
   },
@@ -1499,6 +1819,12 @@
         "name": "Duquesne Shores Insurance",
         "url": "https://analystdojo.com/level-2/fixed-income/term-structure-dynamics/theories-of-the-term-structure#l2-fi-01-theories-case-h",
         "key": "CCAB"
+      }
+    ],
+    "parts": [
+      {
+        "date": "2027-02-07",
+        "minutes": 90
       }
     ]
   },
@@ -1579,6 +1905,12 @@
         "url": "https://analystdojo.com/level-2/fixed-income/bonds-with-embedded-options/option-adjusted-spread#l2-fi-03-oas-case-h",
         "key": "BCAB"
       }
+    ],
+    "parts": [
+      {
+        "date": "2027-02-08",
+        "minutes": 180
+      }
     ]
   },
   {
@@ -1602,7 +1934,13 @@
       ]
     ],
     "cards": [],
-    "sets": []
+    "sets": [],
+    "parts": [
+      {
+        "date": "2027-02-09",
+        "minutes": 90
+      }
+    ]
   },
   {
     "sessionId": "2027-02-09",
@@ -1625,6 +1963,12 @@
       ]
     ],
     "cards": [],
-    "sets": []
+    "sets": [],
+    "parts": [
+      {
+        "date": "2027-02-09",
+        "minutes": 120
+      }
+    ]
   }
 ]

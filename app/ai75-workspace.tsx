@@ -8,7 +8,7 @@ import {plan, scheduledItems, planDays, labName, timeLabel, workKey, decisionKey
 
 type Tracking = {progress:Progress; change:(values:Progress)=>void};
 const references: Record<string,string> = {
-  '75-Day-Work-Plan.pdf':'Original work plan (PDF, dates one day earlier)', 'TOURNAMENT.md':'Tournament guide',
+  '75-Day-Work-Plan.pdf':'Archived work plan (previous dates)', 'TOURNAMENT.md':'Tournament guide',
   'Tournament-RAG-Playbook.pdf':'Tournament RAG playbook (PDF)', 'FUND.md':'Fund operations guide',
   'rag/BUILD.md':'Scouting card build guide','rag/RETRIEVAL.md':'Retrieval guide',
   'rag/pilot.json':'Pilot evidence','rag/development-cases.json':'Development cases',
@@ -70,11 +70,11 @@ export function LabWorkspace({lab,progress,open,hideFinished,extra,edit}:{lab:La
   const term=query.trim().toLowerCase();
   const groups=bars.map(b=>({b,dates:planDays(b).filter(d=>(!hideFinished||progress[workKey(d)]!==true)&&
     [b.title,d.title,d.work,d.date,d.doneWhen].join(' ').toLowerCase().includes(term))})).filter(g=>g.dates.length);
-  const files=lab==='NCAA Tournament'?Object.keys(references).filter(f=>f!=='FUND.md'):['FUND.md','75-Day-Work-Plan.pdf'];
+  const files=lab==='NCAA Tournament'?Object.keys(references).filter(f=>f!=='FUND.md'&&!f.endsWith('Work-Plan.pdf')):lab==='KJ Quant Lab'?['FUND.md']:['TOURNAMENT.md'];
   const additional=extra.filter(a=>(!hideFinished||!a.completed)&&a.title.toLowerCase().includes(term));
   return <section className="panel category-panel lab-workspace">
-    <div className="toolbar"><div><h2>{lab==='KJ Quant Lab'?'Fund operations':'Tournament preparation'}</h2>
-      <p className="subtle">{fmt(all[0].date)} – {fmt(all[all.length-1].date)} · 30 builds · 5 reviews · 60 build hours</p></div>
+    <div className="toolbar"><div><h2>{lab==='KJ Quant Lab'?'Fund operations':lab==='NCAA Tournament'?'Tournament preparation':'Florida · Team skill'}</h2>
+      <p className="subtle">{all.length} days · {all.filter(d=>d.type==='build').length} builds · {all.filter(d=>d.type==='review').length} reviews · {timeLabel(all.reduce((n,d)=>n+d.minutes.project,0))} build time</p></div>
       <input type="search" aria-label={'Search '+lab} placeholder="Search scheduled work" value={query} onChange={e=>setQuery(e.target.value)}/></div>
     <details className="plan-resources"><summary>Project references</summary><div className="plan-links">{files.map(f=><Reference key={f} file={f}/>)}</div></details>
     {term&&<p role="status">{groups.reduce((n,g)=>n+g.dates.length,0)} scheduled dates across {groups.length} milestones</p>}
@@ -90,8 +90,8 @@ export function PlanHistory({activities}:{activities:Activity[]}) {
     const row=a.checklist?.[name as 'AI Project'|'AI Learn'];
     return row?.done||row?.task?[{a,name,row}]:[];
   }));
-  return <div className="plan-detail"><p>{fmt(plan.calendar.start)} – {fmt(plan.calendar.finish)} · 75 study days · 60 builds · 10 reviews · 248 planned hours</p>
-    <p>Feb 24–28 is reserved for study. Mar 11 includes two optional hours.</p>
+  return <div className="plan-detail"><p>{fmt(plan.calendar.start)} – {fmt(plan.calendar.finish)} · 75 study days · 38 NCAA days · 31 Quant Lab days · 6 Team Skill days</p>
+    <p>Feb 21–26 is reserved for the Data Science Team Skill in Florida. Mar 13–16 is dedicated to the NCAA Tournament. Mar 11 includes two optional hours.</p>
     <h3>Earlier calendar entries ({old.length})</h3>{old.map(a=><p key={a.id}><strong>{a.title}</strong> · {fmt(a.start)} – {fmt(a.end)}{a.completed?' · Completed':''}{a.notes&&<><br/>{a.notes}</>}</p>)}
     <h3>Earlier AI checklist records ({checks.length})</h3>{checks.map(({a,name,row})=><p key={a.id+name}>{fmt(a.start)} · {name} · {row.task || 'Earlier assignment'}{row.done?' · Completed':''}</p>)}
     <p>Earlier entries keep their saved notes and checks. Revised assignments track completion by task and lesson identity.</p><Reference file="75-Day-Work-Plan.pdf"/></div>;

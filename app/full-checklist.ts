@@ -40,6 +40,7 @@ function included(activity: Activity, separateAgenda: boolean) {
     if (section.name === combined) return activity.workout?.name === longClean;
     if ((section.name === strength || section.name === cardio) && activity.workout?.name === longClean) return false;
     if (separateAgenda && (section.name === 'AI Project' || section.name === 'AI Learn')) return false;
+    if (activity.dailyScheduleVersion === 9 && activity.id.startsWith('75hard-full:')) return true;
     if (section.moved) return !!aiLearnTasks[date];
     if (section.name === 'Clean' && (activity.dailyScheduleVersion ?? 0) >= 5) return !!cleanTasks[date];
     return activity.id.startsWith('75hard-full:');
@@ -61,26 +62,35 @@ export function isComplete(activity: Activity, checklist: FullChecklist, separat
 // The legacy checklist hosts were created on Dec 26 (v5) or Dec 27 (v6).
 // Rebase them by challenge day, including all the overlapping calendar dates.
 function shiftDays(version: Activity['dailyScheduleVersion']) {
-  return version === 7 ? 0 : version === 6 ? 1 : 2;
+  return version === 9 || version === 7 ? 0 : version === 6 ? 1 : 2;
 }
 
 function moveFullChallenge(a: Activity): Activity {
   const phase = fitnessPhases[0];
+  if (a.id === 'fitness-4') return {...a, start:'2027-02-21', end:'2027-02-26'};
   if (a.id === phase.id) return {...a, start: phase.start, end: phase.end};
   if (!a.id.startsWith('75hard-full:') ||
-      (a.dailyScheduleVersion !== 5 && a.dailyScheduleVersion !== 6)) return a;
-  const start = add(a.start, shiftDays(a.dailyScheduleVersion));
+      (a.dailyScheduleVersion !== 5 && a.dailyScheduleVersion !== 6 && a.dailyScheduleVersion !== 7)) return a;
+  const start = add(a.start, shiftDays(a.dailyScheduleVersion) + days('2026-12-28',phase.start));
   if (start < phase.start || start > phase.end) return a;
-  const moved: Activity = {...a, id: '75hard-full:' + start, start, end: start, dailyScheduleVersion: 7};
+  const moved: Activity = {...a, id: '75hard-full:' + start, start, end: start, dailyScheduleVersion: 9};
   const day = days(phase.start, start) + 1;
   const name = fullWorkoutName(day);
   if (a.workout) {
     const original = 'Day ' + day + ' of 75 · ' + a.workout.name;
     // Regenerate only the app's own previous descriptions. Keep personal notes.
     if (a.notes === original || a.notes === original + '\nCardio · ' + a.workout.cardio ||
+        a.notes === original + '\n' + combined + ' · 1:30 · ' + longClean ||
         a.notes === splitNotes(original, cardioFor(phase.id, day), a.workout.name)) {
       moved.notes = '';
     }
+  }
+  if (a.checklist?.[combined] && name !== longClean) {
+    const checklist = {...a.checklist};
+    checklist[strength] ??= {...checklist[combined]};
+    checklist[cardio] ??= {...checklist[combined]};
+    delete checklist[combined];
+    moved.checklist = checklist;
   }
   moved.workout = {phaseId: phase.id, name};
   return moved;
@@ -107,7 +117,7 @@ export function loadFullChecklists(activities: Activity[]): Activity[] {
     const workout = training.plan ? {...a.workout, cardio: training.plan.title}
       : {phaseId: a.workout.phaseId, name: longClean};
     const updated: Activity = {...a, notes, checklist, workout,
-      dailyScheduleVersion: a.id.startsWith('75hard-phase-') ? 8 : a.dailyScheduleVersion === 7 ? 7 : 5};
+      dailyScheduleVersion: a.id.startsWith('75hard-phase-') ? 8 : a.dailyScheduleVersion === 9 ? 9 : 5};
     return {...updated, completed: isComplete(updated, checklist)};
   });
 }

@@ -1,7 +1,7 @@
 'use client';
 import {useState,type CSSProperties} from 'react';
 import {add,days,fmt,overlaps,planningStart,planningEnd,projectGroups,type Activity} from './data';
-const projectColor=(group?:string)=>group==='Legal AI'?'#668ac5':group==='KJ Quant Lab'?'#aa793e':'#439da8';
+const projectColor=(group?:string)=>group==='Legal AI'?'#668ac5':group==='KJ Quant Lab'?'#aa793e':group==='Data Science Team Skill'?'#5965a0':'#439da8';
 const months=[['December','2026-12-07'],['January','2027-01-01'],['February','2027-02-01'],['March','2027-03-01'],['April','2027-04-01'],['May','2027-05-01']];
 const span=days(planningStart,planningEnd)+1;
 export default function AIProjects({activities,hideFinished,onEdit}:{activities:Activity[];hideFinished:boolean;onEdit:(a:Activity)=>void}){

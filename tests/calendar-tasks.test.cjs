@@ -26,7 +26,7 @@ test('Every 75Hard day opens its original checklist ahead of the individual task
     assert.equal(days.length,75);
     assert.equal(new Set(entries.map(t=>t.id)).size,entries.length);
     days.forEach((day,i)=>{
-      const date=new Date(Date.UTC(2026,11,28+i)).toISOString().slice(0,10);
+      const date=new Date(Date.UTC(2027,0,1+i)).toISOString().slice(0,10);
       assert.equal(day.id,'75hard-full:'+date);
       assert.equal(day.title,'75Hard Full · Day '+(i+1));
       assert.equal(day.start,date);
@@ -38,24 +38,26 @@ test('Every 75Hard day opens its original checklist ahead of the individual task
 });
 
 test('Calendar keeps sessions distinct, including double bookings and Sundays',()=>{
-  assert.equal(schedule.length,502);
-  assert.equal(new Set(schedule.map(t=>t.id)).size,502);
-  for(const [kind,count] of Object.entries({project:70,study:75,workout:309,cfa:46})){
+  assert.equal(schedule.length,523);
+  assert.equal(new Set(schedule.map(t=>t.id)).size,523);
+  for(const [kind,count] of Object.entries({project:75,study:75,workout:308,cfa:63})){
     assert.equal(schedule.filter(t=>t.action?.kind===kind).length,count);
   }
-  assert.equal(at('2026-12-28').length,5);
-  assert.equal(at('2026-12-29').length,5);
+  assert.deepEqual(at('2026-12-28').map(x=>x.title),['Ship laptop']);
+  assert.equal(at('2026-12-29').length,0);
+  assert.equal(at('2027-01-01').length,5);
+  assert.equal(new Set(schedule.filter(t=>t.action?.kind==='cfa').map(t=>t.action.session)).size,46);
   assert.equal(at('2027-02-07').filter(t=>t.action?.kind==='cfa').length,2);
   assert.equal(at('2027-02-09').filter(t=>t.action?.kind==='cfa').length,2);
-  assert.equal(at('2027-02-14').filter(t=>t.action?.kind==='project').length,2);
+  assert.equal(at('2027-02-14').filter(t=>t.action?.kind==='project').length,1);
   const sundays=schedule.filter(t=>t.action?.section==='Strength/Cardio');
-  assert.equal(sundays.length,23);
+  assert.equal(sundays.length,24);
   assert.ok(sundays.every(s=>s.minutes===90 && at(s.start).filter(t=>t.action?.kind==='workout').length===1));
   assert.equal(at('2027-06-20')[0].minutes,90);
-  assert.equal(slots(retainedSchedule(loadFullChecklists(base))).length,502);
+  assert.equal(slots(retainedSchedule(loadFullChecklists(base))).length,523);
 });
 test('Checking one task never completes the other tasks on that date',()=>{
-  const tasks=at('2026-12-29');
+  const tasks=at('2027-01-02');
   for(const target of tasks){
     const action=target.action;
     let rows=base, progress={};

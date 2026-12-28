@@ -4,7 +4,7 @@ import {useEffect, useRef} from 'react';
 import {cardio, strength, combined, longClean, trainingDay} from './workout-plan';
 import {fmt, type Activity} from './data';
 import {duration, sectionsFor, type Section} from './full-checklist';
-import {cleanTasks} from './full-checklist-clean';
+import {cleanTaskFor} from './full-checklist-clean';
 import {aiProjectTasks} from './full-checklist-ai-project';
 import {buildsOn, keysFor, workKey, type PlanDay, type Progress} from './ai75';
 import {aiLearnTasks} from './full-checklist-ai-learn';
@@ -78,7 +78,7 @@ export default function FullChecklistDialog({activity, initialSection, onCheck, 
           if (name === strength) task = activity.workout?.name ?? task;
           if (name === cardio) task = training?.plan?.title ?? task;
           if (name === combined) task = longClean;
-          if (name === 'Clean') task = cleanTasks[activity.start] ?? task;
+          if (name === 'Clean') task = cleanTaskFor(activity.start) ?? task;
           if (name === 'AI Project') task = aiProjectTasks[activity.start] ?? 'No task assigned';
           if (name === 'AI Learn') task = aiLearnTasks[activity.start] ?? task;
           return <tr key={name} className={row?.done ? 'checked-row' : undefined}>
