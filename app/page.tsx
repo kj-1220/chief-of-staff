@@ -44,9 +44,10 @@ const roadmapGridStyle={
 } as CSSProperties;
 const tint=(c:Category)=>({'--accent':colors[c]} as CSSProperties);
 const taskColor=(a:CalendarTask)=>a.action?.kind==='cfa' ? cfaColor : a.project===labs[1] ? '#95611d' : colors[a.category];
-const taskLabel=(a:CalendarTask)=>a.action?.kind==='study' ? 'AI System Design' : a.project || a.category;
+const taskLabel=(a:CalendarTask)=>a.dailyChecklist ? 'Daily checklist' : a.action?.kind==='study' ? 'AI System Design' : a.project || a.category;
 const taskInfo=(a:CalendarTask)=>[taskLabel(a),a.minutes ? timeLabel(a.minutes) : ''].filter(Boolean).join(' · ');
 function shortLabel(a:CalendarTask){
+ if(a.dailyChecklist)return '75Hard';
  switch(a.action?.kind){
   case 'workout': return a.action.section==='Strength Workout'?a.action.host.workout?.name:a.action.section==='Cardio Workout'?'Cardio':'Clean';
   case 'cfa': return 'CFA';
@@ -150,6 +151,7 @@ function Planner(){
   return ()=>window.removeEventListener('storage',refresh);
  },[]);
  function openActivity(a:CalendarTask){
+  if(a.dailyChecklist){setSection(undefined);setEditing(a);return}
   const action=a.action;
   if(action?.kind==='workout'){
    setSection(action.section);setEditing(action.host);return;

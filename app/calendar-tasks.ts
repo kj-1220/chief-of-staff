@@ -10,6 +10,7 @@ type CalendarAction =
 
 export type CalendarTask = Activity & {
   action?: CalendarAction;
+  dailyChecklist?: true;
   compact?: string;
   minutes?: number;
 };
@@ -95,10 +96,16 @@ export function calendarTasks(retained: Activity[], progress: Progress): Calenda
   const phases = new Set(retained.map(a=>a.workout?.phaseId));
   for (const a of retained) {
     if (a.onCalendar === false) continue;
-    if (a.workout && a.checklist) rows.push(...workouts(a));
+    if (a.workout && a.checklist) {
+      // Keep the original day ID and checklist so the calendar and workout
+      // shortcuts open the same saved record. Later phases only have workouts.
+      if (a.id.startsWith('75hard-full:')) rows.push({...a, dailyChecklist:true});
+      rows.push(...workouts(a));
+    }
     else if (!phases.has(a.id) && !isDefaultBar(a)) rows.push(a);
   }
+  const order = (row: CalendarTask) => row.dailyChecklist ? 0 : row.action ? 1 : 2;
   return [...rows, ...studyAndProjects(progress)].sort((a,b)=>
-    a.start.localeCompare(b.start) || Number(!a.action) - Number(!b.action)
+    a.start.localeCompare(b.start) || order(a) - order(b)
   );
 }

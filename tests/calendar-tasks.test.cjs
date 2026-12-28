@@ -15,9 +15,27 @@ const {loadFullChecklists, setRowDone} = require('../app/full-checklist.ts');
 const {withErrands, seed} = require('../app/data.ts');
 const {retainedSchedule} = require('../app/ai75.ts');
 const base = retainedSchedule(loadFullChecklists(withErrands(seed)));
-const slots = rows => calendarTasks(rows,{}).filter(t=>t.end >= '2026-12-28');
+const slots = rows => calendarTasks(rows,{}).filter(t=>t.end >= '2026-12-28' && !t.dailyChecklist);
 const schedule = slots(base);
 const at = date => schedule.filter(t=>t.start === date);
+
+test('Every 75Hard day opens its original checklist ahead of the individual tasks',()=>{
+  for (const rows of [base, retainedSchedule(loadFullChecklists(base))]) {
+    const entries=calendarTasks(rows,{});
+    const days=entries.filter(t=>t.dailyChecklist);
+    assert.equal(days.length,75);
+    assert.equal(new Set(entries.map(t=>t.id)).size,entries.length);
+    days.forEach((day,i)=>{
+      const date=new Date(Date.UTC(2026,11,28+i)).toISOString().slice(0,10);
+      assert.equal(day.id,'75hard-full:'+date);
+      assert.equal(day.title,'75Hard Full · Day '+(i+1));
+      assert.equal(day.start,date);
+      assert.equal(entries.find(t=>t.start===date),day);
+      assert.equal(day.checklist,rows.find(t=>t.id===day.id).checklist);
+      assert.ok(entries.some(t=>t.start===date && t.action?.kind==='workout'));
+    });
+  }
+});
 
 test('Calendar keeps sessions distinct, including double bookings and Sundays',()=>{
   assert.equal(schedule.length,502);
