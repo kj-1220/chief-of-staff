@@ -11,7 +11,7 @@ type Item = {
   photoStatus: string; sourceConfirmed: boolean; note: string | null;
   photoOrigin?: string; photoSourceUrl?: string; photoEvidence?: string; photoCandidateUrls?: string[]; size?: string; price?: number | null; quantity?: number;
 };
-type Outfit = {id: string; top: string; bottom: string; layer: string | null; tights?: string; shoes: string; review: string; formality?: string; belt?: string | null; socks?: string; tier?: string; reason?: string; condition?: string | null; season?: string};
+type Outfit = {id: string; top: string; bottom: string; layer: string | null; tights?: string; shoes: string; review: string; formality?: string; belt?: string | null; socks?: string; bag?: string; tier?: string; reason?: string; condition?: string | null; season?: string};
 type Matrix = {columns:string[];rows:{id:string;ratings:string[]}[];note:string};
 type Source = {title:string;url:string;principle:string};
 type Guide = {summary:string;matrixLegend:Record<string,string>;shirtMatrix:Matrix;layerMatrix:Matrix;shoeMatrix:Matrix;sources:Source[];productSources:Source[];trouserProfiles:{id:string;text:string}[];notes:string[]};
@@ -49,12 +49,14 @@ export default function OfficeWardrobe() {
   const [selected, setSelected] = useState<string|null>(null);
   const [filters, setFilters] = useState<Record<string,string>>({});
   const [page, setPage] = useState(0);
+  const [itemFilter,setItemFilter]=useState<string|null>(null);
   const [inventoryOpen, setInventoryOpen] = useState(false);
   const [guideOpen, setGuideOpen] = useState(false);
   const isOffice = true;
   const allRows = data.outfits.office;
   const criteria = [{key:'top',label:'Shirt'},{key:'bottom',label:'Trousers'},{key:'layer',label:'Layer'},{key:'shoes',label:'Footwear'},{key:'formality',label:'Dress code'},{key:'tier',label:'Assessment'}] as const;
-  const matches = isOffice ? allRows.filter(o=>criteria.every(({key})=>!filters[key]||filters[key]===(o[key]??'none'))) : allRows;
+  const includesItem=(o:Outfit,id:string)=>[o.top,o.bottom,o.layer,o.shoes,o.belt,o.socks,o.bag].includes(id);
+  const matches = isOffice ? allRows.filter(o=>(!itemFilter||includesItem(o,itemFilter))&&criteria.every(({key})=>!filters[key]||filters[key]===(o[key]??'none'))) : allRows;
   const pageSize=24;
   const rows = isOffice ? matches.slice(page*pageSize,(page+1)*pageSize) : matches;
   const pages=Math.ceil(matches.length/pageSize);
@@ -74,8 +76,9 @@ export default function OfficeWardrobe() {
           {([['Shirt vs. trouser',data.officeStyleGuide.shirtMatrix],['Layer vs. trouser',data.officeStyleGuide.layerMatrix],['Shoe vs. trouser',data.officeStyleGuide.shoeMatrix]] as [string,Matrix][]).map(([title,matrix])=><section key={title} className="wd-matrix-section"><h2>{title}</h2><p>{matrix.note}</p><div className="wd-matrix-scroll"><table className="wd-matrix"><thead><tr><th scope="col">Piece</th>{matrix.columns.map(id=><th key={id} scope="col">{name(id)}</th>)}</tr></thead><tbody>{matrix.rows.map(row=><tr key={row.id}><th scope="row">{name(row.id)}</th>{row.ratings.map((rating,i)=><td key={i}><span className={`wd-rating wd-rating-${rating}`} title={data.officeStyleGuide!.matrixLegend[rating]}>{rating==='R'?'Strong':rating==='C'?'Conditional':'Avoid'}</span></td>)}</tr>)}</tbody></table></div></section>)}
           <h2>Research and garment references</h2><ul className="wd-sources">{[...data.officeStyleGuide.sources,...data.officeStyleGuide.productSources].map(source=><li key={source.url}><a href={source.url} target="_blank" rel="noopener noreferrer">{source.title}</a> — {source.principle}</li>)}</ul>
         </section>}
-        {inventoryOpen && <div className="wd-inventory wd-photo-inventory">{Object.entries(data.officeInventory??{}).map(([category,ids])=><section key={category}><h2>{category}</h2><div className="wd-inventory-grid">{ids.map(id=>{const i=data.items[id];return <div key={id} className="wd-inventory-card"><ProductPhoto item={i} role={category}/><span className="wd-meta">{(i.quantity??1)>1?`× ${i.quantity} · `:''}{i.status==='owned'?'Owned':i.price!=null?`$${(i.price*(i.quantity??1)).toFixed(2)}`:'Planned'}</span></div>})}</div></section>)}</div>}
-        <div className="wd-filters">{criteria.map(({key,label})=>{const options=[...new Set(allRows.map(o=>o[key]??'none'))];return <label key={key}>{label}<select value={filters[key]??''} onChange={e=>changeFilter(key,e.target.value)}><option value="">All</option>{options.map(v=><option key={v} value={v}>{(key==='formality'||key==='tier')?v:v==='none'?'No layer':name(v)}</option>)}</select></label>})}<button type="button" className="wd-view" onClick={()=>{setFilters({});setPage(0);setSelected(null);}}>Reset</button></div>
+        {inventoryOpen && <div className="wd-inventory wd-photo-inventory">{Object.entries(data.officeInventory??{}).map(([category,ids])=><section key={category}><h2>{category}</h2><div className="wd-inventory-grid">{ids.map(id=>{const i=data.items[id];const itemLooks=allRows.filter(o=>includesItem(o,id));const strong=itemLooks.filter(o=>o.tier==='Recommended').length;return <div key={id} className="wd-inventory-card"><ProductPhoto item={i} role={category}/><span className="wd-meta">{(i.quantity??1)>1?`× ${i.quantity} · `:''}{i.status==='owned'?'Owned':i.price!=null?`$${(i.price*(i.quantity??1)).toFixed(2)}`:'Planned'}</span><button className="wd-view wd-item-looks" type="button" onClick={()=>{setFilters({});setItemFilter(id);setPage(0);setSelected(null);setInventoryOpen(false);}}>{strong} recommended · {itemLooks.length-strong} conditional</button></div>})}</div></section>)}</div>}
+        <div className="wd-filters">{criteria.map(({key,label})=>{const options=[...new Set(allRows.map(o=>o[key]??'none'))];return <label key={key}>{label}<select value={filters[key]??''} onChange={e=>changeFilter(key,e.target.value)}><option value="">All</option>{options.map(v=><option key={v} value={v}>{(key==='formality'||key==='tier')?v:v==='none'?'No layer':name(v)}</option>)}</select></label>})}<button type="button" className="wd-view" onClick={()=>{setFilters({});setItemFilter(null);setPage(0);setSelected(null);}}>Reset</button></div>
+        {itemFilter&&<div className="wd-item-filter"><strong>Piece: {name(itemFilter)}</strong><button className="wd-view" type="button" onClick={()=>{setItemFilter(null);setPage(0);setSelected(null);}}>Clear piece filter</button></div>}
         <div className="wd-results" aria-live="polite">{matches.length ? `Showing ${page*pageSize+1}–${page*pageSize+rows.length} of ${matches.length} looks` : '0 matching looks'} · {new Set(matches.map(o=>`${o.top}|${o.bottom}`)).size} shirt/trouser pairings</div>
       </>}
       {rows.length ? <div className="wd-table-wrap">
@@ -93,7 +96,7 @@ export default function OfficeWardrobe() {
                 <div className="wd-detail-heading"><h2>Outfit {o.id}</h2><button type="button" className="wd-view" onClick={()=>setSelected(null)}>Close</button></div>
                 {isOffice&&<div className="wd-assessment"><strong className={o.tier==='Conditional'?'wd-tier-conditional':'wd-tier-recommended'}>{o.tier}</strong><p>{o.reason}</p>{o.condition&&<p><strong>Check first:</strong> {o.condition}</p>}<span className="wd-meta">{o.season} · {o.formality}</span></div>}
                 <div className="wd-pieces">{pieces.filter(([,id])=>id!==null).map(([role,id])=><ProductPhoto key={id!} item={data.items[id!]} role={role}/>)}</div>
-                {isOffice&&<div className="wd-accessory-photos"><h3>Accessories</h3><div className="wd-pieces">{[[ 'Belt',o.belt],['Socks',o.socks],['Bag','OF-A01']].filter(([,id])=>id).map(([role,id])=><ProductPhoto key={id!} item={data.items[id!]} role={role!}/>)}</div></div>}{isOffice&&<p className="wd-accessories">{o.belt?`Belt: ${name(o.belt)} · `:'Belt: optional with sneakers · '}Socks: {name(o.socks??null)} · Bag: Cognac Samsonite</p>}
+                {isOffice&&<div className="wd-accessory-photos"><h3>Accessories</h3><div className="wd-pieces">{[[ 'Belt',o.belt],['Socks',o.socks],['Bag',o.bag??null]].filter(([,id])=>id).map(([role,id])=><ProductPhoto key={id!} item={data.items[id!]} role={role!}/>)}</div></div>}{isOffice&&<p className="wd-accessories">{o.belt?`Belt: ${name(o.belt)} · `:'Belt: optional with sneakers · '}Socks: {name(o.socks??null)} · Bag: {name(o.bag??null)}</p>}
               </div></td></tr>}
             </Fragment>;
           })}</tbody>

@@ -54,3 +54,6 @@
 .wardrobe-app .wd-matrix th{background:var(--wd-hover);color:var(--wd-text)}
 .wardrobe-app .wd-matrix,.wardrobe-app .wd-sources,.wardrobe-app .wd-links,.wardrobe-app .wd-accessories{font-size:13px}
 .wardrobe-app .wd-filters select:focus-visible{outline:2px solid #365c9c;outline-offset:2px}
+
+.wardrobe-app .wd-item-looks{display:block;white-space:normal;text-align:left;width:100%;margin-top:9px;line-height:1.4}
+.wardrobe-app .wd-item-filter{display:flex;align-items:center;gap:12px;padding:10px 12px;background:var(--wd-active);border-radius:6px;margin:8px 0}
