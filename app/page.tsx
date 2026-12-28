@@ -1,8 +1,9 @@
 'use client';
-import {plan, labs, labName, dayById, dayByDate, barById, planDays, calendarDays, roadmapBars, retainedSchedule, replaced, keysFor, dayKeys, finished, type Lab, type PlanDay} from './ai75';
+import {plan, labs, labName, dayById, dayByDate, barById, planDays, timeLabel, roadmapBars, retainedSchedule, replaced, keysFor, dayKeys, finished, type Lab, type PlanDay} from './ai75';
+import {calendarTasks, cfaLabel, cfaColor, chicagoDate, type CalendarTask} from './calendar-tasks';
 import links from './study-links.module.css';
 import {useAi75} from './use-ai75';
-import {DayDetail, DayList, PlanCourse, LabWorkspace, PlanDialog, PlanHistory} from './ai75-workspace';
+import {DayDetail, StudyChecks, DayList, PlanCourse, LabWorkspace, PlanDialog, PlanHistory} from './ai75-workspace';
 import {loadPublication} from './published-planner';
 import {plannerStorage} from './planner-storage';
 import {useEffect,useRef,useState,type FormEvent,type CSSProperties} from 'react';
@@ -13,7 +14,7 @@ import Diet from './diet';
 import School from './school';
 import WardrobePage from './wardrobe/WardrobePage';
 import FullChecklistDialog from './full-checklist-dialog';
-import {loadFullChecklists,toggleDay,setRowDone,isComplete} from './full-checklist';
+import {loadFullChecklists,toggleDay,setRowDone,isComplete,type Section} from './full-checklist';
 import AIProjects from './ai-projects';
 import ProjectBacklog from './project-backlog';
 import {aiProjectSeed,projectGroups,learningSupplementSeed,migrateFitnessDates} from './data';
@@ -42,6 +43,18 @@ const roadmapGridStyle={
  '--week-width':(7/roadmapDays*100)+'%',
 } as CSSProperties;
 const tint=(c:Category)=>({'--accent':colors[c]} as CSSProperties);
+const taskColor=(a:CalendarTask)=>a.action?.kind==='cfa' ? cfaColor : a.project===labs[1] ? '#95611d' : colors[a.category];
+const taskLabel=(a:CalendarTask)=>a.action?.kind==='study' ? 'AI System Design' : a.project || a.category;
+const taskInfo=(a:CalendarTask)=>[taskLabel(a),a.minutes ? timeLabel(a.minutes) : ''].filter(Boolean).join(' · ');
+function shortLabel(a:CalendarTask){
+ switch(a.action?.kind){
+  case 'workout': return a.action.section==='Strength Workout'?a.action.host.workout?.name:a.action.section==='Cardio Workout'?'Cardio':'Clean';
+  case 'cfa': return 'CFA';
+  case 'project': return a.project===labs[1]?'Quant':'NCAA';
+  case 'study': return 'AI';
+  default: return a.title;
+ }
+}
 function ActivityPageLink({activity}:{activity:Activity}){
  if(activity.category==='Work Projects')return null;
  const workspace=labName(activity.project) || activity.category;
@@ -66,6 +79,8 @@ function Planner(){
  const openedLink=useRef(false);
  const tracking=useAi75();
  const [planSelection,setPlanSelection]=useState('');
+ const [section,setSection]=useState<Section>();
+ const [lesson,setLesson]=useState<CalendarTask>();
  const planDay=dayById.get(planSelection);
  const planBar=barById.get(planSelection);
  function openDay(d:PlanDay){setEditing(null);setPlanSelection(d.id)}
@@ -81,7 +96,11 @@ function Planner(){
  const [linkedId,setLinkedId]=useState('');
 
  const [bassProgress,setBassProgress]=useState<BassProgress>(emptyProgress);const [bassDate,setBassDate]=useState(()=>bassSeed.some(a=>a.start===localDate())?localDate():bassSeed[0].start);
- const [page,setPage]=useState<Page>('Calendar');const [activities,setActivities]=useState<Activity[]>(()=>loadActivities(withErrands(seed)));const [loaded,setLoaded]=useState(false);const [anchor,setAnchor]=useState(plan.calendar.start);const [view,setView]=useState<View>('Month');const [filter,setFilter]=useState<Category|Lab|'All'>('All');const [editing,setEditing]=useState<Activity|null>(null);const [error,setError]=useState('');
+ const [page,setPage]=useState<Page>('Calendar');const [activities,setActivities]=useState<Activity[]>(()=>loadActivities(withErrands(seed)));const [loaded,setLoaded]=useState(false);const [anchor,setAnchor]=useState(plan.calendar.start);const [view,setView]=useState<View>('Month');const [filter,setFilter]=useState<Category|Lab|typeof cfaLabel|'All'>('All');const [editing,setEditing]=useState<Activity|null>(null);const [error,setError]=useState('');
+ useEffect(()=>{
+  setAnchor(chicagoDate());
+  if(window.matchMedia('(max-width: 600px)').matches)setView('Day');
+ },[]);
  useEffect(()=>{try{const stored=plannerStorage().getItem(storageKey);if(stored){const savedActivities=JSON.parse(stored);if(Array.isArray(savedActivities)){
  const rows=plannerStorage().getItem(errandsKey)?savedActivities:withErrands(savedActivities);
  const parsed=plannerStorage().getItem(fitnessMigrationKey)?rows:migrateFitnessDates(rows);
@@ -130,7 +149,17 @@ function Planner(){
   window.addEventListener('storage',refresh);
   return ()=>window.removeEventListener('storage',refresh);
  },[]);
- function openActivity(a:Activity){
+ function openActivity(a:CalendarTask){
+  const action=a.action;
+  if(action?.kind==='workout'){
+   setSection(action.section);setEditing(action.host);return;
+  }
+  if(action?.kind==='study'){setLesson(a);return}
+  if(action?.kind==='cfa'){
+   if(a.start>chicagoDate())setLesson(a);
+   else window.location.assign('/cfa?session='+encodeURIComponent(action.session));
+   return;
+  }
   if(dayById.has(a.id)||barById.has(a.id)){setPlanSelection(a.id);return}
   if(page!=='Calendar' && a.id.startsWith(bassKey)){setBassDate(a.start);navigate('Bass')}else setEditing(activities.find(row=>row.id===a.id) || a)}
  const hideFinished=!!hiddenByPage[page];
@@ -141,8 +170,8 @@ function Planner(){
  }
  const retained=retainedSchedule(activities).map(a=>a.checklist&&dayByDate.has(a.start)?{...a,completed:isComplete(a,a.checklist,true)&&dayKeys(dayByDate.get(a.start)!).every(key=>tracking.progress[key]===true)}:a);
  const bars=roadmapBars(tracking.progress);
- const schedule=page==='Calendar'?[...retained,...calendarDays(tracking.progress)]:[...retained,...bars];
- const visible=schedule.filter(a=>(page!=='Calendar'||a.onCalendar!==false)&&(filter==='All'||a.category===filter||a.project===filter)&&(!hideFinished||!a.completed));
+ const schedule:CalendarTask[]=page==='Calendar'?calendarTasks(retained,tracking.progress):[...retained,...bars];
+ const visible=schedule.filter(a=>(page!=='Calendar'||a.onCalendar!==false)&&(filter==='All'||(a.action?.kind==='cfa'?filter===cfaLabel:a.category===filter||a.project===filter))&&(!hideFinished||!a.completed));
  const workspaceTasks=visible.filter(a=>a.category===page).sort((a,b)=>a.start.localeCompare(b.start));
  const roadmapPeriod=page==='Project Roadmap'?visible.filter(a=>overlaps(a,planningStart,roadmapEnd)):[];
  const roadmapActivities=roadmapPeriod.filter(a=>a.onRoadmap!==false).sort((a,b)=>a.start.localeCompare(b.start));
@@ -164,11 +193,21 @@ function Planner(){
   setLinkedId('');setPage(p);setFilter('All');
  }
  function shift(n:number){if(view==='Month'){const d=date(anchor);d.setUTCDate(1);d.setUTCMonth(d.getUTCMonth()+n);setAnchor(iso(d))}else setAnchor(add(anchor,n*(view==='Week'?7:1)))}
- function create(){setEditing({id:'',title:'',category:labName(page)?'AI Projects':categories.includes(page as Category)?page as Category:filter==='All'?'Work Projects':labName(filter)?'AI Projects':filter as Category,start:anchor,end:anchor,notes:'',completed:false,project:labName(page) || labName(filter) || (page==='AI Projects'?'NCAA Tournament':undefined)})}
+ function create(){setEditing({id:'',title:'',category:labName(page)?'AI Projects':categories.includes(page as Category)?page as Category:filter==='All'?'Work Projects':filter===cfaLabel?'AI Learning':labName(filter)?'AI Projects':filter as Category,start:anchor,end:anchor,notes:'',completed:false,project:labName(page) || labName(filter) || (page==='AI Projects'?'NCAA Tournament':undefined)})}
  const calendarItem=page==='Calendar' && editing?.id ? activities.find(a=>a.id===editing.id) : undefined;
  const checklistItem=editing?.checklist?activities.find(a=>a.id===editing.id):undefined;
  const practiceItem=calendarItem?.id.startsWith(bassKey) ? calendarItem : undefined;
  function save(e:FormEvent){e.preventDefault();if(!editing||!editing.title.trim()||editing.end<editing.start)return;const a={...editing,title:editing.title.trim(),id:editing.id||crypto.randomUUID()};setActivities(old=>[...old.filter(x=>x.id!==a.id),{...a,completed:old.find(x=>x.id===a.id)?.completed??a.completed}]);setEditing(null)}
+ function toggleTask(a:CalendarTask){
+  const action=a.action;
+  if(!action){toggle(a.id);return}
+  if(action.kind==='workout'){
+   setActivities(old=>old.map(host=>host.id===action.host.id
+    ?setRowDone(host,action.section,!a.completed,dayByDate.has(host.start)):host));
+   return;
+  }
+  tracking.change(Object.fromEntries(action.keys.map(key=>[key,!a.completed])));
+ }
  function toggle(id:string){
   const d=dayById.get(id);
   if(d){const done=!finished(d,tracking.progress);tracking.change(Object.fromEntries(keysFor(d).map(k=>[k,done])));return}
@@ -176,8 +215,29 @@ function Planner(){
   if(host&&agenda) tracking.change(Object.fromEntries(dayKeys(agenda).map(k=>[k,!host.completed])));
   if(id.startsWith(bassKey)){const d=id.slice(bassKey.length);setBassProgress(p=>setSessionCompletion(p,d,p.sessions[d]?.status!=='completed'));return}setActivities(old=>old.map(a=>a.id!==id?a:a.checklist?toggleDay({...a,completed:host?.completed ?? a.completed},dayByDate.has(a.start)):{...a,completed:!a.completed}))}
  const monthFirst=anchor.slice(0,7)+'-01';const first=weekStart(monthFirst);const nextMonth=date(monthFirst);nextMonth.setUTCMonth(nextMonth.getUTCMonth()+1);const last=add(iso(nextMonth),-1);const weekCount=Math.ceil((days(first,last)+1)/7);
- function weekRow(start:string){const end=add(start,6);const events=visible.filter(a=>overlaps(a,start,end)).sort((a,b)=>a.start.localeCompare(b.start)||a.title.localeCompare(b.title));return <div className="calendar-week" key={start}><div className="day-grid">{Array.from({length:7},(_,i)=>{const d=add(start,i);return <button key={d} className={'day-cell '+(view==='Month'&&d.slice(0,7)!==anchor.slice(0,7)?'muted ':'')+(d===anchor?'selected':'')} onClick={()=>setAnchor(d)} aria-label={fmt(d,{dateStyle:'full'})}>{date(d).getUTCDate()}</button>})}</div><div className="event-grid">{events.map(a=><button key={a.id} className={'event '+(a.completed?'done':'')} style={{...tint(a.category),gridColumn:`${Math.max(0,days(start,a.start))+1} / ${Math.min(6,days(start,a.end))+2}`}} onClick={()=>openActivity(a)} title={a.title}>{a.title}</button>)}</div></div>}
- function task(a:Activity){return <div className="task" key={a.id}><input type="checkbox" checked={a.completed} onChange={()=>toggle(a.id)} aria-label={'Complete '+a.title}/><button className="task-text" onClick={()=>openActivity(a)}><span className={a.completed?'done':''}>{a.title}</span><small><i className="dot" style={{background:colors[a.category]}}/>{a.project || a.category}</small></button></div>}
+ function weekRow(start:string){const end=add(start,6);const events=visible.filter(a=>overlaps(a,start,end));return <div className="calendar-week" key={start}><div className="day-grid">{Array.from({length:7},(_,i)=>{const d=add(start,i);return <button key={d} className={'day-cell '+(view==='Month'&&d.slice(0,7)!==anchor.slice(0,7)?'muted ':'')+(d===anchor?'selected':'')} onClick={()=>{setAnchor(d);if(window.matchMedia('(max-width: 600px)').matches)setView('Day')}} aria-label={fmt(d,{dateStyle:'full'})}>{date(d).getUTCDate()}</button>})}</div><div className="event-grid">{events.map(a=><button key={a.id} className={'event '+(a.completed?'done':'')} style={{'--accent':taskColor(a),gridColumn:`${Math.max(0,days(start,a.start))+1} / ${Math.min(6,days(start,a.end))+2}`} as CSSProperties} onClick={()=>openActivity(a)} aria-label={a.title} title={a.title+' · '+taskInfo(a)}><span className="calendar-name">{a.compact || a.title}</span><span className="calendar-short" aria-hidden="true">{shortLabel(a)}</span></button>)}</div></div>}
+ function task(a:CalendarTask){
+  return <div className="task" key={a.id}>
+   <input type="checkbox" checked={a.completed} onChange={()=>toggleTask(a)} aria-label={'Complete '+a.title}/>
+   <button className="task-text" onClick={()=>openActivity(a)}>
+    <span className={a.completed?'done':''}>{a.title}</span>
+    <small><i className="dot" style={{background:taskColor(a)}}/>{taskInfo(a)}</small>
+   </button>
+  </div>
+ }
+ function weekList(){
+  const groups=new Map<string,CalendarTask[]>();
+  for(const a of visible){
+   if(!overlaps(a,ws,we))continue;
+   const start=a.start<ws?ws:a.start;
+   if(!groups.has(start))groups.set(start,[]);
+   groups.get(start)!.push(a);
+  }
+  return [...groups].map(([start,rows])=><section className="agenda-date" key={start}>
+   <h3><button onClick={()=>{setAnchor(start);setView('Day')}}>{fmt(start,{weekday:'long',month:'short',day:'numeric'})}</button></h3>
+   {rows.map(task)}
+  </section>)
+ }
  return <div className="shell"><aside className="sidebar"><div className="brand">Chief of Staff</div><div className="nav-label">Planning</div>{pages.slice(0,2).map((p,i)=><button key={p} onClick={()=>navigate(p)} className={'nav '+(page===p?'active':'')}><span className="nav-icon" aria-hidden>{i===0?'▦':'☷'}</span>{p}</button>)}<div className="nav-label workspace-label">Workspaces</div>{workspaces.map(p=><button key={p} onClick={()=>navigate(p)} className={'nav '+(page===p?'active':'')}><i className="dot" style={{background:p==='NCAA Tournament'?'#439da8':p==='KJ Quant Lab'?'#aa793e':p==='School'?'#4f7f83':p==='Wardrobe'?'#8a6a50':colors[p]}}/>{p}</button>)}<a className="nav" href="/learnastra" style={{textDecoration:"none"}}><i className="dot" style={{background:"#175679"}}/>LearnAstra</a><a className="nav" href="/cfa" style={{textDecoration:"none"}}><i className="dot" style={{background:"#187766"}}/>CFA Level II</a></aside><main><header className="page-header"><div><h1>{page}</h1>{page==='Calendar'&&<p>Your commitments, projects and routines in one place.</p>}</div><div className="page-actions">
  {page==='Calendar'&&<button className="secondary" onClick={()=>setPlanSelection('history')}>75-day plan</button>}
  {completionFilterPages.includes(page)&&<label className="completion-filter"><input type="checkbox" checked={hideFinished} onChange={e=>changeHideFinished(e.target.checked)}/>Hide finished tasks</label>}
@@ -186,7 +246,7 @@ function Planner(){
    <div><a href="/cfa">CFA Level II ↗</a><span><a href="/cfa?tab=flashcards">Flashcards</a><a href="/cfa?tab=questions">Questions</a><a href="/cfa?tab=flagged">Flagged</a></span></div>
    <div><a href="/learnastra">LearnAstra ↗</a><span><a href="/learnastra?tab=flashcards">Flashcards</a><a href="/learnastra?tab=practice">Interview practice</a><a href="/learnastra?tab=review">Revisit</a></span></div>
  </nav>}
- {page==='Calendar'?<div className="calendar-layout"><section className="panel calendar-panel"><div className="calendar-toolbar"><h2>{fmt(anchor,{month:'long',year:'numeric'})}</h2><div className="arrows"><button onClick={()=>shift(-1)} aria-label="Previous period">‹</button><button onClick={()=>shift(1)} aria-label="Next period">›</button></div><div className="segments">{(['Month','Week','Day'] as View[]).map(v=><button key={v} className={v===view?'chosen':''} onClick={()=>setView(v)}>{v}</button>)}</div></div>{view!=='Day'?<><div className="weekdays">{['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].map(d=><span key={d}>{d}</span>)}</div><div className="calendar-grid" style={{gridTemplateRows:`repeat(${view==='Month'?weekCount:1},minmax(min-content,1fr))`}}>{(view==='Month'?Array.from({length:weekCount},(_,i)=>add(first,i*7)):[ws]).map(weekRow)}</div></>:<div className="day-view"><h3>{fmt(anchor,{dateStyle:'full'})}</h3>{visible.filter(a=>overlaps(a,anchor,anchor)).map(task)}{!visible.some(a=>overlaps(a,anchor,anchor))&&<p className="empty">No scheduled activities.</p>}</div>}<div className="legend">{[...categories,...labs].map(c=><button key={c} className={filter!=='All'&&filter!==c?'faded':''} onClick={()=>setFilter(filter===c?'All':c)}><i className="dot" style={{background:c===labs[0]?colors['AI Projects']:c===labs[1]?'#aa793e':colors[c]}}/>{c}</button>)}<button onClick={()=>setFilter('All')}>All categories</button></div></section><section className="panel week-panel"><h2>This week</h2><p className="subtle">{fmt(ws)} – {fmt(we)}</p>{visible.filter(a=>overlaps(a,ws,we)).map(task)}{!visible.some(a=>overlaps(a,ws,we))&&<p className="empty">No activities scheduled.</p>}</section></div>:page==='Project Roadmap'?<section className="panel roadmap"><div className="toolbar"><h2>Project timeline</h2><select aria-label="Category" value={filter} onChange={e=>setFilter(e.target.value as Category|'All')}><option>All</option>{categories.map(c=><option key={c}>{c}</option>)}</select></div><div className="road-scroll"><div className="road-inner" style={roadmapGridStyle}><div className="road-row road-heading"><span>Activity</span><div className="road-track">{roadmapWeeks.map(({sunday,left})=><span key={sunday} style={{left:`${left}%`}} title={fmt(sunday,{dateStyle:'full'})}>{fmt(sunday)}</span>)}</div></div>{roadmapActivities.map(a=>{const l=Math.max(0,days(planningStart,a.start));const r=Math.min(roadmapDays,days(planningStart,a.end)+1);return <div className="road-row" key={a.id}><div><button className="road-title" onClick={()=>openActivity(a)}>{a.title}<small>{fmt(a.start)} – {fmt(a.end)}</small></button>{a.onCalendar===false && !barById.has(a.id) && <button className="activity-page-link" aria-label={'Add '+a.title+' to calendar'} onClick={()=>setActivities(old=>old.map(item=>item.id===a.id?{...item,onCalendar:true}:item))}>Add to calendar</button>}</div><div className="road-track"><button className={'road-bar '+(a.completed?'done':'')} style={{...tint(a.category),left:`${l/roadmapDays*100}%`,width:`${(r-l)/roadmapDays*100}%`}} onClick={()=>openActivity(a)} title={a.title}/></div></div>})}</div></div>{!roadmapActivities.length&&<p className="empty">No activities in this planning period.</p>}
+ {page==='Calendar'?<div className="calendar-layout"><section className="panel calendar-panel"><div className="calendar-toolbar"><h2>{fmt(anchor,{month:'long',year:'numeric'})}</h2><div className="arrows"><button onClick={()=>shift(-1)} aria-label="Previous period">‹</button><button onClick={()=>shift(1)} aria-label="Next period">›</button></div><button className="calendar-today" onClick={()=>setAnchor(chicagoDate())}>Today</button><div className="segments">{(['Month','Week','Day'] as View[]).map(v=><button key={v} className={v===view?'chosen':''} onClick={()=>setView(v)}>{v}</button>)}</div></div>{view!=='Day'?<><div className="weekdays">{['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].map(d=><span key={d}>{d}</span>)}</div><div className="calendar-grid" style={{gridTemplateRows:`repeat(${view==='Month'?weekCount:1},minmax(min-content,auto))`}}>{(view==='Month'?Array.from({length:weekCount},(_,i)=>add(first,i*7)):[ws]).map(weekRow)}</div></>:<div className="day-view"><h3>{fmt(anchor,{dateStyle:'full'})}</h3>{visible.filter(a=>overlaps(a,anchor,anchor)).map(task)}{!visible.some(a=>overlaps(a,anchor,anchor))&&<p className="empty">No scheduled activities.</p>}</div>}<div className="legend">{([...categories,cfaLabel,...labs] as const).map(c=><button key={c} className={filter!=='All'&&filter!==c?'faded':''} onClick={()=>setFilter(filter===c?'All':c)}><i className="dot" style={{background:c===cfaLabel?cfaColor:c===labs[0]?colors['AI Projects']:c===labs[1]?'#aa793e':colors[c]}}/>{c}</button>)}<button onClick={()=>setFilter('All')}>All categories</button></div></section><section className="panel week-panel"><h2>Week agenda</h2><p className="subtle">{fmt(ws)} – {fmt(we)}</p>{weekList()}{!visible.some(a=>overlaps(a,ws,we))&&<p className="empty">No activities scheduled.</p>}</section></div>:page==='Project Roadmap'?<section className="panel roadmap"><div className="toolbar"><h2>Project timeline</h2><select aria-label="Category" value={filter} onChange={e=>setFilter(e.target.value as Category|'All')}><option>All</option>{categories.map(c=><option key={c}>{c}</option>)}</select></div><div className="road-scroll"><div className="road-inner" style={roadmapGridStyle}><div className="road-row road-heading"><span>Activity</span><div className="road-track">{roadmapWeeks.map(({sunday,left})=><span key={sunday} style={{left:`${left}%`}} title={fmt(sunday,{dateStyle:'full'})}>{fmt(sunday)}</span>)}</div></div>{roadmapActivities.map(a=>{const l=Math.max(0,days(planningStart,a.start));const r=Math.min(roadmapDays,days(planningStart,a.end)+1);return <div className="road-row" key={a.id}><div><button className="road-title" onClick={()=>openActivity(a)}>{a.title}<small>{fmt(a.start)} – {fmt(a.end)}</small></button>{a.onCalendar===false && !barById.has(a.id) && <button className="activity-page-link" aria-label={'Add '+a.title+' to calendar'} onClick={()=>setActivities(old=>old.map(item=>item.id===a.id?{...item,onCalendar:true}:item))}>Add to calendar</button>}</div><div className="road-track"><button className={'road-bar '+(a.completed?'done':'')} style={{...tint(a.category),left:`${l/roadmapDays*100}%`,width:`${(r-l)/roadmapDays*100}%`}} onClick={()=>openActivity(a)} title={a.title}/></div></div>})}</div></div>{!roadmapActivities.length&&<p className="empty">No activities in this planning period.</p>}
  {removedFromRoadmap.length>0 && <details>
   <summary>Restore an activity</summary>
   <form className="toolbar" onSubmit={restoreRoadmapActivity}>
@@ -197,10 +257,19 @@ function Planner(){
    <button className="secondary" type="submit">Add to roadmap</button>
   </form>
  </details>}</section>:page==='NCAA Tournament'||page==='KJ Quant Lab'?<LabWorkspace key={page} lab={page} progress={tracking.progress} open={openDay} hideFinished={hideFinished} extra={retained.filter(a=>a.category==='AI Projects'&&!replaced(a)&&labName(a.project)===page)} edit={openActivity}/>:page==='School'?<School/>:page==='Wardrobe'?<WardrobePage/>:page==='AI Projects'?<><AIProjects activities={[...retained,...bars]} hideFinished={hideFinished} onEdit={openActivity}/><ProjectBacklog/></>:page==='Fitness'?<Fitness activities={activities} initialActivityId={linkedId}/>:page==='Diet'?<Diet/>:page==='AI Learning'?<Learning planCourse={<PlanCourse {...tracking} hideFinished={hideFinished}/>} hideFinished={hideFinished} initialActivityId={linkedId}/>:page==='Bass'?<Bass key={bassDate} progress={bassProgress} setProgress={setBassProgress} activities={activities} initialDate={bassDate} ready={loaded}/>:<section className="panel category-panel"><h2>Activities</h2>{workspaceTasks.map(a=><article key={a.id} className="activity-row" style={tint(a.category)}><input type="checkbox" checked={a.completed} onChange={()=>toggle(a.id)} aria-label={'Complete '+a.title}/><button id={'activity-'+a.id} onClick={()=>openActivity(a)}><strong className={a.completed?'done':''}>{a.title}</strong><span>{a.notes}</span></button><span className="activity-date">{fmt(a.start)} – {fmt(a.end)}</span></article>)}{!workspaceTasks.length&&<div className="empty"><p>{hideFinished?'No unfinished activities.':'No activities defined yet.'}</p><button className="secondary" onClick={create}>Add activity</button></div>}</section>}
- </main>{planSelection==='history'?<PlanDialog title="75-day plan and earlier entries" close={()=>setPlanSelection('')}><PlanHistory activities={activities}/></PlanDialog>
+ </main>{lesson?<PlanDialog title={taskLabel(lesson)} close={()=>setLesson(undefined)}>
+   <div className="plan-detail">
+    <p className="subtle">{fmt(lesson.start,{dateStyle:'full'})} · {timeLabel(lesson.minutes || 0)}</p>
+    <h3>{lesson.title}</h3>
+    {lesson.action?.kind==='study'?<>
+     <StudyChecks day={lesson.action.day} {...tracking}/>
+     <p>{lesson.action.day.practice}</p>
+    </>:<p>This session opens at midnight Chicago time on {fmt(lesson.start,{month:'long',day:'numeric'})}.</p>}
+   </div>
+  </PlanDialog>:planSelection==='history'?<PlanDialog title="75-day plan and earlier entries" close={()=>setPlanSelection('')}><PlanHistory activities={activities}/></PlanDialog>
  :planDay?<PlanDialog title={planDay.title} close={()=>setPlanSelection('')}><DayDetail key={planDay.id} day={planDay} {...tracking} openLab={lab=>{setPlanSelection('');navigate(lab)}}/></PlanDialog>
  :planBar?<PlanDialog title={planBar.title} close={()=>setPlanSelection('')}><p>{planBar.notes}</p><DayList days={planDays(planBar)} progress={tracking.progress} open={openDay}/></PlanDialog>
- :checklistItem?<FullChecklistDialog activity={checklistItem} agenda={dayByDate.has(checklistItem.start)?{day:dayByDate.get(checklistItem.start)!,...tracking,open:openDay}:undefined} onClose={()=>setEditing(null)}
+ :checklistItem?<FullChecklistDialog activity={checklistItem} initialSection={section} agenda={dayByDate.has(checklistItem.start)?{day:dayByDate.get(checklistItem.start)!,...tracking,open:openDay}:undefined} onClose={()=>{setSection(undefined);setEditing(null)}}
    onCheck={(name,done)=>setActivities(old=>old.map(a=>a.id===checklistItem.id?setRowDone(a,name,done,dayByDate.has(a.start)):a))}/>:practiceItem?<div className="overlay" onClick={()=>setEditing(null)}>
   <section className="dialog" role="dialog" aria-modal="true" aria-label={practiceItem.title} onClick={e=>e.stopPropagation()}>
    <div className="toolbar"><h2>{practiceItem.title}</h2><button type="button" className="secondary" onClick={()=>setEditing(null)}>Close</button></div>

@@ -198,3 +198,46 @@
 .plan-days button:hover { background:#f3f6fa; }
 .study-checks label,.plan-check { display:flex; align-items:baseline; gap:8px; padding:5px 0; }
 .checklist-agenda { margin:10px 20px; }
+
+/* The calendar has one row per scheduled task. Keep each date column compact. */
+.calendar-today { font-size: 12px; font-weight: 600; color: #274c7c; background: #edf3fc; border-radius: 5px; padding: 7px 10px; }
+.calendar-today:hover { background: #dae8fa; }
+.calendar-layout { align-items: start; }
+.calendar-panel .calendar-week { min-height: 86px; }
+.calendar-panel .event {
+  align-self: stretch; line-height: 1.3; font-size: 12px; padding: 5px;
+  color: color-mix(in srgb,var(--accent) 44%,#101c31);
+  background: color-mix(in srgb,var(--accent) 14%,white);
+  border-left: 3px solid var(--accent);
+  display: flex; align-items: center;
+}
+.calendar-panel .calendar-name {
+  display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden;
+}
+.calendar-panel .event.done { opacity: .7; }
+.calendar-panel .legend button { color: #425473; font-size: 12px; }
+.calendar-panel .legend button.faded { opacity: .55; }
+.agenda-date h3 { margin: 16px 0 2px; }
+.agenda-date h3 button { width: 100%; padding: 8px; font-size: 13px; font-weight: 600; color: #284767; text-align: left; border-radius: 5px; background: #edf3f9; }
+.agenda-date h3 button:hover { background: #deebf8; }
+.agenda-date .task { padding: 10px 0; }
+.calendar-layout .task-text { overflow-wrap: anywhere; color: #263954; }
+.calendar-layout .task-text small { color: #506580; }
+.calendar-layout .task input { flex-shrink: 0; }
+@media (min-width: 1001px) {
+  .calendar-layout .week-panel { max-height: max(660px,calc(100vh - 48px)); overflow: auto; position: sticky; top: 18px; }
+}
+@media (max-width: 760px) {
+  .calendar-panel .event { font-size: 11px; margin: 0 1px; padding: 4px 2px; border-left-width: 2px; }
+  .calendar-panel .calendar-toolbar { flex-wrap: wrap; }
+  .calendar-panel .day-view { padding: 6px; }
+}
+
+.calendar-short { display: none; }
+@media (max-width: 600px) {
+  .calendar-panel .calendar-name { display: none; }
+  .calendar-panel .calendar-short { display: inline; }
+  .calendar-panel .event { min-height: 30px; padding: 4px 1px; }
+  .calendar-layout .task-text { font-size: 14px; }
+  .calendar-layout .task input { width: 18px; height: 18px; }
+}

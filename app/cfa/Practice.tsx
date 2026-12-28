@@ -47,7 +47,10 @@ export default function Practice({
     } catch {
       warn(true);
     }
-    const tabName = new URLSearchParams(location.search).get('tab');
+    const search = new URLSearchParams(location.search);
+    const target = days.findIndex(d => d.sessionId === search.get('session'));
+    if (target >= 0) select(target);
+    const tabName = search.get('tab');
     if (tabName === 'flashcards' || tabName === 'flagged') switchTab('Flashcards');
     if (tabName === 'questions') switchTab('Questions');
     setReady(true);

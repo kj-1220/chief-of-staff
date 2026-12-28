@@ -1,0 +1,68 @@
+const {test} = require('node:test');
+const assert = require('node:assert/strict');
+const ts = require('typescript');
+const fs = require('node:fs');
+
+require.extensions['.ts'] = (mod, file) => {
+  const {outputText} = ts.transpileModule(fs.readFileSync(file, 'utf8'), {
+    compilerOptions: {module: ts.ModuleKind.CommonJS, target: ts.ScriptTarget.ES2020, esModuleInterop:true},
+  });
+  mod._compile(outputText, file);
+};
+process.env.NEXT_PUBLIC_CFA_CALENDAR = require('../next.config.js').env.NEXT_PUBLIC_CFA_CALENDAR;
+const {calendarTasks, chicagoDate} = require('../app/calendar-tasks.ts');
+const {loadFullChecklists, setRowDone} = require('../app/full-checklist.ts');
+const {withErrands, seed} = require('../app/data.ts');
+const {retainedSchedule} = require('../app/ai75.ts');
+const base = retainedSchedule(loadFullChecklists(withErrands(seed)));
+const slots = rows => calendarTasks(rows,{}).filter(t=>t.end >= '2026-12-28');
+const schedule = slots(base);
+const at = date => schedule.filter(t=>t.start === date);
+
+test('Calendar keeps sessions distinct, including double bookings and Sundays',()=>{
+  assert.equal(schedule.length,502);
+  assert.equal(new Set(schedule.map(t=>t.id)).size,502);
+  for(const [kind,count] of Object.entries({project:70,study:75,workout:309,cfa:46})){
+    assert.equal(schedule.filter(t=>t.action?.kind===kind).length,count);
+  }
+  assert.equal(at('2026-12-28').length,5);
+  assert.equal(at('2026-12-29').length,5);
+  assert.equal(at('2027-02-07').filter(t=>t.action?.kind==='cfa').length,2);
+  assert.equal(at('2027-02-09').filter(t=>t.action?.kind==='cfa').length,2);
+  assert.equal(at('2027-02-14').filter(t=>t.action?.kind==='project').length,2);
+  const sundays=schedule.filter(t=>t.action?.section==='Strength/Cardio');
+  assert.equal(sundays.length,23);
+  assert.ok(sundays.every(s=>s.minutes===90 && at(s.start).filter(t=>t.action?.kind==='workout').length===1));
+  assert.equal(at('2027-06-20')[0].minutes,90);
+  assert.equal(slots(retainedSchedule(loadFullChecklists(base))).length,502);
+});
+test('Checking one task never completes the other tasks on that date',()=>{
+  const tasks=at('2026-12-29');
+  for(const target of tasks){
+    const action=target.action;
+    let rows=base, progress={};
+    if(action.kind==='workout') {
+      rows=base.map(a=>a.id===action.host.id?setRowDone(a,action.section,true,true):a);
+    } else {
+      progress=Object.fromEntries(action.keys.map(k=>[k,true]));
+    }
+    const done=calendarTasks(rows,progress).filter(t=>t.start===target.start && t.completed);
+    assert.deepEqual(done.map(t=>t.id),[target.id]);
+  }
+});
+test('Calendar projection preserves local records and hides excluded activities',()=>{
+  const custom={id:'local',category:'Work Projects',title:'Personal item',start:'2027-01-10',end:'2027-01-12',notes:'existing note',completed:true};
+  const rows=[...base,custom,{...custom,id:'hidden',onCalendar:false}];
+  const original=JSON.stringify(rows);
+  const shown=calendarTasks(rows,{});
+  assert.deepEqual(shown.find(t=>t.id==='local'),custom);
+  assert.ok(!shown.some(t=>t.id==='hidden'));
+  assert.equal(JSON.stringify(rows),original);
+});
+test('Only schedule metadata reaches the planner and midnight follows Chicago time',()=>{
+  const meta=JSON.parse(process.env.NEXT_PUBLIC_CFA_CALENDAR);
+  assert.ok(meta.every(t=>Object.keys(t).sort().join(',')==='date,minutes,sessionId,title'));
+  assert.equal(chicagoDate(new Date('2026-12-28T05:59:59Z')),'2026-12-27');
+  assert.equal(chicagoDate(new Date('2026-12-28T06:00:00Z')),'2026-12-28');
+  assert.equal(chicagoDate(new Date('2027-06-10T05:00:00Z')),'2027-06-10');
+});

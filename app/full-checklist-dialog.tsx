@@ -11,12 +11,13 @@ import {aiLearnTasks} from './full-checklist-ai-learn';
 
 type Props = {
   activity: Activity;
+  initialSection?: Section;
   onCheck: (name: Section, done: boolean) => void;
   onClose: () => void;
   agenda?: {day: PlanDay; progress: Progress; change:(values:Progress)=>void; open:(item:PlanDay)=>void};
 };
 
-export default function FullChecklistDialog({activity, onCheck, onClose, agenda}: Props) {
+export default function FullChecklistDialog({activity, initialSection, onCheck, onClose, agenda}: Props) {
   const dialog = useRef<HTMLDialogElement>(null);
   useEffect(() => {
     const element = dialog.current;
@@ -86,14 +87,14 @@ export default function FullChecklistDialog({activity, onCheck, onClose, agenda}
             <th scope="row">{name}</th>
             <td className="checklist-task">
               {name === cardio && training?.plan ? (
-                <details>
+                <details open={initialSection === name}>
                   <summary style={{cursor:'pointer'}}>{task}</summary>
                   <ol style={{paddingLeft:'1.3em',margin:'6px 0'}}>
                     {training.plan.steps.map((step, i) => <li key={i}>{step}</li>)}
                   </ol>
                 </details>
               ) : name === strength && training?.exercises.length ? (
-                <details>
+                <details open={initialSection === name}>
                   <summary style={{cursor:'pointer'}}>{task}</summary>
                   <ol style={{paddingLeft:'1.3em',margin:'6px 0'}}>
                     {training.exercises.map(e => <li key={e.id}>{e.exercise} · {e.sets} × {e.reps}
