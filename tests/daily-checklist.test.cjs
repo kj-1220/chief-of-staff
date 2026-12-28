@@ -254,12 +254,12 @@ test('the saved Dec 26 plan shifts once and keeps the same progress and later ph
     ['2027-04-19','2027-05-16'],['2027-05-17','2027-06-20']]);
 });
 
-test('both calendar errands are added once without replacing edits or completions', () => {
+test('the current calendar errand is added once without replacing edits or completions', () => {
   const {withErrands} = require('../app/data.ts');
   const rows = withErrands([]);
   assert.deepEqual(rows.map(a=>[a.title,a.start,a.end,a.onCalendar]),[
-    ['Ship laptop','2026-12-28','2026-12-28',true],['Mail John Hancock','2027-01-04','2027-01-04',true]]);
-  const changed = [{...rows[0],completed:true,notes:'saved'}, {...rows[1],id:'my-own-id'}];
+    ['Mail John Hancock','2027-01-04','2027-01-04',true]]);
+  const changed = [{...rows[0],completed:true,notes:'saved',id:'my-own-id'}];
   assert.deepEqual(withErrands(changed),changed);
 });
 

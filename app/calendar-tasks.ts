@@ -1,5 +1,5 @@
 import {labName, scheduledItems, workKey, type PlanDay, type Progress} from './ai75';
-import {seed, type Activity} from './data';
+import {seed, inPlanningWindow, currentActivities, type Activity} from './data';
 import {cardio, combined, longClean, strength, combinedMinutes, sessionMinutes} from './workout-plan';
 
 type WorkoutSection = typeof strength | typeof cardio | typeof combined;
@@ -97,7 +97,7 @@ function isDefaultBar(a: Activity) {
 export function calendarTasks(retained: Activity[], progress: Progress): CalendarTask[] {
   const rows: CalendarTask[] = [];
   const phases = new Set(retained.map(a=>a.workout?.phaseId));
-  for (const a of retained) {
+  for (const a of currentActivities(retained)) {
     if (a.onCalendar === false) continue;
     if (a.workout && a.checklist) {
       // Keep the original day ID and checklist so the calendar and workout
@@ -108,7 +108,7 @@ export function calendarTasks(retained: Activity[], progress: Progress): Calenda
     else if (!phases.has(a.id) && !isDefaultBar(a)) rows.push(a);
   }
   const order = (row: CalendarTask) => row.dailyChecklist ? 0 : row.action ? 1 : 2;
-  return [...rows, ...studyAndProjects(progress)].sort((a,b)=>
+  return inPlanningWindow([...rows, ...studyAndProjects(progress)]).sort((a,b)=>
     a.start.localeCompare(b.start) || order(a) - order(b)
   );
 }

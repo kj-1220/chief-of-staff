@@ -12,10 +12,10 @@ require.extensions['.ts'] = (mod, file) => {
 process.env.NEXT_PUBLIC_CFA_CALENDAR = require('../next.config.js').env.NEXT_PUBLIC_CFA_CALENDAR;
 const {calendarTasks, chicagoDate} = require('../app/calendar-tasks.ts');
 const {loadFullChecklists, setRowDone} = require('../app/full-checklist.ts');
-const {withErrands, seed} = require('../app/data.ts');
+const {withErrands, seed, planningDate, inPlanningWindow} = require('../app/data.ts');
 const {retainedSchedule} = require('../app/ai75.ts');
 const base = retainedSchedule(loadFullChecklists(withErrands(seed)));
-const slots = rows => calendarTasks(rows,{}).filter(t=>t.end >= '2026-12-28' && !t.dailyChecklist);
+const slots = rows => calendarTasks(rows,{}).filter(t=>!t.dailyChecklist);
 const schedule = slots(base);
 const at = date => schedule.filter(t=>t.start === date);
 
@@ -38,12 +38,12 @@ test('Every 75Hard day opens its original checklist ahead of the individual task
 });
 
 test('Calendar keeps sessions distinct, including double bookings and Sundays',()=>{
-  assert.equal(schedule.length,523);
-  assert.equal(new Set(schedule.map(t=>t.id)).size,523);
+  assert.equal(schedule.length,522);
+  assert.equal(new Set(schedule.map(t=>t.id)).size,522);
   for(const [kind,count] of Object.entries({project:75,study:75,workout:308,cfa:63})){
     assert.equal(schedule.filter(t=>t.action?.kind===kind).length,count);
   }
-  assert.deepEqual(at('2026-12-28').map(x=>x.title),['Ship laptop']);
+  assert.ok(schedule.every(t=>t.start>='2027-01-01'));
   assert.equal(at('2026-12-29').length,0);
   assert.equal(at('2027-01-01').length,5);
   assert.equal(new Set(schedule.filter(t=>t.action?.kind==='cfa').map(t=>t.action.session)).size,46);
@@ -54,7 +54,7 @@ test('Calendar keeps sessions distinct, including double bookings and Sundays',(
   assert.equal(sundays.length,24);
   assert.ok(sundays.every(s=>s.minutes===90 && at(s.start).filter(t=>t.action?.kind==='workout').length===1));
   assert.equal(at('2027-06-20')[0].minutes,90);
-  assert.equal(slots(retainedSchedule(loadFullChecklists(base))).length,523);
+  assert.equal(slots(retainedSchedule(loadFullChecklists(base))).length,522);
 });
 test('Checking one task never completes the other tasks on that date',()=>{
   const tasks=at('2027-01-02');
@@ -69,6 +69,21 @@ test('Checking one task never completes the other tasks on that date',()=>{
     const done=calendarTasks(rows,progress).filter(t=>t.start===target.start && t.completed);
     assert.deepEqual(done.map(t=>t.id),[target.id]);
   }
+});
+test('Plan begins on January 1 for both new and returning users',()=>{
+  const old={id:'errand-ship-laptop',category:'Work Projects',title:'Old errand',
+    start:'2026-12-28',end:'2026-12-28',completed:false,notes:''};
+  const spanning={...old,id:'crossing',end:'2027-01-03'};
+  const rows=[old,spanning,...base];
+  const tasks=calendarTasks(rows,{});
+  assert.ok(!tasks.some(t=>t.id===old.id));
+  assert.ok(tasks.every(t=>t.start>='2027-01-01'));
+  assert.deepEqual(tasks.find(t=>t.id==='crossing'),{...spanning,start:'2027-01-01'});
+  assert.equal(inPlanningWindow(rows).some(t=>t.start<'2027-01-01'),false);
+  assert.equal(spanning.start,'2026-12-28');
+  assert.equal(planningDate('2026-12-30'),'2027-01-01');
+  assert.equal(planningDate('2027-01-02'),'2027-01-02');
+  assert.equal(tasks.filter(t=>t.id==='errand-mail-john-hancock').length,1);
 });
 test('Calendar projection preserves local records and hides excluded activities',()=>{
   const custom={id:'local',category:'Work Projects',title:'Personal item',start:'2027-01-10',end:'2027-01-12',notes:'existing note',completed:true};

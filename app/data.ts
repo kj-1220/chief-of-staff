@@ -5,7 +5,7 @@ export const categories = ['Work Projects','AI Projects','AI Learning','Fitness'
 export type Category = typeof categories[number];
 export const colors: Record<Category,string> = {'Work Projects':'#668ac5','AI Projects':'#439da8','AI Learning':'#9178bf',Fitness:'#4b9c79',Diet:'#c99b4e',Bass:'#bd7995'};
 export type Activity = {id:string; title:string; category:Category; start:string; end:string; notes:string; completed:boolean; onCalendar?:boolean; onRoadmap?:boolean; project?:string; dailyScheduleVersion?:2|3|4|5|6|7|8|9; retiredWorkouts?:Activity[]; checklist?:FullChecklist; workout?:{phaseId:string;name:string;cardio?:string}};
-export const planningStart='2026-12-07', planningEnd='2027-05-02';
+export const planningStart='2027-01-01', planningEnd='2027-05-02';
 export const originalFitnessPhases = [
  {id:'fitness-2',title:'75Hard Full',start:'2026-12-13',end:'2027-02-25',notes:'6-day split'},
  {id:'fitness-3',title:'75 Hard Phase 1',start:'2027-03-08',end:'2027-04-06',notes:'4-day split'},
@@ -30,7 +30,6 @@ export const seed:Activity[] = [
  ['learn-3','Claude Code optimization','AI Learning','2026-12-07','2026-12-31','Audit, clean up and optimize harness; proposed dates'],
  ].map(([id,title,category,start,end,notes])=>({id,title,category:category as Category,start,end,notes,completed:false}));
 const errands: Activity[] = [
-  ['errand-ship-laptop', 'Ship laptop', '2026-12-28'],
   ['errand-mail-john-hancock', 'Mail John Hancock', '2027-01-04'],
 ].map(([id, title, start]) => ({
   id, title, start, end: start, category: 'Work Projects', notes: '', completed: false,
@@ -39,13 +38,23 @@ const errands: Activity[] = [
 
 // Retired work items can still exist in saved activity lists. Match exact labels
 // without shipping private task text in the public calendar.
-const retiredWorkLabels = new Set([1302646217, 3998315975, 3186063963]);
+const retiredWorkLabels = new Set([
+  1302646217, 3998315975, 3186063963,
+  2655152435, 2837503824, 3231478000, 2282977765,
+]);
 function labelId(s: string) {
   return Array.from(s.toLowerCase().trim()).reduce((n,c)=>Math.imul(n ^ c.charCodeAt(0),16777619) >>> 0,2166136261);
 }
 export function currentActivities(rows: Activity[]) {
   return rows.filter(a=>!(retiredWorkLabels.has(labelId(a.project || '')) ||
     (a.category === 'Work Projects' && retiredWorkLabels.has(labelId(a.title)))));
+}
+
+// Apply only to visible rows after checklist migration. Keep saved history intact.
+export const planningDate = (value:string) => value < planningStart ? planningStart : value;
+export function inPlanningWindow<T extends Activity>(rows:T[]):T[] {
+  return rows.filter(row=>row.end >= planningStart)
+    .map(row=>row.start < planningStart ? {...row, start:planningStart} : row);
 }
 
 export function withErrands(rows: Activity[]): Activity[] {
