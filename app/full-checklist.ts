@@ -2,7 +2,7 @@ import {strength, cardio, combined, combinedMinutes, longClean, fullWorkoutName,
   sessionMinutes, trainingDay, cardioFor, splitNotes} from './workout-plan';
 import {add, days, originalFitnessPhases, fitnessPhases, type Activity} from './data';
 import {cleanTasks} from './full-checklist-clean';
-import {applyFitnessSchedule} from './fitness-schedule';
+import {applyFitnessSchedule, scheduleWeeklyPhases} from './fitness-schedule';
 import {aiProjectTasks} from './full-checklist-ai-project';
 import {aiLearnTasks} from './full-checklist-ai-learn';
 
@@ -48,7 +48,7 @@ function included(activity: Activity, separateAgenda: boolean) {
 
 export function sectionsFor(activity: Activity, separateAgenda = false): Array<typeof sections[number]> {
   if (activity.workout && !activity.id.startsWith('75hard-full:') && trainingDay(activity)) {
-    return [...sessions];
+    return activity.workout.name === longClean ? [sunday] : [...sessions];
   }
   return sections.filter(included(activity, separateAgenda));
 }
@@ -87,7 +87,7 @@ function moveFullChallenge(a: Activity): Activity {
 }
 
 export function loadFullChecklists(activities: Activity[]): Activity[] {
-  return loadLegacyChecklists(activities).map(moveFullChallenge).map(a => {
+  return scheduleWeeklyPhases(loadLegacyChecklists(activities)).map(moveFullChallenge).map(a => {
     const training = trainingDay(a);
     if (!training || !a.workout) return a;
     const {Fitness: old, ...checklist} = a.checklist ?? {};
@@ -107,7 +107,7 @@ export function loadFullChecklists(activities: Activity[]): Activity[] {
     const workout = training.plan ? {...a.workout, cardio: training.plan.title}
       : {phaseId: a.workout.phaseId, name: longClean};
     const updated: Activity = {...a, notes, checklist, workout,
-      dailyScheduleVersion: a.dailyScheduleVersion === 7 ? 7 : 5};
+      dailyScheduleVersion: a.id.startsWith('75hard-phase-') ? 8 : a.dailyScheduleVersion === 7 ? 7 : 5};
     return {...updated, completed: isComplete(updated, checklist)};
   });
 }

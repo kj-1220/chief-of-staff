@@ -6,7 +6,7 @@ import {DayDetail, DayList, PlanCourse, LabWorkspace, PlanDialog, PlanHistory} f
 import {loadPublication} from './published-planner';
 import {plannerStorage} from './planner-storage';
 import {useEffect,useRef,useState,type FormEvent,type CSSProperties} from 'react';
-import {categories,colors,seed,withErrands,planningStart,planningEnd,date,iso,add,days,weekStart,overlaps,fmt,type Activity,type Category} from './data';
+import {categories,colors,seed,withErrands,planningStart,fitnessPhases,date,iso,add,days,weekStart,overlaps,fmt,type Activity,type Category} from './data';
 import LocalPlanner from './local-planner';
 import Fitness from './fitness';
 import Diet from './diet';
@@ -30,7 +30,8 @@ const completionFilterKey = (page: Page) => 'chief-of-staff-hide-finished:' + pa
 const storageKey='chief-of-staff-activities-v1';
 const errandsKey='chief-of-staff-errands-2026-12-27';
 const fitnessMigrationKey='chief-of-staff-fitness-75hard-v1';
-const roadmapDays=days(planningStart,planningEnd)+1;
+const roadmapEnd=fitnessPhases[fitnessPhases.length-1].end;
+const roadmapDays=days(planningStart,roadmapEnd)+1;
 const firstSundayOffset=(7-date(planningStart).getUTCDay())%7;
 const roadmapWeeks=Array.from({length:Math.ceil((roadmapDays-firstSundayOffset)/7)},(_,i)=>{
  const offset=firstSundayOffset+i*7;
@@ -143,7 +144,7 @@ function Planner(){
  const schedule=page==='Calendar'?[...retained,...calendarDays(tracking.progress)]:[...retained,...bars];
  const visible=schedule.filter(a=>(page!=='Calendar'||a.onCalendar!==false)&&(filter==='All'||a.category===filter||a.project===filter)&&(!hideFinished||!a.completed));
  const workspaceTasks=visible.filter(a=>a.category===page).sort((a,b)=>a.start.localeCompare(b.start));
- const roadmapPeriod=page==='Project Roadmap'?visible.filter(a=>overlaps(a,planningStart,planningEnd)):[];
+ const roadmapPeriod=page==='Project Roadmap'?visible.filter(a=>overlaps(a,planningStart,roadmapEnd)):[];
  const roadmapActivities=roadmapPeriod.filter(a=>a.onRoadmap!==false).sort((a,b)=>a.start.localeCompare(b.start));
  const removedFromRoadmap=roadmapPeriod.filter(a=>a.onRoadmap===false);
  function restoreRoadmapActivity(event:FormEvent<HTMLFormElement>){

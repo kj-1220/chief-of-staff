@@ -4,7 +4,7 @@ import {learnGenAI,legalModules} from './learning-supplements';
 export const categories = ['Work Projects','AI Projects','AI Learning','Fitness','Diet','Bass'] as const;
 export type Category = typeof categories[number];
 export const colors: Record<Category,string> = {'Work Projects':'#668ac5','AI Projects':'#439da8','AI Learning':'#9178bf',Fitness:'#4b9c79',Diet:'#c99b4e',Bass:'#bd7995'};
-export type Activity = {id:string; title:string; category:Category; start:string; end:string; notes:string; completed:boolean; onCalendar?:boolean; onRoadmap?:boolean; project?:string; dailyScheduleVersion?:2|3|4|5|6|7; checklist?:FullChecklist; workout?:{phaseId:string;name:string;cardio?:string}};
+export type Activity = {id:string; title:string; category:Category; start:string; end:string; notes:string; completed:boolean; onCalendar?:boolean; onRoadmap?:boolean; project?:string; dailyScheduleVersion?:2|3|4|5|6|7|8; retiredWorkouts?:Activity[]; checklist?:FullChecklist; workout?:{phaseId:string;name:string;cardio?:string}};
 export const planningStart='2026-12-07', planningEnd='2027-05-02';
 export const originalFitnessPhases = [
  {id:'fitness-2',title:'75Hard Full',start:'2026-12-13',end:'2027-02-25',notes:'6-day split'},
@@ -15,9 +15,12 @@ export const originalFitnessPhases = [
 export const version5Phases = originalFitnessPhases.map(phase => ({
  ...phase, start: add(phase.start, 13), end: add(phase.end, 13),
 }));
-export const fitnessPhases = version5Phases.map(phase => phase.id === 'fitness-2'
-  ? {...phase, start: '2026-12-28', end: '2027-03-12'}
-  : phase);
+export const fitnessPhases = [
+  {...originalFitnessPhases[0], start: '2026-12-28', end: '2027-03-12'},
+  {...originalFitnessPhases[1], start: '2027-03-22', end: '2027-04-18'},
+  {...originalFitnessPhases[2], start: '2027-04-19', end: '2027-05-16'},
+  {...originalFitnessPhases[3], start: '2027-05-17', end: '2027-06-20'},
+];
 export const seed:Activity[] = [
  ...fitnessPhases.map(p=>[p.id,p.title,'Fitness',p.start,p.end,p.notes]),
  ['fitness-1','Cut and clean','Fitness','2026-12-07','2026-12-20','Training schedule not specified'],
