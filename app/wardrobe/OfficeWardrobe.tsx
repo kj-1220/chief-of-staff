@@ -47,7 +47,7 @@ function ProductPhoto({item, role}: {item:Item; role:string}) {
 
 export default function OfficeWardrobe() {
   const [selected, setSelected] = useState<string|null>(null);
-  const [filters, setFilters] = useState<Record<string,string>>({tier:"Recommended"});
+  const [filters, setFilters] = useState<Record<string,string>>({});
   const [page, setPage] = useState(0);
   const [inventoryOpen, setInventoryOpen] = useState(false);
   const [guideOpen, setGuideOpen] = useState(false);
@@ -65,7 +65,7 @@ export default function OfficeWardrobe() {
     <section className="wardrobe-app" aria-label="Office wardrobe">
       {isOffice && <>
         <div className="wd-office-bar">
-          <div><h2>Office rotation</h2><p>{allRows.filter(o=>o.tier==='Recommended').length} recommended · {allRows.filter(o=>o.tier==='Conditional').length} conditional. Select individual pieces to explore assessed looks.</p></div>
+          <div><h2>Office rotation</h2><p><strong>{allRows.length} total looks</strong> · {allRows.filter(o=>o.tier==='Recommended').length} recommended · {allRows.filter(o=>o.tier==='Conditional').length} conditional</p></div>
           <div className="wd-office-actions"><button className="wd-view" type="button" aria-expanded={guideOpen} onClick={()=>setGuideOpen(v=>!v)}>{guideOpen?'Hide styling guide':'View styling guide'}</button><button className="wd-view" type="button" aria-expanded={inventoryOpen} onClick={()=>setInventoryOpen(v=>!v)}>{inventoryOpen?'Hide inventory':'View inventory'}</button></div>
         </div>
         {guideOpen&&data.officeStyleGuide&&<section className="wd-guide" aria-label="Styling guide">
@@ -75,8 +75,8 @@ export default function OfficeWardrobe() {
           <h2>Research and garment references</h2><ul className="wd-sources">{[...data.officeStyleGuide.sources,...data.officeStyleGuide.productSources].map(source=><li key={source.url}><a href={source.url} target="_blank" rel="noopener noreferrer">{source.title}</a> — {source.principle}</li>)}</ul>
         </section>}
         {inventoryOpen && <div className="wd-inventory wd-photo-inventory">{Object.entries(data.officeInventory??{}).map(([category,ids])=><section key={category}><h2>{category}</h2><div className="wd-inventory-grid">{ids.map(id=>{const i=data.items[id];return <div key={id} className="wd-inventory-card"><ProductPhoto item={i} role={category}/><span className="wd-meta">{(i.quantity??1)>1?`× ${i.quantity} · `:''}{i.status==='owned'?'Owned':i.price!=null?`$${(i.price*(i.quantity??1)).toFixed(2)}`:'Planned'}</span></div>})}</div></section>)}</div>}
-        <div className="wd-filters">{criteria.map(({key,label})=>{const options=[...new Set(allRows.map(o=>o[key]??'none'))];return <label key={key}>{label}<select value={filters[key]??''} onChange={e=>changeFilter(key,e.target.value)}><option value="">All</option>{options.map(v=><option key={v} value={v}>{(key==='formality'||key==='tier')?v:v==='none'?'No layer':name(v)}</option>)}</select></label>})}<button type="button" className="wd-view" onClick={()=>{setFilters({tier:"Recommended"});setPage(0);setSelected(null);}}>Reset</button></div>
-        <div className="wd-results" aria-live="polite">{matches.length} assessed looks · {new Set(matches.map(o=>`${o.top}|${o.bottom}`)).size} shirt/trouser pairings</div>
+        <div className="wd-filters">{criteria.map(({key,label})=>{const options=[...new Set(allRows.map(o=>o[key]??'none'))];return <label key={key}>{label}<select value={filters[key]??''} onChange={e=>changeFilter(key,e.target.value)}><option value="">All</option>{options.map(v=><option key={v} value={v}>{(key==='formality'||key==='tier')?v:v==='none'?'No layer':name(v)}</option>)}</select></label>})}<button type="button" className="wd-view" onClick={()=>{setFilters({});setPage(0);setSelected(null);}}>Reset</button></div>
+        <div className="wd-results" aria-live="polite">{matches.length ? `Showing ${page*pageSize+1}–${page*pageSize+rows.length} of ${matches.length} looks` : '0 matching looks'} · {new Set(matches.map(o=>`${o.top}|${o.bottom}`)).size} shirt/trouser pairings</div>
       </>}
       {rows.length ? <div className="wd-table-wrap">
         <table className="wd-table">
@@ -86,7 +86,7 @@ export default function OfficeWardrobe() {
             const pieces: [string,string|null][] = [[isGym?'Shirt':'Top',o.top],[isGym?'Shorts':'Bottom',o.bottom],[isGym?'Tights':'Layer',isGym?(o.tights??null):o.layer],['Shoes',o.shoes]];
             return <Fragment key={o.id}>
               <tr className={open?'wd-active':''}>
-                <td>{name(o.top)}{isOffice&&<span className="wd-outfit-code">{o.formality} · {o.tier}</span>}</td><td>{name(o.bottom)}</td><td>{name(isGym?(o.tights??null):o.layer)}</td><td>{name(o.shoes)}</td>
+                <td>{name(o.top)}{isOffice&&<span className="wd-outfit-code">{o.formality} · <span className={o.tier==='Conditional'?'wd-tier-conditional':'wd-tier-recommended'}>{o.tier}</span></span>}</td><td>{name(o.bottom)}</td><td>{name(isGym?(o.tights??null):o.layer)}</td><td>{name(o.shoes)}</td>
                 <td><button type="button" className="wd-view" aria-expanded={open} aria-controls={open?`wardrobe-${o.id}`:undefined} aria-label={`${open?'Close':'View'} outfit ${o.id}: ${name(o.top)}, ${name(o.bottom)}`} onClick={()=>setSelected(open?null:o.id)}>{open?'Close':'View'}</button></td>
               </tr>
               {open&&<tr className="wd-details"><td colSpan={5}><div id={`wardrobe-${o.id}`} className="wd-detail-panel" role="region" aria-label={`Outfit ${o.id}`}>
