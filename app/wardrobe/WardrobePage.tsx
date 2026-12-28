@@ -3,6 +3,7 @@
 import {useState} from 'react';
 import wardrobeData from './wardrobe-data.json';
 import './wardrobe.css';
+import OfficeWardrobe from './OfficeWardrobe';
 
 type Piece = {
   label: string;
@@ -30,7 +31,7 @@ type Outfit = {
 };
 
 const items: Record<string, Piece> = wardrobeData.items;
-const outfits: Record<string, Outfit[]> = wardrobeData.outfits;
+const outfits = wardrobeData.outfits as unknown as Record<string, Outfit[]>;
 const slots = ['top', 'bottom', 'layer', 'tights', 'shoes'] as const;
 const noLayer = 'no-layer';
 const filterLabels = {top: 'Tops', bottom: 'Bottoms', layer: 'Layers', tights: 'Tights', shoes: 'Shoes'};
@@ -89,7 +90,7 @@ export default function WardrobePage() {
   const [expanded, setExpanded] = useState<string>();
   const [checks, setChecks] = useState<Record<string, string[]>>({});
   const selected = checks[tab] ?? [];
-  const collection = outfits[tab];
+  const collection = tab === 'office' ? [] : outfits[tab];
   const groups = filterGroups(collection);
   const activeGroups = groups.map(group => group.options.filter(id => selected.includes(id)))
     .filter(ids => ids.length);
@@ -145,6 +146,7 @@ export default function WardrobePage() {
         </button>
       )}
     </div>
+    {tab === 'office' ? <OfficeWardrobe /> : <>
     {groups.length > 0 && <section className="wardrobe-filters" aria-label="Filter outfits by item">
       <div className="wardrobe-filter-groups">
         {groups.map(({slot, options}) => <div className="wardrobe-filter-group" key={slot}
@@ -172,5 +174,7 @@ export default function WardrobePage() {
         <h2>{group}</h2>
         {outfitGrid(rows.filter(row => row.group === group))}
       </section>)}
+    </>}
   </section>;
 }
+

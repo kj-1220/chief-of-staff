@@ -46,3 +46,36 @@ test('every spring jacket outfit can also be found with Layers set to None', () 
       row.bottom === outfit.bottom && row.shoes === outfit.shoes), outfit.id);
   }
 });
+
+
+test('Office has 61 assessed outfits and 32 distinct photographed products, with color references only for socks', () => {
+  const {officeInventory, officeStyleGuide} = require('../app/wardrobe/wardrobe-data.json');
+  const ids = Object.values(officeInventory).flat();
+  assert.equal(ids.length, 32);
+  assert.equal(new Set(ids).size, 32);
+  assert.equal(outfits.office.length,61);
+  assert.equal(outfits.office.filter(row=>row.tier==='Recommended').length,45);
+  assert.equal(outfits.office.filter(row=>row.tier==='Conditional').length,16);
+  assert.equal(ids.filter(id=>items[id].photoStatus==='verified').length,28);
+  assert.equal(ids.filter(id=>items[id].photoStatus==='color-reference').length,4);
+  for (const id of ids) {
+    const item=items[id];
+    assert.ok(item.localPhoto && item.originalPhotoUrl && item.photoSourceUrl, id);
+    assert.ok(require('node:fs').existsSync(require('node:path').join(__dirname,'../public',item.localPhoto)), id);
+    if (item.photoStatus==='color-reference') assert.ok(officeInventory.Socks.includes(id));
+  }
+  for (const row of outfits.office) {
+    assert.ok(officeInventory.Shirts.includes(row.top));
+    assert.ok(officeInventory.Trousers.includes(row.bottom));
+    assert.ok(officeInventory.Footwear.includes(row.shoes));
+    assert.ok(officeInventory.Socks.includes(row.socks));
+    assert.ok(!row.belt || officeInventory.Belts.includes(row.belt));
+    assert.ok(!row.layer || officeInventory['Sweaters and jackets'].includes(row.layer));
+    assert.equal(Boolean(row.condition),row.tier==='Conditional');
+  }
+  assert.equal(officeInventory.Trousers[0],'PT-07');
+  assert.equal(items['SL-02'].photoStatus,'verified');
+  assert.equal(items['OF-F01'].name,'Leather Wingtip Brogue Oxford');
+  assert.equal(ids.reduce((n,id)=>n+Math.round((items[id].price||0)*100)*(items[id].quantity||1),0),199451);
+  assert.ok(officeStyleGuide.shirtMatrix && officeStyleGuide.shoeMatrix);
+});
